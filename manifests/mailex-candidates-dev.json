@@ -1,0 +1,1862 @@
+{
+ "alignment": {
+  "ok": 150
+ },
+ "categories": {
+  "changed": {
+   "annotation_candidates": 31,
+   "purpose": "mailex.dev.changed",
+   "quarantined": 2,
+   "ranked": [
+    {
+     "group": "g-germany-c_inbox261",
+     "id": "germany-c_inbox261",
+     "quarantined": null,
+     "rank_key": "0339b62df0c338b722d7cc06f61010eb26c00b1c3d53140871df16667f559d04"
+    },
+    {
+     "group": "g-smith-m_inbox446",
+     "id": "smith-m_inbox446",
+     "quarantined": null,
+     "rank_key": "0a6fd4c14430490081a56649dd0ff4957c09236df03e6297a1117465e37b95ea"
+    },
+    {
+     "group": "g-ward-k_inbox53",
+     "id": "ward-k_inbox_82",
+     "quarantined": null,
+     "rank_key": "13d609a4a0d4e177bc60e924dcfadba78d3978cd7fcfa094861aea8ffb7fda46"
+    },
+    {
+     "group": "g-jones-t_inbox488",
+     "id": "jones-t_inbox488",
+     "quarantined": null,
+     "rank_key": "18fa02633bd33ed9220d9d780e8d6091c3322d857bfb8beb020e9f3e140085a2"
+    },
+    {
+     "group": "g-corman-s_inbox_measurement1",
+     "id": "corman-s_inbox_measurement1",
+     "quarantined": null,
+     "rank_key": "1a6028f9975f87daf82d51a8fdb352be8da6f3c75a8876b42122ca182ecb2e7c"
+    },
+    {
+     "group": "g-heard-m_inbox85",
+     "id": "heard-m_inbox85",
+     "quarantined": null,
+     "rank_key": "1bfe4c56e6685e896fba341188cf1320e2f1180f0179b800e89fed60cb47dc24"
+    },
+    {
+     "group": "g-martin-t_inbox24",
+     "id": "martin-t_inbox24",
+     "quarantined": null,
+     "rank_key": "2f210e86e33f264e3c8d05ff5f0b277c537781d0eba483459816a187fc6f3e87"
+    },
+    {
+     "group": "g-germany-c_inbox185",
+     "id": "tycholiz-b_inbox558",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "325ecf18f6ef21d37ec87790953303b54ea0d63b8d867eb1d249906a74d0eeee"
+    },
+    {
+     "group": "g-taylor-m_inbox_marketing22",
+     "id": "taylor-m_inbox_marketing22",
+     "quarantined": null,
+     "rank_key": "33cb140bf4ba178ce7b701391cbafc99d0da9f75699fc85aca07aed1c4c895f4"
+    },
+    {
+     "group": "g-ybarbo-p_inbox596",
+     "id": "ybarbo-p_inbox596",
+     "quarantined": null,
+     "rank_key": "34effe14778cdeb4eec3600faec2afa07a5870d6dbf4b4a5bd195eb4a171901f"
+    },
+    {
+     "group": "g-germany-c_inbox145",
+     "id": "germany-c_inbox145",
+     "quarantined": null,
+     "rank_key": "3af49eb3f2984de11529b82f7a33e0561e5e29b1cccd5e5d3e6e3664843f5c1b"
+    },
+    {
+     "group": "g-lavorato-j_inbox81",
+     "id": "lavorato-j_inbox81",
+     "quarantined": null,
+     "rank_key": "3c76958552346db996e14a2ef7810a3495f52c97e7fec7842304df154d3491f5"
+    },
+    {
+     "group": "g-donoho-l_inbox_junk_file331",
+     "id": "donoho-l_inbox_junk_file332",
+     "quarantined": null,
+     "rank_key": "52900701dc898ccaa1ad7f25243f05c2a50afd65d06952b3823178729dc0a7f0"
+    },
+    {
+     "group": "g-nemec-g_inbox40",
+     "id": "nemec-g_inbox40",
+     "quarantined": null,
+     "rank_key": "52af1fb020167d73a19f771c8b23d0a8a0c8cdb47497d9f31c030f4af6e4117d"
+    },
+    {
+     "group": "g-buy-r_inbox322",
+     "id": "buy-r_inbox322",
+     "quarantined": null,
+     "rank_key": "65dd28fb8ab5eefe708d3f08a427aac296c2b85883929a8b765f8b4a940faa98"
+    },
+    {
+     "group": "g-heard-m_inbox_271",
+     "id": "heard-m_inbox_271",
+     "quarantined": null,
+     "rank_key": "82520e287e3b20d7fdc6d14ca8755f04a2399b213f1c05c5ce199683717e7511"
+    },
+    {
+     "group": "g-nemec-g_inbox1181",
+     "id": "nemec-g_inbox1181",
+     "quarantined": null,
+     "rank_key": "827410417a04fba58cc6cc8a673bb8abd783c625af1b8d581a52af58b7c8864c"
+    },
+    {
+     "group": "g-germany-c_inbox27",
+     "id": "germany-c_inbox27",
+     "quarantined": null,
+     "rank_key": "9071dc075ba0347cc72d7f401d7aa22e0f05e6fbe2a228079406cd88660e2dcc"
+    },
+    {
+     "group": "g-watson-k_inbox440",
+     "id": "watson-k_inbox440",
+     "quarantined": null,
+     "rank_key": "996afca9b5d88cd0603444e0f7c0fa7a623eb0469e2d58db74dff4da47111eeb"
+    },
+    {
+     "group": "g-ybarbo-p_inbox236",
+     "id": "ybarbo-p_inbox236",
+     "quarantined": null,
+     "rank_key": "a9a53e75d9bbbb83262eb1ffcac8ff4451eb9962d0dd8fc396b904d8b3a91ebf"
+    },
+    {
+     "group": "g-lokey-t_inbox_864",
+     "id": "lokey-t_inbox_864",
+     "quarantined": null,
+     "rank_key": "ac3eae1cb03bd488100a9c4e9ff3315dbc0cc9eadaac8e8f2a5b8d07faa3cc8e"
+    },
+    {
+     "group": "g-buy-r_inbox1083",
+     "id": "buy-r_inbox1083",
+     "quarantined": null,
+     "rank_key": "adee1e99dbed5970c8cda8ed739e85706baf0053bd04ca1dce20532494fbd4c1"
+    },
+    {
+     "group": "g-ybarbo-p_inbox42",
+     "id": "ybarbo-p_inbox42",
+     "quarantined": null,
+     "rank_key": "b00e173f3553ad5e8f0a93d8f554825ab30f0ae0ea9ba7d302f78089a5dc3559"
+    },
+    {
+     "group": "g-crandell-s_inbox99",
+     "id": "crandell-s_inbox99",
+     "quarantined": null,
+     "rank_key": "b550133b0641412cc11f2d0c0722a4a83a687359a9a62ed77f50c7036152231f"
+    },
+    {
+     "group": "g-blair-l_inbox_209",
+     "id": "blair-l_inbox_209",
+     "quarantined": null,
+     "rank_key": "b76f8a1fd479c4bd45a8cfcdc9085456782cd92128032ad2b3970319ac9ec4e3"
+    },
+    {
+     "group": "g-campbell-l_inbox1277",
+     "id": "campbell-l_inbox1277",
+     "quarantined": null,
+     "rank_key": "c62e4b1e77f69c6b28ec60e3bf07caee96b08d16c152c9a992fc866596685366"
+    },
+    {
+     "group": "g-buy-r_inbox678",
+     "id": "buy-r_inbox706",
+     "quarantined": null,
+     "rank_key": "cd9eefa8e9f79b97a3688f8e688a0f8a377fbef683e375083f45e48416e13f79"
+    },
+    {
+     "group": "g-steffes-j_inbox255",
+     "id": "steffes-j_inbox255",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "e6a7f97e1f01e06e95bf83699e7f38e5cfe482836e683b36fbad1af62a90f7ae"
+    },
+    {
+     "group": "g-salisbury-h_inbox480",
+     "id": "salisbury-h_inbox480",
+     "quarantined": null,
+     "rank_key": "eb156e77da52fe4b4806935b34c488c7ad96f2fa6c73d39b7ec408ea776459ad"
+    },
+    {
+     "group": "g-blair-l_inbox164",
+     "id": "blair-l_inbox164",
+     "quarantined": null,
+     "rank_key": "ec6c945df6f5d91d9f75c3fe9de8d8f1f7da4a9cc2823047b5bf53bd5b1cbd1b"
+    },
+    {
+     "group": "g-buy-r_inbox904",
+     "id": "buy-r_inbox904",
+     "quarantined": null,
+     "rank_key": "fd1670c9118e6ac47cd63ea958ef10021a9968c0628cd50cb3a1233fbfa92359"
+    }
+   ]
+  },
+  "completed": {
+   "annotation_candidates": 72,
+   "purpose": "mailex.dev.completed",
+   "quarantined": 3,
+   "ranked": [
+    {
+     "group": "g-ward-k_inbox53",
+     "id": "ward-k_inbox_82",
+     "quarantined": null,
+     "rank_key": "0077aa086707a3cae7d6bc261535e1dac63108ef03e98ae0493a71922014ddf7"
+    },
+    {
+     "group": "g-heard-m_inbox_16",
+     "id": "heard-m_inbox_16",
+     "quarantined": null,
+     "rank_key": "03eb318dd73d8773ed7ad8048ee7256ab8d7c47f034b0bd70fc4c093880b0166"
+    },
+    {
+     "group": "g-kaminski-v_inbox_57",
+     "id": "kaminski-v_inbox_57",
+     "quarantined": null,
+     "rank_key": "0440fe346ff5a089e4c6d914fc09d4c1c995c7f1e16ee4f007fff7bf085976aa"
+    },
+    {
+     "group": "g-haedicke-m_inbox287",
+     "id": "haedicke-m_inbox287",
+     "quarantined": null,
+     "rank_key": "0f03ce604ef63b3d8b5bcec789307ddb865cdcd2516ecb2007b2e1e17281d201"
+    },
+    {
+     "group": "g-reitmeyer-j_inbox92",
+     "id": "reitmeyer-j_inbox92",
+     "quarantined": null,
+     "rank_key": "113a351c0e70bed52f98cc3fc519b80b13665cfbebaa9b518939b992f5305ebd"
+    },
+    {
+     "group": "g-keiser-k_inbox178",
+     "id": "keiser-k_inbox178",
+     "quarantined": null,
+     "rank_key": "133da556e4973f58eb88eaeca6258db539eca0a632a16180f56d78be55e48d2d"
+    },
+    {
+     "group": "g-kaminski-v_inbox228",
+     "id": "kaminski-v_inbox228",
+     "quarantined": null,
+     "rank_key": "13cf5ce51cdbdeab20a61cf0d7a7a68424e20f4219b9ce8f98f0edf825f59eed"
+    },
+    {
+     "group": "g-skilling-j_inbox137",
+     "id": "skilling-j_inbox137",
+     "quarantined": null,
+     "rank_key": "17f91a63ab3b593adf973178d60158dba38f8062522bae21870f5eec8e5f398f"
+    },
+    {
+     "group": "g-taylor-m_inbox_marketing22",
+     "id": "taylor-m_inbox_marketing22",
+     "quarantined": null,
+     "rank_key": "1af85b75c2f6eae740962448b6df02c854fe5e2f15acd436b9d5f2db8bab8f5d"
+    },
+    {
+     "group": "g-jones-t_inbox488",
+     "id": "jones-t_inbox488",
+     "quarantined": null,
+     "rank_key": "1f014d3770d1aa84d7f69ef70e6529cb3b1703a86fd5717846175e1f1a96769e"
+    },
+    {
+     "group": "g-corman-s_inbox_measurement1",
+     "id": "corman-s_inbox_measurement1",
+     "quarantined": null,
+     "rank_key": "214adf365b14140c316ece8471cb97b9c88abc12a4cff678fd509d910ce17bcf"
+    },
+    {
+     "group": "g-blair-l_inbox_209",
+     "id": "blair-l_inbox_209",
+     "quarantined": null,
+     "rank_key": "27c3d1dfdf9b6f8fc63e9aa5c1ac4ab7f5883c7acfc358b2782ce6c6a092d5ef"
+    },
+    {
+     "group": "g-germany-c_inbox27",
+     "id": "germany-c_inbox27",
+     "quarantined": null,
+     "rank_key": "2ca4a2b762d9f12056789a704f2d9fe5eaa23f2410afc28773ea9401e9f15887"
+    },
+    {
+     "group": "g-skilling-j_inbox52",
+     "id": "skilling-j_inbox54",
+     "quarantined": null,
+     "rank_key": "30cb6c46203e486b7fbf36b35120358eae41ac90aeda5758d724d11582d7902a"
+    },
+    {
+     "group": "g-martin-t_inbox64",
+     "id": "martin-t_inbox64",
+     "quarantined": null,
+     "rank_key": "30f1349981a152e8572eef72ac9ca1704f3fc066346c40b5acc8faa087bddbd2"
+    },
+    {
+     "group": "g-skilling-j_inbox52",
+     "id": "skilling-j_inbox52",
+     "quarantined": null,
+     "rank_key": "31720349c416a7b58e1723fd6a864101ff5562d2126a1d46f97cfc0887e8dd59"
+    },
+    {
+     "group": "g-martin-t_inbox415",
+     "id": "martin-t_inbox415",
+     "quarantined": null,
+     "rank_key": "33b5242962cf17eb87a53b743c3306b91d6cd7ed78e46c099831ae7b6a1f901f"
+    },
+    {
+     "group": "g-heard-m_inbox_master_netting3",
+     "id": "heard-m_inbox_master_netting3",
+     "quarantined": null,
+     "rank_key": "369e3ac4a73bc329b7c2b1d17d3a4395d5fc649a66abd9f7b98ab8d5193b1d2f"
+    },
+    {
+     "group": "g-corman-s_inbox_kidsave6",
+     "id": "skilling-j_inbox_1006",
+     "quarantined": null,
+     "rank_key": "38b4cbed292cbd10d970a63de70e8386bb48ada84457667dfc9243644a599865"
+    },
+    {
+     "group": "g-smith-m_inbox199",
+     "id": "smith-m_inbox202",
+     "quarantined": null,
+     "rank_key": "3f540ec323cdf0fed955c246a1a1781b98e301ca7ec5b0e587fd4b917e2f4393"
+    },
+    {
+     "group": "g-mclaughlin-e_inbox155",
+     "id": "mclaughlin-e_inbox155",
+     "quarantined": null,
+     "rank_key": "3fdb0e35fd345f7620e461807d7a1cd9598d8fd7ee161e2b92eaf1943fd4bd63"
+    },
+    {
+     "group": "g-lavorato-j_inbox81",
+     "id": "lavorato-j_inbox81",
+     "quarantined": null,
+     "rank_key": "41386d687b36a3363a0ac1ae1f20223663b93cc44a1fc0fd66d79e405d7a58ed"
+    },
+    {
+     "group": "g-keiser-k_inbox224",
+     "id": "keiser-k_inbox224",
+     "quarantined": null,
+     "rank_key": "4381ac4a61a0cbadadf453f3dd4ac94755acdb2d184f82146a58a5cb4a064488"
+    },
+    {
+     "group": "g-giron-d_inbox431",
+     "id": "giron-d_inbox431",
+     "quarantined": null,
+     "rank_key": "45ce938168809aad792a6e06307fed7a7776a10fae035686bc48d5130b0b9516"
+    },
+    {
+     "group": "g-mccarty-d_inbox_alaska_gas23",
+     "id": "mccarty-d_inbox_alaska_gas23",
+     "quarantined": null,
+     "rank_key": "4945fe40c336de7d3109bebb7aa2f2628f575ef0eadea0149d3df50a78bf83c2"
+    },
+    {
+     "group": "g-buy-r_inbox1083",
+     "id": "buy-r_inbox1083",
+     "quarantined": null,
+     "rank_key": "4a32f76a790c807a128b6c267f1c2740b1b2039bc72354ed06fb93d0e87f7b96"
+    },
+    {
+     "group": "g-ybarbo-p_inbox236",
+     "id": "ybarbo-p_inbox236",
+     "quarantined": null,
+     "rank_key": "4b18f30f0ca9c4cda1f8dfdbd7d7bfde4d0c4fe94e9fda6b6ba1ffd7075e5eef"
+    },
+    {
+     "group": "g-rapp-b_inbox378",
+     "id": "rapp-b_inbox378",
+     "quarantined": null,
+     "rank_key": "54e04d0c7fa1296dde0aa12265753069b08af252164ba59fcf0641fcef5e8d38"
+    },
+    {
+     "group": "g-kaminski-v_inbox254",
+     "id": "kaminski-v_inbox_254",
+     "quarantined": null,
+     "rank_key": "5b5338f4b245b8016affceeb68e087bffac2d293dc5dab6aa6cfb49bda21f8b8"
+    },
+    {
+     "group": "g-heard-m_inbox_212",
+     "id": "heard-m_inbox_212",
+     "quarantined": null,
+     "rank_key": "5ca3627634e1b542250ae1e0bf3c15cd12a1060a0a8ccb2f14e50eaf1a7a5210"
+    },
+    {
+     "group": "g-heard-m_inbox85",
+     "id": "heard-m_inbox85",
+     "quarantined": null,
+     "rank_key": "6868b9fc0c242c70cafa015bad46dab8f24c9606696488c17136b86db013dcd9"
+    },
+    {
+     "group": "g-mann-k_inbox123",
+     "id": "mann-k_inbox123",
+     "quarantined": null,
+     "rank_key": "693824473daae8ce59e46d3713b39c0057e83d9f09f465ae339df178cf9a2e4d"
+    },
+    {
+     "group": "g-salisbury-h_inbox480",
+     "id": "salisbury-h_inbox480",
+     "quarantined": null,
+     "rank_key": "6c150a53166b3daafe9cac462e9da1d2653111b6f5ca4f514c542705c499d44c"
+    },
+    {
+     "group": "g-kaminski-v_inbox657",
+     "id": "kaminski-v_inbox657",
+     "quarantined": null,
+     "rank_key": "6f857fee090aa0bdedb7bd22b0bfa177a069391e780a6a27078ec7bc3f1a9844"
+    },
+    {
+     "group": "g-hodge-j_inbox447",
+     "id": "hodge-j_inbox447",
+     "quarantined": null,
+     "rank_key": "7004824e2d22a945ec5ee6675bd7d03b1648ebb937e96ac6329114903ed4f19e"
+    },
+    {
+     "group": "g-taylor-m_inbox_ev2",
+     "id": "taylor-m_inbox_ev2",
+     "quarantined": null,
+     "rank_key": "770b51d74cc9d9d4d44f631215a571c2ab1afd440f7bab78903a229fa945ad93"
+    },
+    {
+     "group": "g-martin-t_inbox130",
+     "id": "martin-t_inbox130",
+     "quarantined": null,
+     "rank_key": "7b6b53dadf0b638f929ef8e86b6ce3c0b4ef6c5f7f659dcc0738276f9f63dff5"
+    },
+    {
+     "group": "g-blair-l_inbox164",
+     "id": "blair-l_inbox164",
+     "quarantined": null,
+     "rank_key": "83f4d8d9bb81f42e1e0055dfc627ee401dae697ce6fca1345276037993b1f569"
+    },
+    {
+     "group": "g-buy-r_inbox38",
+     "id": "buy-r_inbox38",
+     "quarantined": null,
+     "rank_key": "85eb617993f15e44e9f011d844067389d73f981257fbebdd7a1cedabdc1fc0a2"
+    },
+    {
+     "group": "g-watson-k_inbox440",
+     "id": "watson-k_inbox440",
+     "quarantined": null,
+     "rank_key": "8ba95e16c64c03c23e3ab9829945884fd5e44c64fb13c1940d4f0d86e31240b0"
+    },
+    {
+     "group": "g-mims-thurston-p_inbox197",
+     "id": "mims-thurston-p_inbox197",
+     "quarantined": null,
+     "rank_key": "8d55577c50853fc60cccef376f56488395b91bdb7fc7bf6a80884aad9501a5a6"
+    },
+    {
+     "group": "g-campbell-l_inbox429",
+     "id": "campbell-l_inbox429",
+     "quarantined": null,
+     "rank_key": "8d8a0487c407a7091df8b4f6fd2d3da8abfbc3785b318e9cbaeff7943f95ec84"
+    },
+    {
+     "group": "g-watson-k_inbox499",
+     "id": "watson-k_inbox499",
+     "quarantined": null,
+     "rank_key": "8d9c1d5176e58e6e4a46ad5d87f10e7a68214ba1d4cdf232d2fe238d0d65a20e"
+    },
+    {
+     "group": "g-hernandez-j_inbox16",
+     "id": "hernandez-j_inbox16",
+     "quarantined": null,
+     "rank_key": "930a629ed9e0b8dd8e952e8011a15a29b732fc7da6eba20922634a8f0b7de696"
+    },
+    {
+     "group": "g-lay-k_inbox187",
+     "id": "lay-k_inbox187",
+     "quarantined": null,
+     "rank_key": "a0058aa4b8cbe1e04c20d24ae989fdbd7f19fad93837daf68eba6231be3d9263"
+    },
+    {
+     "group": "g-wolfe-j_inbox35",
+     "id": "wolfe-j_inbox35",
+     "quarantined": null,
+     "rank_key": "a0acdb98eef22aae7d5e99a487e561c0a5c6109a1d1a50c03cd6d2b9a9b94f5a"
+    },
+    {
+     "group": "g-buy-r_inbox678",
+     "id": "buy-r_inbox706",
+     "quarantined": null,
+     "rank_key": "a4a980070ad459f0828563233eed95dfebc4d876ee505f33ff61fb58ef3bafa1"
+    },
+    {
+     "group": "g-sager-e_inbox121",
+     "id": "sager-e_inbox121",
+     "quarantined": null,
+     "rank_key": "aa3128e63262aaddb8c286f0610023c05f80c22abcf3fe71bc3e6c5ab1581206"
+    },
+    {
+     "group": "g-parks-j_inbox241",
+     "id": "parks-j_inbox241",
+     "quarantined": null,
+     "rank_key": "af350b6a0182b5316134d1a8e3863230708b7cbcb87a08a0e6fefe9d46c49f24"
+    },
+    {
+     "group": "g-smith-m_inbox446",
+     "id": "smith-m_inbox446",
+     "quarantined": null,
+     "rank_key": "afe8a3b1b72b90c0eb21f7712e26a3b2705c8284059d6ea88cbfdaecfa699d93"
+    },
+    {
+     "group": "g-nemec-g_inbox40",
+     "id": "nemec-g_inbox40",
+     "quarantined": null,
+     "rank_key": "b52738e2086e2799c44bcb713ea98d7731a90adeb4d443e943be6fd1965b6dc4"
+    },
+    {
+     "group": "g-nemec-g_inbox1181",
+     "id": "nemec-g_inbox1181",
+     "quarantined": null,
+     "rank_key": "ba740aa9c1714be77c96ecf609b1198a302c82b5bfc4b3dbc6dd6248bcdea331"
+    },
+    {
+     "group": "g-ybarbo-p_inbox483",
+     "id": "ybarbo-p_inbox483",
+     "quarantined": null,
+     "rank_key": "c152b61d2f65d0ac95241b98c44497b5401bfbeb05049ad4d7da0fc5bdd3afda"
+    },
+    {
+     "group": "g-wolfe-j_inbox211",
+     "id": "wolfe-j_inbox211",
+     "quarantined": null,
+     "rank_key": "cdf3005fcabde004fd9df1c25033389851d2ac1f497e0726911b9c9decf95892"
+    },
+    {
+     "group": "g-germany-c_inbox185",
+     "id": "hayslett-r_inbox5",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "cdf3189250f6d9965f4ba02e7cc58598c094a4645b6569d3267e9c2f4787bc75"
+    },
+    {
+     "group": "g-steffes-j_inbox255",
+     "id": "steffes-j_inbox255",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "cf3f2ea3bb2b67865c0b56a285e64f7a9818ff93160a761d0749180a0bdc4228"
+    },
+    {
+     "group": "g-lavorato-j_inbox332",
+     "id": "lavorato-j_inbox332",
+     "quarantined": null,
+     "rank_key": "cfe620d4a33a5a5477c825c7f11fb1f1903b521f1fd9d0c7a513732bfbe64fdf"
+    },
+    {
+     "group": "g-mims-thurston-p_inbox161",
+     "id": "mims-thurston-p_inbox_162",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "d27f15d2064acb64239c565c106f39bd01b54d277fc5b08b19bd3cdefc13192b"
+    },
+    {
+     "group": "g-rapp-b_inbox_397",
+     "id": "rapp-b_inbox_397",
+     "quarantined": null,
+     "rank_key": "d361185b76fff6f5eac097d0640d24ee8e31b8b012b6c0afae4078bb7fe5ff49"
+    },
+    {
+     "group": "g-corman-s_inbox_archives351",
+     "id": "corman-s_inbox_archives351",
+     "quarantined": null,
+     "rank_key": "d96a42a62bf832e7e0b1eec156204edbd03dca930458c3ad0e84d75b5f7c43ff"
+    },
+    {
+     "group": "g-shackleton-s_inbox678",
+     "id": "shackleton-s_inbox678",
+     "quarantined": null,
+     "rank_key": "da5549f244427e115b5dc0f8d510d6b1d4fdf3c764031917b7910ffe60d35393"
+    },
+    {
+     "group": "g-campbell-l_inbox1277",
+     "id": "campbell-l_inbox1277",
+     "quarantined": null,
+     "rank_key": "dc44236da927554dd1b97304bd0bce12672fa31868f1deb04c4b7510eb7127be"
+    },
+    {
+     "group": "g-haedicke-m_inbox35",
+     "id": "haedicke-m_inbox35",
+     "quarantined": null,
+     "rank_key": "de006c74a97df94dc9191ecf6bad8ce6e1d977c42ddca0738febfc7ce7dcf09d"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox_101",
+     "id": "schoolcraft-d_inbox_101",
+     "quarantined": null,
+     "rank_key": "e1213086a2b53dc2a2326ac10935809729a27434ae8c8af69175401ccecdc58e"
+    },
+    {
+     "group": "g-nemec-g_inbox60",
+     "id": "nemec-g_inbox60",
+     "quarantined": null,
+     "rank_key": "e45fd4ab6eb8852ecf5c71c4f7d80ea280c6a61a1cb04c90ecbf0fdc2e613834"
+    },
+    {
+     "group": "g-mccarty-d_inbox13",
+     "id": "mccarty-d_inbox13",
+     "quarantined": null,
+     "rank_key": "e5686588eaba7dc374076715bb5c82e68f3468fb2d36ec83cb87602a101c405f"
+    },
+    {
+     "group": "g-crandell-s_inbox99",
+     "id": "crandell-s_inbox99",
+     "quarantined": null,
+     "rank_key": "e88b9c40df6e69496234031ba76283293e56cd3d4ab3bd718d9df4eeaca79953"
+    },
+    {
+     "group": "g-sager-e_inbox819",
+     "id": "sager-e_inbox819",
+     "quarantined": null,
+     "rank_key": "e89180538ffe416f4f1832fba93bd88fea48a91b284744fdd31b8203afe89630"
+    },
+    {
+     "group": "g-watson-k_inbox9",
+     "id": "watson-k_inbox9",
+     "quarantined": null,
+     "rank_key": "eb4b80c8f6c6c9aca58da381db17f49169e8a8b60ba21eb6a9af4706353e6646"
+    },
+    {
+     "group": "g-ward-k_inbox341",
+     "id": "ward-k_inbox341",
+     "quarantined": null,
+     "rank_key": "f7544d5153f0a3e66baf7df8a56d9233cafe97b7ff277ce1b2cd51f571c88c09"
+    },
+    {
+     "group": "g-ybarbo-p_inbox596",
+     "id": "ybarbo-p_inbox596",
+     "quarantined": null,
+     "rank_key": "fefd2ef307a1cc03a83fd87d258351b077ebf2bcd951f64c4fb06ce6fda9b470"
+    },
+    {
+     "group": "g-cash-m_inbox293",
+     "id": "cash-m_inbox293",
+     "quarantined": null,
+     "rank_key": "ffbdccfce00b8eb6520b4d9f7025b41f9eaad57599e995c70d675a225faa6798"
+    }
+   ]
+  },
+  "outstanding": {
+   "annotation_candidates": 68,
+   "purpose": "mailex.dev.outstanding",
+   "quarantined": 2,
+   "ranked": [
+    {
+     "group": "g-dasovich-j_inbox372",
+     "id": "dasovich-j_inbox372",
+     "quarantined": null,
+     "rank_key": "0271dd9df0998bdf323e6c251e6c91da839e459d83c5db219d84dad185ba8db7"
+    },
+    {
+     "group": "g-kaminski-v_inbox657",
+     "id": "kaminski-v_inbox657",
+     "quarantined": null,
+     "rank_key": "1675bba221d1d0f7c61473a14a4592184a233e239a6783c1f60a312aa303a98c"
+    },
+    {
+     "group": "g-ybarbo-p_inbox236",
+     "id": "ybarbo-p_inbox236",
+     "quarantined": null,
+     "rank_key": "1aec1dbc135a7c9ab101ab4fc8993f65dbf22deb2c062a3732beda1eebb2fb57"
+    },
+    {
+     "group": "g-kaminski-v_inbox254",
+     "id": "kaminski-v_inbox_254",
+     "quarantined": null,
+     "rank_key": "1cb252dfa5e79bedec420ecd9302149c9b34d9731c28dc2c21b9a44fb7d5b99a"
+    },
+    {
+     "group": "g-martin-t_inbox24",
+     "id": "martin-t_inbox24",
+     "quarantined": null,
+     "rank_key": "1de32f199e65651afce25f24cfe19b6e6c8cee741cbefa984b2f0d159bfd83ff"
+    },
+    {
+     "group": "g-buy-r_inbox322",
+     "id": "buy-r_inbox322",
+     "quarantined": null,
+     "rank_key": "1eb525fdd958f5e651c52b425fdc9bc70c2b6b14baa878eb64a32f7a944329b8"
+    },
+    {
+     "group": "g-white-s_inbox197",
+     "id": "white-s_inbox197",
+     "quarantined": null,
+     "rank_key": "1f5f3086ddb8699e97b421b4c71a843c8c91aca41a2dd355b4173a64d5e606cc"
+    },
+    {
+     "group": "g-corman-s_inbox_archives125",
+     "id": "corman-s_inbox_archives125",
+     "quarantined": null,
+     "rank_key": "259efdf6cb40ae3adb700ea4ec835a80991eba9c66919421f74dbab1cd19c032"
+    },
+    {
+     "group": "g-smith-m_inbox446",
+     "id": "smith-m_inbox446",
+     "quarantined": null,
+     "rank_key": "29275479292932247dd23e21462edb9502093f9bb1e15f8f701f9a640d19d309"
+    },
+    {
+     "group": "g-lay-k_inbox187",
+     "id": "lay-k_inbox187",
+     "quarantined": null,
+     "rank_key": "2c2f278947237756a079f65c7899d83f2ca2a660f8a7d331977a99420b58fff7"
+    },
+    {
+     "group": "g-buy-r_inbox678",
+     "id": "buy-r_inbox706",
+     "quarantined": null,
+     "rank_key": "3008a6ea0fae551d182b8cce2fa980cd34ea6c553d7dbe72e122f8876b223ced"
+    },
+    {
+     "group": "g-crandell-s_inbox189",
+     "id": "crandell-s_inbox189",
+     "quarantined": null,
+     "rank_key": "30e49523783ed30be9e2a588e9d40121af21290a32888fdcf61e867090ece64c"
+    },
+    {
+     "group": "g-parks-j_inbox_302",
+     "id": "parks-j_inbox_302",
+     "quarantined": null,
+     "rank_key": "3aeeeddd0855f0b576730528ac971f5caa02958da26df8ef1933fbebb045033b"
+    },
+    {
+     "group": "g-wolfe-j_inbox101",
+     "id": "wolfe-j_inbox101",
+     "quarantined": null,
+     "rank_key": "42e760aa09d8e7246cae12e755c64c1c35fdc8f2ce1bbd6a5676006bd4197009"
+    },
+    {
+     "group": "g-wolfe-j_inbox89",
+     "id": "wolfe-j_inbox89",
+     "quarantined": null,
+     "rank_key": "442df5518b001df8a47c692f91e824139d49d0d2161c25985354d07232ea9a0a"
+    },
+    {
+     "group": "g-cash-m_inbox177",
+     "id": "cash-m_inbox177",
+     "quarantined": null,
+     "rank_key": "44f1ccdbc55486759575704f0cb67572dede707436d9b2c129e40bd2ee70b9bb"
+    },
+    {
+     "group": "g-cash-m_inbox293",
+     "id": "cash-m_inbox293",
+     "quarantined": null,
+     "rank_key": "49854797926f1a103bbd2d43493c8e6a2c1fb37736a0d05bb436e767885b84e3"
+    },
+    {
+     "group": "g-ybarbo-p_inbox483",
+     "id": "ybarbo-p_inbox483",
+     "quarantined": null,
+     "rank_key": "4f84dd55f79a6cb8138b7d1101c095d59629e305db2b05a35bdedf68b5ad5cf9"
+    },
+    {
+     "group": "g-mims-thurston-p_inbox197",
+     "id": "mims-thurston-p_inbox197",
+     "quarantined": null,
+     "rank_key": "550f5a8686e0028f2c18fc80dd763cc2707dcd8aa02872bc044a44034342b4c2"
+    },
+    {
+     "group": "g-tycholiz-b_inbox326",
+     "id": "tycholiz-b_inbox326",
+     "quarantined": null,
+     "rank_key": "56283285b472d9558dbd4bd3aeb2a1afc93c3fa260b692d0642f705c5bb48264"
+    },
+    {
+     "group": "g-hodge-j_inbox447",
+     "id": "hodge-j_inbox447",
+     "quarantined": null,
+     "rank_key": "56456885ce10a41ab96808514068b1ebc4ab5990c9ee68172999415f96205969"
+    },
+    {
+     "group": "g-keiser-k_inbox224",
+     "id": "keiser-k_inbox224",
+     "quarantined": null,
+     "rank_key": "5773b5be507464fd0ebc54845b0d6211bff9864a281a566087cc9b61b9669949"
+    },
+    {
+     "group": "g-nemec-g_inbox1111",
+     "id": "nemec-g_inbox1111",
+     "quarantined": null,
+     "rank_key": "5be89b9b69561044a1d7e951643c0b6d6cb28acf62fad2f1fc2ec405cb7e9abc"
+    },
+    {
+     "group": "g-sager-e_inbox819",
+     "id": "sager-e_inbox819",
+     "quarantined": null,
+     "rank_key": "5cd1d2cc93bde678cfae097054fad40273f828445b728e5f7a8ec9f16f375394"
+    },
+    {
+     "group": "g-rapp-b_inbox_309",
+     "id": "rapp-b_inbox_309",
+     "quarantined": null,
+     "rank_key": "6328a7e491638178fb497797ec3fe62e0bdd669ad58a3524f844ba2ffbec5892"
+    },
+    {
+     "group": "g-mclaughlin-e_inbox202",
+     "id": "mclaughlin-e_inbox205",
+     "quarantined": null,
+     "rank_key": "76c757d97211e48c19253cd4f61c9332c911becf4be60725a253417bb98f6eeb"
+    },
+    {
+     "group": "g-corman-s_inbox47",
+     "id": "corman-s_inbox47",
+     "quarantined": null,
+     "rank_key": "78a50069075224b0101185f8a7ebbd956cec668f1c9b0431f150f9efce4d2f24"
+    },
+    {
+     "group": "g-buy-r_inbox1083",
+     "id": "buy-r_inbox1083",
+     "quarantined": null,
+     "rank_key": "7b70cc43146ceaf8cd663df1e84f18f41f65c12b275ade4e7df346c667fefd83"
+    },
+    {
+     "group": "g-steffes-j_inbox255",
+     "id": "steffes-j_inbox255",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "7ce0ff7ebbcf755e7c98ee2c118c1a14ff97d409a63ac88a4b1cecd3dbf9d932"
+    },
+    {
+     "group": "g-heard-m_inbox_master_netting3",
+     "id": "heard-m_inbox_master_netting3",
+     "quarantined": null,
+     "rank_key": "80d1b56c1ecccfccd6fc2c817d0db05a9520f0da4d2a2c6c67f20ebfc681e050"
+    },
+    {
+     "group": "g-germany-c_inbox185",
+     "id": "tycholiz-b_inbox558",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "8112ebc296812db0163b265f2dfea6d6308ad2c6ae964a82add4439626890503"
+    },
+    {
+     "group": "g-rapp-b_inbox335",
+     "id": "rapp-b_inbox335",
+     "quarantined": null,
+     "rank_key": "815a99f518275d5fa3877a394800aea4d91fc75c5c72814d583005404064a07f"
+    },
+    {
+     "group": "g-germany-c_inbox145",
+     "id": "germany-c_inbox145",
+     "quarantined": null,
+     "rank_key": "8286bb18d7a287d2ce597c356a2871737cbf65d3f331f9497ca5ad90cc80c318"
+    },
+    {
+     "group": "g-ybarbo-p_inbox42",
+     "id": "ybarbo-p_inbox42",
+     "quarantined": null,
+     "rank_key": "82b63c3c8c5093c1268105955988e2ae24d1d533c9d28e9d6833ec1239d103e1"
+    },
+    {
+     "group": "g-parks-j_inbox286",
+     "id": "parks-j_inbox286",
+     "quarantined": null,
+     "rank_key": "83bded09b4ea8f89e0cb93b07c530a171d3a3b72aba6da84bb33473beb230b5b"
+    },
+    {
+     "group": "g-ward-k_inbox57",
+     "id": "ward-k_inbox57",
+     "quarantined": null,
+     "rank_key": "86ba7d2f1c60a0870e4fb338f94a7707835b326b751d770a5c80c6aa4a9ba5b4"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox64",
+     "id": "schoolcraft-d_inbox64",
+     "quarantined": null,
+     "rank_key": "87d3421bb9844a0a58d333c67754196f2b8c20dfc34253f871c195420bc63aeb"
+    },
+    {
+     "group": "g-watson-k_inbox9",
+     "id": "watson-k_inbox9",
+     "quarantined": null,
+     "rank_key": "88723673ac0a398686f531de12450636b6a9a6b05078bb46888b96e9eba3c5d4"
+    },
+    {
+     "group": "g-lavorato-j_inbox81",
+     "id": "lavorato-j_inbox81",
+     "quarantined": null,
+     "rank_key": "8bfa454f0ec178eac173f02810029fa4290ce2064b4297ceead3b971b3ff8f0d"
+    },
+    {
+     "group": "g-crandell-s_inbox158",
+     "id": "mccarty-d_inbox7",
+     "quarantined": null,
+     "rank_key": "92624795b83514c2af580de0da7381efe78e5adcab3c581f1931360391e3a0f9"
+    },
+    {
+     "group": "g-buy-r_inbox904",
+     "id": "buy-r_inbox904",
+     "quarantined": null,
+     "rank_key": "93483e55669f6085136cdae000fc2aebaf478808771d8958e8ccd956ee426b6e"
+    },
+    {
+     "group": "g-mann-k_inbox123",
+     "id": "mann-k_inbox123",
+     "quarantined": null,
+     "rank_key": "97ba565b65bb3d52852aae928b34193a9d5923b578332610afc1007ad7cd5048"
+    },
+    {
+     "group": "g-heard-m_inbox_212",
+     "id": "heard-m_inbox_212",
+     "quarantined": null,
+     "rank_key": "9faf0c40644ac978c82b5efb2a5ffcc26bdaba98790595e56aca729fa5e5908e"
+    },
+    {
+     "group": "g-smith-m_inbox100",
+     "id": "smith-m_inbox100",
+     "quarantined": null,
+     "rank_key": "a336806adffc3c4f8d15fc2997f39acdada2fd7b8f014c530c40dcaf20c4e128"
+    },
+    {
+     "group": "g-sager-e_inbox355",
+     "id": "sager-e_inbox355",
+     "quarantined": null,
+     "rank_key": "a5c47a6783cd56589b3708174cde25e7b4028cb51a1adc111f2b82b770a0dc68"
+    },
+    {
+     "group": "g-rapp-b_inbox_16",
+     "id": "rapp-b_inbox_16",
+     "quarantined": null,
+     "rank_key": "afc6430e31ab94d5583dd5edddbb40a3b5d5afea5014d4f14b829d6153833834"
+    },
+    {
+     "group": "g-haedicke-m_inbox287",
+     "id": "haedicke-m_inbox287",
+     "quarantined": null,
+     "rank_key": "b0f83d7fc593134574529a050dcd579fb417917e6d16204d499c1a5698763669"
+    },
+    {
+     "group": "g-dasovich-j_inbox576",
+     "id": "dasovich-j_inbox576",
+     "quarantined": null,
+     "rank_key": "ba1dcab370a973964d06b25516b26a83739fc3f5e168f201383f3a134989e230"
+    },
+    {
+     "group": "g-blair-l_inbox_209",
+     "id": "blair-l_inbox_209",
+     "quarantined": null,
+     "rank_key": "bbafd668479b2f285c828156cc7c37267099d833d166d792496f38334f710cf3"
+    },
+    {
+     "group": "g-crandell-s_inbox36",
+     "id": "crandell-s_inbox36",
+     "quarantined": null,
+     "rank_key": "bca54b0c6da120f035c4660ef2fc91fa8035123e9f9cc2ca01730e2d787a0e1f"
+    },
+    {
+     "group": "g-keiser-k_inbox178",
+     "id": "keiser-k_inbox178",
+     "quarantined": null,
+     "rank_key": "bd91e32c75cc00b8e9128f1d4b1a7af74b561928f28d7f9b4271ba34b6259e0a"
+    },
+    {
+     "group": "g-white-s_inbox190",
+     "id": "white-s_inbox190",
+     "quarantined": null,
+     "rank_key": "c32e5c8c36937e116226559e5c460dd976a066a1a4058d89d3645adb134ddf4f"
+    },
+    {
+     "group": "g-lavorato-j_inbox204",
+     "id": "lavorato-j_inbox204",
+     "quarantined": null,
+     "rank_key": "c46d243a370946c06c53914388c2f0ea223112d28c1143191a3c7418a0c9dc63"
+    },
+    {
+     "group": "g-bass-e_inbox152",
+     "id": "bass-e_inbox152",
+     "quarantined": null,
+     "rank_key": "c5b019ca997909b428edc31a7f17a364b4215a77909c5f5eff22cd3cf5a7f208"
+    },
+    {
+     "group": "g-skilling-j_inbox52",
+     "id": "skilling-j_inbox52",
+     "quarantined": null,
+     "rank_key": "c8e72a702a4d96d590b224250ed72b02a0886a7cd8d6bfc37ff19f69d652755d"
+    },
+    {
+     "group": "g-smith-m_inbox199",
+     "id": "smith-m_inbox202",
+     "quarantined": null,
+     "rank_key": "cf16aafde00e328c82693478361b352b19cf0e3c4d95b3e4e44f6cd18ee3be78"
+    },
+    {
+     "group": "g-nemec-g_inbox40",
+     "id": "nemec-g_inbox40",
+     "quarantined": null,
+     "rank_key": "d40036ae9850254564042bd02c9cf76588152ed259039bb91386dbaadc075fad"
+    },
+    {
+     "group": "g-lavorato-j_inbox224",
+     "id": "lavorato-j_inbox224",
+     "quarantined": null,
+     "rank_key": "dbb069696afc3ba02d0ae55a1b05285a9f3a7951c4fb4ec9524d37a5e7edf10b"
+    },
+    {
+     "group": "g-kaminski-v_inbox_57",
+     "id": "kaminski-v_inbox_57",
+     "quarantined": null,
+     "rank_key": "dcdb8af879c6bbf3d0bfb32bd860b4dacd8d48e4647eaeaae0a51bc3ca8da288"
+    },
+    {
+     "group": "g-watson-k_inbox499",
+     "id": "watson-k_inbox499",
+     "quarantined": null,
+     "rank_key": "dcdc1fc5be3e6ea1609812b494b6fa854ab95e7adb981154d3ea8cba36626fe2"
+    },
+    {
+     "group": "g-watson-k_inbox252",
+     "id": "watson-k_inbox252",
+     "quarantined": null,
+     "rank_key": "e07212d5d7cbb06e3a6dc8c660d777f3ea7c92ef76158ad78dd8acd0fce7b111"
+    },
+    {
+     "group": "g-blair-l_inbox94",
+     "id": "blair-l_inbox94",
+     "quarantined": null,
+     "rank_key": "e3e501c62424a7210d484128969920b10315a5ebfea590352aa0347f10747ece"
+    },
+    {
+     "group": "g-donoho-l_inbox_junk_file331",
+     "id": "donoho-l_inbox_junk_file332",
+     "quarantined": null,
+     "rank_key": "e49344e09cae47e5b678bf041ade049141458fbd3d4be5572b3c7905e51e53d9"
+    },
+    {
+     "group": "g-nemec-g_inbox1181",
+     "id": "nemec-g_inbox1181",
+     "quarantined": null,
+     "rank_key": "e73f02c142509c9aea520335f412b25579ef2a8df2266da5e035fcc1ddff7826"
+    },
+    {
+     "group": "g-nemec-g_inbox60",
+     "id": "nemec-g_inbox60",
+     "quarantined": null,
+     "rank_key": "ea8821d90dc5f0f04916c2cb87d7bc4bb8e97f148436cbdcf8df594f845791ea"
+    },
+    {
+     "group": "g-heard-m_inbox85",
+     "id": "heard-m_inbox85",
+     "quarantined": null,
+     "rank_key": "efcb6409d87a8449615dbe4ee93fff8e76f0122c79086f527fbca81a512809be"
+    },
+    {
+     "group": "g-kaminski-v_inbox_182",
+     "id": "kaminski-v_inbox_182",
+     "quarantined": null,
+     "rank_key": "f4f628be64742a844031c0396d8959011b1d39e6e36e1e589c68586ece9f418f"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox_37",
+     "id": "schoolcraft-d_inbox_37",
+     "quarantined": null,
+     "rank_key": "fb1a84075ea4339034a98b1b04f11bb121b12de068b58a50f39c228039407890"
+    }
+   ]
+  },
+  "quiet": {
+   "annotation_candidates": 133,
+   "purpose": "mailex.dev.quiet",
+   "quarantined": 4,
+   "ranked": [
+    {
+     "group": "g-salisbury-h_inbox_330",
+     "id": "salisbury-h_inbox_330",
+     "quarantined": null,
+     "rank_key": "01d25c26c6837d8f06fc1ff2a7e2d06b1cc248d306637043db91b0dd0fc08eb7"
+    },
+    {
+     "group": "g-mims-thurston-p_inbox161",
+     "id": "mims-thurston-p_inbox_162",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "028131e7cebd34f0972035ce8fa93717bc7898322348df7353e00098aa34a35f"
+    },
+    {
+     "group": "g-ybarbo-p_inbox483",
+     "id": "ybarbo-p_inbox483",
+     "quarantined": null,
+     "rank_key": "04505ceeab8d95b8af0303426445dc7373df633cefb9dabe27a799edfe3de2b0"
+    },
+    {
+     "group": "g-campbell-l_inbox1277",
+     "id": "campbell-l_inbox1277",
+     "quarantined": null,
+     "rank_key": "0476eaca423dbc9983760703215bdeca447f31c002ab9761e2d4d921300b3aef"
+    },
+    {
+     "group": "g-corman-s_inbox_kidsave6",
+     "id": "skilling-j_inbox_1006",
+     "quarantined": null,
+     "rank_key": "047e601107d81ad7b45e42106f8f3ef3b0be7682873e6eccef2ebca615b5ea0a"
+    },
+    {
+     "group": "g-heard-m_inbox_271",
+     "id": "heard-m_inbox_271",
+     "quarantined": null,
+     "rank_key": "04867522cde114bb9f3773dcb3edbc592cd4ee45079b10c91756d392790d45d5"
+    },
+    {
+     "group": "g-taylor-m_inbox_marketing22",
+     "id": "taylor-m_inbox_marketing22",
+     "quarantined": null,
+     "rank_key": "058c4a6638c9de40ac6ee79620132896719f308e3b924b7e9889d387f3ecfeb9"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox64",
+     "id": "schoolcraft-d_inbox64",
+     "quarantined": null,
+     "rank_key": "0625b68299252491db86b6ee7f8e0b970fa2f26da01dc594e3250e61a78ade28"
+    },
+    {
+     "group": "g-wolfe-j_inbox101",
+     "id": "wolfe-j_inbox101",
+     "quarantined": null,
+     "rank_key": "068685597cbc871d61fd89b7b041a2a6166efb8e351c88763519559b4c16e9f3"
+    },
+    {
+     "group": "g-mccarty-d_inbox_alaska_gas23",
+     "id": "mccarty-d_inbox_alaska_gas23",
+     "quarantined": null,
+     "rank_key": "071806871690de8c209ae982c91697217f47b42a6c8333460bd3f326d960a09b"
+    },
+    {
+     "group": "g-haedicke-m_inbox287",
+     "id": "haedicke-m_inbox287",
+     "quarantined": null,
+     "rank_key": "0dc478e0d1d89bd0414310a388e687c173b198591c2989569ae1bd7227a65b86"
+    },
+    {
+     "group": "g-martin-t_inbox_118",
+     "id": "martin-t_inbox_118",
+     "quarantined": null,
+     "rank_key": "1173b837a7f9fc510130f7f6f3e3927ae6500028322636f0038aa41676ab96ba"
+    },
+    {
+     "group": "g-skilling-j_inbox52",
+     "id": "skilling-j_inbox52",
+     "quarantined": null,
+     "rank_key": "18d86ed7e85c6cb957dcaa5729c9cef2928b060dc2d43aee4a26e9cf6887ebd9"
+    },
+    {
+     "group": "g-ybarbo-p_inbox236",
+     "id": "ybarbo-p_inbox236",
+     "quarantined": null,
+     "rank_key": "1a0f750def16bd61c9d9ef42693504e2a97014e8775727624e94742b7c8aedf3"
+    },
+    {
+     "group": "g-germany-c_inbox27",
+     "id": "germany-c_inbox27",
+     "quarantined": null,
+     "rank_key": "1c060a108aafe220fd2fa58d6d2cbd23a3e07a14ca42b2ec0c9736e17e511ace"
+    },
+    {
+     "group": "g-watson-k_inbox447",
+     "id": "watson-k_inbox447",
+     "quarantined": null,
+     "rank_key": "1cca8761c1a49a1a0133b154437b5405b9598f846e8cd6e440958736579a0ea8"
+    },
+    {
+     "group": "g-hernandez-j_inbox16",
+     "id": "hernandez-j_inbox16",
+     "quarantined": null,
+     "rank_key": "20bf025bf9aeaf220dcbeece4783636583eb073eeaef486ba84d4b538bf2ba0a"
+    },
+    {
+     "group": "g-crandell-s_inbox36",
+     "id": "crandell-s_inbox36",
+     "quarantined": null,
+     "rank_key": "252c0abf0572759b04d06df65a4080e55a04759e05aa9f142f36acf0b20f5fca"
+    },
+    {
+     "group": "g-blair-l_inbox_209",
+     "id": "blair-l_inbox_209",
+     "quarantined": null,
+     "rank_key": "26b04db5a1e320bc293504171ff604f506926afa3503ec962623771eb5e305e5"
+    },
+    {
+     "group": "g-ward-k_inbox341",
+     "id": "ward-k_inbox341",
+     "quarantined": null,
+     "rank_key": "2a541ad506450146717ebc070cd9b1d3a6be92a9047d6f1d73d99e515fe47a92"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox_101",
+     "id": "schoolcraft-d_inbox_101",
+     "quarantined": null,
+     "rank_key": "2fe0f69f1e8b4b54d537601e0d3cbf4c207754563ddfd45cfb724311cc351aaf"
+    },
+    {
+     "group": "g-buy-r_inbox1083",
+     "id": "buy-r_inbox1083",
+     "quarantined": null,
+     "rank_key": "32127f4f801a72562f44f45a00b1310a696f5171f60cf8762483ff5fecaecfa9"
+    },
+    {
+     "group": "g-lavorato-j_inbox332",
+     "id": "lavorato-j_inbox332",
+     "quarantined": null,
+     "rank_key": "39caefc1da577fce2e33bea18e38a648ea781da834bdbc3f12fed4454278f8fe"
+    },
+    {
+     "group": "g-mann-k_inbox22",
+     "id": "mann-k_inbox22",
+     "quarantined": null,
+     "rank_key": "3a06bc8a3c6d15b4a5280a8d2b32b09c59cd00db0c838e4662222eed4ba3ff6e"
+    },
+    {
+     "group": "g-smith-m_inbox199",
+     "id": "smith-m_inbox202",
+     "quarantined": null,
+     "rank_key": "3a0afac076df0f3becaaaa8cde555435513ebd816a796ceabcbc6ada5adbc02c"
+    },
+    {
+     "group": "g-donoho-l_inbox149",
+     "id": "donoho-l_inbox149",
+     "quarantined": null,
+     "rank_key": "3db1b15545669b019c76e14ec873cdc781c6a9870756daf429da2eca99bb48b8"
+    },
+    {
+     "group": "g-rapp-b_inbox_16",
+     "id": "rapp-b_inbox_16",
+     "quarantined": null,
+     "rank_key": "4391fa181c2920df362f9386b0ce2943f0a38d216c418f2816cde8464a94a15c"
+    },
+    {
+     "group": "g-skilling-j_inbox52",
+     "id": "skilling-j_inbox54",
+     "quarantined": null,
+     "rank_key": "43baaf054a0528e6a5ac7027ffd67353b64461eee1b22bb9bc03a662688f2358"
+    },
+    {
+     "group": "g-salisbury-h_inbox181",
+     "id": "salisbury-h_inbox181",
+     "quarantined": null,
+     "rank_key": "461b783441a0d37311bde254c78948c3fa314a9632ada925ab4ac2821e0c0610"
+    },
+    {
+     "group": "g-hodge-j_inbox447",
+     "id": "hodge-j_inbox447",
+     "quarantined": null,
+     "rank_key": "471937bde510370b1f8a6ad0a4c8d0d5aab132377902e8f61935a5dc1c46a552"
+    },
+    {
+     "group": "g-lavorato-j_inbox204",
+     "id": "lavorato-j_inbox204",
+     "quarantined": null,
+     "rank_key": "47c759b1c3aedab167efb9bf8526d23b8ab1c040fd0e013dab4c33f537710f52"
+    },
+    {
+     "group": "g-nemec-g_inbox60",
+     "id": "nemec-g_inbox60",
+     "quarantined": null,
+     "rank_key": "47ce562f6658f7c2d7013bd54c5c1766b0aa9d15230cb59dbb31b512c780da2b"
+    },
+    {
+     "group": "g-blair-l_inbox164",
+     "id": "blair-l_inbox164",
+     "quarantined": null,
+     "rank_key": "4986786d6f4b009ef6fbdcfa8451f9afddff2037d8d520ff39f003924d9790dc"
+    },
+    {
+     "group": "g-tycholiz-b_inbox326",
+     "id": "tycholiz-b_inbox326",
+     "quarantined": null,
+     "rank_key": "4a1b2df9d4617243e6aab6955f5721a637bfaa7bdec8839ef96fbf262c97458d"
+    },
+    {
+     "group": "g-white-s_inbox190",
+     "id": "white-s_inbox190",
+     "quarantined": null,
+     "rank_key": "4a44f7fbf6beff7a28341cfdf16e79570bf0f4a37ddbb0cebca85c446c0917f3"
+    },
+    {
+     "group": "g-germany-c_inbox185",
+     "id": "hayslett-r_inbox5",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "4f4a46f6650194c836128ece4e2f9b1b6a2f932a854ed43c4aa7007891ed8f68"
+    },
+    {
+     "group": "g-haedicke-m_inbox35",
+     "id": "haedicke-m_inbox35",
+     "quarantined": null,
+     "rank_key": "4f4b256377a49224d983aa7c07a55c6428cb100f5588060270573061e11c9441"
+    },
+    {
+     "group": "g-nemec-g_inbox1181",
+     "id": "nemec-g_inbox1181",
+     "quarantined": null,
+     "rank_key": "4f50fa6079a2f51591f84082e8f7c5d8e8e5eb766ee5da68d64dbd4d41138573"
+    },
+    {
+     "group": "g-nemec-g_inbox1111",
+     "id": "nemec-g_inbox1111",
+     "quarantined": null,
+     "rank_key": "4f610ea041dae2f6f639c589b581c6854187aa67bcb0954f9f5fd9dd755bc13b"
+    },
+    {
+     "group": "g-heard-m_inbox_212",
+     "id": "heard-m_inbox_212",
+     "quarantined": null,
+     "rank_key": "507613b3a5a2d971eaa883abdfd7f783adbc9c7806c7fa7430a65906efc2e0d7"
+    },
+    {
+     "group": "g-nemec-g_inbox40",
+     "id": "nemec-g_inbox40",
+     "quarantined": null,
+     "rank_key": "50f5234f9fb0e9f60c9d6beeadcc8053f8327ce1fdd5b7219602c21f762367f1"
+    },
+    {
+     "group": "g-lokey-t_inbox734",
+     "id": "lokey-t_inbox734",
+     "quarantined": null,
+     "rank_key": "5810c193702471aa544650bc12d18851dacf4ff2d4d9cfe4222e092a7b10a5e5"
+    },
+    {
+     "group": "g-mccarty-d_inbox84",
+     "id": "mccarty-d_inbox84",
+     "quarantined": null,
+     "rank_key": "5bca7d078575bb4446ef2973bf43f9dfaf5a27daec861eb8585d4cdffdf9580d"
+    },
+    {
+     "group": "g-salisbury-h_inbox480",
+     "id": "salisbury-h_inbox480",
+     "quarantined": null,
+     "rank_key": "608080c7aca45ced504b89fd31367531be24884039f5d854735b5313711bc09c"
+    },
+    {
+     "group": "g-kaminski-v_inbox_182",
+     "id": "kaminski-v_inbox_182",
+     "quarantined": null,
+     "rank_key": "6276f0c74719de1dc329e80fe3fb10e05425ac6eab997dfc4383fd370e2ebf3a"
+    },
+    {
+     "group": "g-buy-r_inbox678",
+     "id": "buy-r_inbox706",
+     "quarantined": null,
+     "rank_key": "6626149d1206f0c952c535e69ebc30636e064486e2ea6060264b11886af567fb"
+    },
+    {
+     "group": "g-sager-e_inbox355",
+     "id": "sager-e_inbox355",
+     "quarantined": null,
+     "rank_key": "671dd5b5c5aa60f28ce15dae6033666900a5dea08f1c73c444f1fbc297844ef5"
+    },
+    {
+     "group": "g-ybarbo-p_inbox42",
+     "id": "ybarbo-p_inbox42",
+     "quarantined": null,
+     "rank_key": "67c81cdca536a5fd2d539e489e68f6ece3e6b39bad49c908e9169fa1bea53ef6"
+    },
+    {
+     "group": "g-shackleton-s_inbox678",
+     "id": "shackleton-s_inbox678",
+     "quarantined": null,
+     "rank_key": "6858411c75f25e1b0566266dc32387f3bcc6f16a7f9005fc63603a74069b8087"
+    },
+    {
+     "group": "g-martin-t_inbox24",
+     "id": "martin-t_inbox24",
+     "quarantined": null,
+     "rank_key": "6a8e43e1781b76e6570a1eaaee87809d514aef7dc91f74c7612db78bd2391237"
+    },
+    {
+     "group": "g-wolfe-j_inbox35",
+     "id": "wolfe-j_inbox35",
+     "quarantined": null,
+     "rank_key": "6ad85c77c9ac221fb72623ff80aec69dbdcaf9c89625f2a2b16edd91787d5f3e"
+    },
+    {
+     "group": "g-martin-t_inbox415",
+     "id": "martin-t_inbox415",
+     "quarantined": null,
+     "rank_key": "6afeb9201ab5ddcceb3f53509a617861d6aa7ea4cf39bff7880c3663c80fad60"
+    },
+    {
+     "group": "g-rapp-b_inbox_36",
+     "id": "rapp-b_inbox_36",
+     "quarantined": null,
+     "rank_key": "6f0acc69067ac12833d2d951c45d576d44a629c048066bb4c9ce1bc9fde6722a"
+    },
+    {
+     "group": "g-corman-s_inbox_measurement1",
+     "id": "corman-s_inbox_measurement1",
+     "quarantined": null,
+     "rank_key": "714174597241627071d14ed54f837ab82393335ec04e39c0d9dbf58e062fba4b"
+    },
+    {
+     "group": "g-kaminski-v_inbox657",
+     "id": "kaminski-v_inbox657",
+     "quarantined": null,
+     "rank_key": "740c5c7fdadc8023cde2fd26354316ee96e0af8e3660d7b7f2d8472a37ff88e5"
+    },
+    {
+     "group": "g-steffes-j_inbox255",
+     "id": "steffes-j_inbox255",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "741e699dab192c19b4f8795dafde72dacef49052e6eef53415c01cf45113bfe1"
+    },
+    {
+     "group": "g-buy-r_inbox904",
+     "id": "buy-r_inbox904",
+     "quarantined": null,
+     "rank_key": "7678637de1515ac5fff2e21373c768579fa969cebf5ef8bc7c269141a4235f30"
+    },
+    {
+     "group": "g-mims-thurston-p_inbox197",
+     "id": "mims-thurston-p_inbox197",
+     "quarantined": null,
+     "rank_key": "76b9c42cdb0f4e72e4e0a0f434b2fba9c07eb4043a1a1b3f556c1d3a2afd8810"
+    },
+    {
+     "group": "g-mclaughlin-e_inbox155",
+     "id": "mclaughlin-e_inbox155",
+     "quarantined": null,
+     "rank_key": "773a5dc468d3f6d1958266f45fa7ea3371b18b378db0815fad2e3a11d1f64320"
+    },
+    {
+     "group": "g-watson-k_inbox499",
+     "id": "watson-k_inbox499",
+     "quarantined": null,
+     "rank_key": "7796c78cd74fcc78636e8228de89cad69534effb9904f5a4b12e4ca16c2b4eff"
+    },
+    {
+     "group": "g-ward-k_inbox53",
+     "id": "ward-k_inbox_82",
+     "quarantined": null,
+     "rank_key": "78882a7a519c6211b8b0f3ba19e4ea4f4b1e49e449462628388e3e897f67bc87"
+    },
+    {
+     "group": "g-lokey-t_inbox_864",
+     "id": "lokey-t_inbox_864",
+     "quarantined": null,
+     "rank_key": "7a55a3d822587ea2956326cf38b8af418015c1c9df6ce9ee867d5d7eb31ef8b0"
+    },
+    {
+     "group": "g-crandell-s_inbox99",
+     "id": "crandell-s_inbox99",
+     "quarantined": null,
+     "rank_key": "7a6ab377418f1d6e52a45260f0b3b3acbeef23261a8d7d0b6ccdba9713a68175"
+    },
+    {
+     "group": "g-smith-m_inbox100",
+     "id": "smith-m_inbox100",
+     "quarantined": null,
+     "rank_key": "7cdc62d94af19dd9c4b3fad43daf7804ec571844e7453aa6525c26ccebc80e44"
+    },
+    {
+     "group": "g-crandell-s_inbox_rto_west3",
+     "id": "crandell-s_inbox_rto_west3",
+     "quarantined": null,
+     "rank_key": "7e7ec13b6f110bff52b27dcdf4e10c6b10469ca801c34ffb9a13dba0ac08e2ca"
+    },
+    {
+     "group": "g-mann-k_inbox123",
+     "id": "mann-k_inbox123",
+     "quarantined": null,
+     "rank_key": "8f468d47bb5ac99ae4a90ce86cc324b086e677718c74cb786a52e7cace9b0349"
+    },
+    {
+     "group": "g-corman-s_inbox47",
+     "id": "corman-s_inbox47",
+     "quarantined": null,
+     "rank_key": "91d90f9da95bf8a5d78dd4ed726caa2563f251434f1ba3155da0177a0818d52c"
+    },
+    {
+     "group": "g-lay-k_inbox187",
+     "id": "lay-k_inbox187",
+     "quarantined": null,
+     "rank_key": "924fc224fe58a4676905b59bf9cd17993864a3a4ccc5a9a28222274072a53bcf"
+    },
+    {
+     "group": "g-mccarty-d_inbox13",
+     "id": "mccarty-d_inbox13",
+     "quarantined": null,
+     "rank_key": "93bad7cb7f8bf1fda2d5e0ce7e61aecf1d7183e4d23614226cb4ffe59572f1f6"
+    },
+    {
+     "group": "g-taylor-m_inbox_ev2",
+     "id": "taylor-m_inbox_ev2",
+     "quarantined": null,
+     "rank_key": "94be71cfc34d5d366759d4edaf36f1b02aeb876c017c61d603c73a02911957da"
+    },
+    {
+     "group": "g-rapp-b_inbox378",
+     "id": "rapp-b_inbox378",
+     "quarantined": null,
+     "rank_key": "980e219caa413c470316e9c676c4465c197989c799d941d3c761aa2e42e618ce"
+    },
+    {
+     "group": "g-white-s_inbox197",
+     "id": "white-s_inbox197",
+     "quarantined": null,
+     "rank_key": "98bbb7106883135d475cae1265b57c6807671ed1f9171c62a29c2230b98fe4aa"
+    },
+    {
+     "group": "g-germany-c_inbox145",
+     "id": "germany-c_inbox145",
+     "quarantined": null,
+     "rank_key": "9bebfe348d028845d51d77b5745f9d20075702146a9a70daf3a2e432485fe772"
+    },
+    {
+     "group": "g-mclaughlin-e_inbox202",
+     "id": "mclaughlin-e_inbox205",
+     "quarantined": null,
+     "rank_key": "9cf692a7e9f613a126dfabe9c97ae11289b8dceb9ec80a7a4d84f0ae3250cc70"
+    },
+    {
+     "group": "g-germany-c_inbox185",
+     "id": "tycholiz-b_inbox558",
+     "quarantined": "cross_split_story_group",
+     "rank_key": "9d82fed6aa233e2bae36b3074c70b9eeeea5704504b5fed56077adf5d3749d88"
+    },
+    {
+     "group": "g-derrick-j_inbox84",
+     "id": "derrick-j_inbox84",
+     "quarantined": null,
+     "rank_key": "a055521f3aba590ef6162dff66bd345485dac948441e52e8152a8e8446b91111"
+    },
+    {
+     "group": "g-kaminski-v_inbox254",
+     "id": "kaminski-v_inbox_254",
+     "quarantined": null,
+     "rank_key": "a1672ed2dcb50e541f006a7f222e0cb1d9c37e02feb361f742dce65bdb35913c"
+    },
+    {
+     "group": "g-dasovich-j_inbox576",
+     "id": "dasovich-j_inbox576",
+     "quarantined": null,
+     "rank_key": "a4a675166d62d963a80ebd803df289d7281a589510319681bf34146e6b9c7b5b"
+    },
+    {
+     "group": "g-ward-k_inbox57",
+     "id": "ward-k_inbox57",
+     "quarantined": null,
+     "rank_key": "a4e3df9eb8d701bbf9e9affd16e82cb0fd7ffea71c3730b97d356c2a99193a54"
+    },
+    {
+     "group": "g-watson-k_inbox440",
+     "id": "watson-k_inbox440",
+     "quarantined": null,
+     "rank_key": "a55a7aa3b0bc8f282184f0a5c6ec0ccecd047aef6b428412ae777d6a8c2b6445"
+    },
+    {
+     "group": "g-buy-r_inbox322",
+     "id": "buy-r_inbox322",
+     "quarantined": null,
+     "rank_key": "a723614279b4665990144347467d13e779d763792e06d75b10763fef1190cfe2"
+    },
+    {
+     "group": "g-rapp-b_inbox_309",
+     "id": "rapp-b_inbox_309",
+     "quarantined": null,
+     "rank_key": "a84ac912e5e2b162d0555539301be4c7a11d1cc5461011ccf83ada74d4aa7bbb"
+    },
+    {
+     "group": "g-campbell-l_inbox429",
+     "id": "campbell-l_inbox429",
+     "quarantined": null,
+     "rank_key": "aa11e384369e0b77ef476aca139ea3a6a823f99be5d3403ad17e52f06fad8a5c"
+    },
+    {
+     "group": "g-sager-e_inbox819",
+     "id": "sager-e_inbox819",
+     "quarantined": null,
+     "rank_key": "aa8806737665d8881b8c9d8c7be16f26ed58fce5a1d80e65303ff8239bf542a5"
+    },
+    {
+     "group": "g-parks-j_inbox286",
+     "id": "parks-j_inbox286",
+     "quarantined": null,
+     "rank_key": "abfa8fa59eaa0406931b4937430485d73311d519564d3bbfe4dd73c7415ef008"
+    },
+    {
+     "group": "g-cash-m_inbox293",
+     "id": "cash-m_inbox293",
+     "quarantined": null,
+     "rank_key": "ac698e9a9ed7e8593d1ceb1c93d3c54454c7ff98aeb3c500f353ca721c9b68ea"
+    },
+    {
+     "group": "g-skilling-j_inbox137",
+     "id": "skilling-j_inbox137",
+     "quarantined": null,
+     "rank_key": "ae2de43ff6ed2e0f26df8150e8c6dc69458978e4f4adb887c23f5a7530afcb7b"
+    },
+    {
+     "group": "g-martin-t_inbox130",
+     "id": "martin-t_inbox130",
+     "quarantined": null,
+     "rank_key": "b4a000746f5c8935257ab1251f46ea971e7c3de81ff2d1f5483ffe7735fa14f7"
+    },
+    {
+     "group": "g-watson-k_inbox9",
+     "id": "watson-k_inbox9",
+     "quarantined": null,
+     "rank_key": "b7a628955daabd90a798207bdf2711f95172c9ef441b339505962dc1172074a6"
+    },
+    {
+     "group": "g-parks-j_inbox404",
+     "id": "parks-j_inbox404",
+     "quarantined": null,
+     "rank_key": "b8a63a3cc4b125a05dab8bc2b5829a61c4169fb3f2b344bc7a4002a1d0bec5da"
+    },
+    {
+     "group": "g-donoho-l_inbox221",
+     "id": "donoho-l_inbox221",
+     "quarantined": null,
+     "rank_key": "ba92f0846a3c00b59b225247949ff91e6e4ffd6927e02f31cbe3849fc48e77ef"
+    },
+    {
+     "group": "g-parks-j_inbox_302",
+     "id": "parks-j_inbox_302",
+     "quarantined": null,
+     "rank_key": "bc216c79207cc3a975b3f4bff2b158b849d20116fc4ef9c0146f655b160ff17d"
+    },
+    {
+     "group": "g-donoho-l_inbox_junk_file321",
+     "id": "donoho-l_inbox_junk_file321",
+     "quarantined": null,
+     "rank_key": "bcc9b6adcd709cd8b42141ec709cb0f177af63fd636ce1c1247551152bf32a29"
+    },
+    {
+     "group": "g-heard-m_inbox_master_netting3",
+     "id": "heard-m_inbox_master_netting3",
+     "quarantined": null,
+     "rank_key": "bdfd49355182f1d68cf4823293f8283e6f43d04805c8da1b879d5d7610d104e1"
+    },
+    {
+     "group": "g-wolfe-j_inbox89",
+     "id": "wolfe-j_inbox89",
+     "quarantined": null,
+     "rank_key": "bfe01d22fa172cc842e959fed12060b3e769bb4bd7ed8797a0584e9b004028fa"
+    },
+    {
+     "group": "g-rapp-b_inbox335",
+     "id": "rapp-b_inbox335",
+     "quarantined": null,
+     "rank_key": "ca0de89bde55e0100ccb063333d2f6f7bd3364c14c1282d6b159fb0f28fd5cfa"
+    },
+    {
+     "group": "g-wolfe-j_inbox211",
+     "id": "wolfe-j_inbox211",
+     "quarantined": null,
+     "rank_key": "cb2cb490e1abb528cd514bc1fab420b7b5a9628541f12f001f05762957565db1"
+    },
+    {
+     "group": "g-dasovich-j_inbox372",
+     "id": "dasovich-j_inbox372",
+     "quarantined": null,
+     "rank_key": "cba5b53934a0fc00b2e8ec1b640a7a77128b17821f673664abebb4d132c6a8c8"
+    },
+    {
+     "group": "g-crandell-s_inbox189",
+     "id": "crandell-s_inbox189",
+     "quarantined": null,
+     "rank_key": "cc239d28e912b218d3342d063f0e03909ae8a819600c8d89e239c637e6422e5e"
+    },
+    {
+     "group": "g-kaminski-v_inbox_57",
+     "id": "kaminski-v_inbox_57",
+     "quarantined": null,
+     "rank_key": "cf011536d134bfcf9cda3ab50f47906ba3ed82882a5b206e23455b534f2344f3"
+    },
+    {
+     "group": "g-keiser-k_inbox224",
+     "id": "keiser-k_inbox224",
+     "quarantined": null,
+     "rank_key": "d016043bb278b7c22a5e99d467e44f2223c5622715153c601b7f33ca4fbeacfd"
+    },
+    {
+     "group": "g-corman-s_inbox_archives125",
+     "id": "corman-s_inbox_archives125",
+     "quarantined": null,
+     "rank_key": "d08b38277532f7eeb3b2d05c554618e5ff79d1341f4cb3b2780db7a9a3f29e3c"
+    },
+    {
+     "group": "g-sager-e_inbox121",
+     "id": "sager-e_inbox121",
+     "quarantined": null,
+     "rank_key": "d1d3c9d0159f34453d6f309f564c9ee8f0330be712e6d5a604d1284b262d40ac"
+    },
+    {
+     "group": "g-bass-e_inbox152",
+     "id": "bass-e_inbox152",
+     "quarantined": null,
+     "rank_key": "d53b614061ffff72df99f74e229366bda6479fb98ac91764cd8a03c9e880b5e5"
+    },
+    {
+     "group": "g-nemec-g_inbox1562",
+     "id": "nemec-g_inbox1562",
+     "quarantined": null,
+     "rank_key": "d9ff46e5fe834dcc060af92d4203c6d576b56a3236349fa773e6812ba97db5f1"
+    },
+    {
+     "group": "g-lavorato-j_inbox224",
+     "id": "lavorato-j_inbox224",
+     "quarantined": null,
+     "rank_key": "da6eb095730149ae730c298a288eae26525b85523aa2aaf2b955af1bd264a4c2"
+    },
+    {
+     "group": "g-lavorato-j_inbox81",
+     "id": "lavorato-j_inbox81",
+     "quarantined": null,
+     "rank_key": "daa3c4e8375e83597975d79026a7a6018eda7870de48e5e43ba1df835dd93174"
+    },
+    {
+     "group": "g-crandell-s_inbox158",
+     "id": "mccarty-d_inbox7",
+     "quarantined": null,
+     "rank_key": "dbbe5a85e4b31ef3de1673ecf6348ec8c2293e94b5fa4ed773b43c92f5480274"
+    },
+    {
+     "group": "g-blair-l_inbox94",
+     "id": "blair-l_inbox94",
+     "quarantined": null,
+     "rank_key": "e18d464a4b93c3b7a38e0c97100dde1f49287e3ac62f595f135690cd22f901bb"
+    },
+    {
+     "group": "g-kaminski-v_inbox228",
+     "id": "kaminski-v_inbox228",
+     "quarantined": null,
+     "rank_key": "e2d6b9afa7cd1566c5c2f54c3abc72711632665b68373440b8f22baab565789d"
+    },
+    {
+     "group": "g-giron-d_inbox431",
+     "id": "giron-d_inbox431",
+     "quarantined": null,
+     "rank_key": "e42b40936da18692715bacd1ef347a703add7522f858449cc02417946c48462f"
+    },
+    {
+     "group": "g-rapp-b_inbox_397",
+     "id": "rapp-b_inbox_397",
+     "quarantined": null,
+     "rank_key": "e499d8be49767f89c1248ad2b6f5a95d19ac0e6940d97dc9071e31615da35998"
+    },
+    {
+     "group": "g-shackleton-s_inbox802",
+     "id": "shackleton-s_inbox802",
+     "quarantined": null,
+     "rank_key": "e4b8374868347b4d3bcca927766b267476b4f7df0801e3289474f616d7f66bc3"
+    },
+    {
+     "group": "g-germany-c_inbox261",
+     "id": "germany-c_inbox261",
+     "quarantined": null,
+     "rank_key": "e6318ba033d457d33df3bdf95af94e1e718fc0ab1ae9fb354eec681e007bad6d"
+    },
+    {
+     "group": "g-heard-m_inbox85",
+     "id": "heard-m_inbox85",
+     "quarantined": null,
+     "rank_key": "e6b7798c165c109c2fb8aeaaae94e076fae5054ef6646d11adf90d669ecb1ed9"
+    },
+    {
+     "group": "g-heard-m_inbox_master_netting296",
+     "id": "heard-m_inbox_master_netting296",
+     "quarantined": null,
+     "rank_key": "e9362a14b146d1645097ab65a04966b40e24ab45bada40cef4a5c344dfaecfcb"
+    },
+    {
+     "group": "g-martin-t_inbox64",
+     "id": "martin-t_inbox64",
+     "quarantined": null,
+     "rank_key": "e9c3b4d1113c4ce9f821398ae1a535cfa5160938bc330d531df1e1f73b174b88"
+    },
+    {
+     "group": "g-donoho-l_inbox_junk_file331",
+     "id": "donoho-l_inbox_junk_file332",
+     "quarantined": null,
+     "rank_key": "eaf070d9063309307ae02084c8278652cd5cfe19a7274b3b86344c6441233aad"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox_junk277",
+     "id": "schoolcraft-d_inbox_junk277",
+     "quarantined": null,
+     "rank_key": "eb22e21c4004810ff0cae7ec00c0c88129a430369a86970a8cd824041d192c4f"
+    },
+    {
+     "group": "g-lay-k_inbox_40",
+     "id": "lay-k_inbox_40",
+     "quarantined": null,
+     "rank_key": "ec201dddb3a9b3918c91e32a251ab69785c868c17614c793d8a3428a69e13f78"
+    },
+    {
+     "group": "g-reitmeyer-j_inbox92",
+     "id": "reitmeyer-j_inbox92",
+     "quarantined": null,
+     "rank_key": "ed1d694ee068766c50094f372a141f91f3da7157cd93944402a77228a3cbd3da"
+    },
+    {
+     "group": "g-parks-j_inbox241",
+     "id": "parks-j_inbox241",
+     "quarantined": null,
+     "rank_key": "ee5032aae965eedc1cc06ebd406d52d15344d78917ac645b1f404e3ebbad5913"
+    },
+    {
+     "group": "g-cash-m_inbox177",
+     "id": "cash-m_inbox177",
+     "quarantined": null,
+     "rank_key": "f031519ec766a286705dc9d91318d20eeab3f85c7918a4bff6403486af59af87"
+    },
+    {
+     "group": "g-buy-r_inbox38",
+     "id": "buy-r_inbox38",
+     "quarantined": null,
+     "rank_key": "f0ed58d9b187b83ad1e0fa4e7ff6d70d0f2e7b2347e8d1cce898959d69a8c910"
+    },
+    {
+     "group": "g-jones-t_inbox488",
+     "id": "jones-t_inbox488",
+     "quarantined": null,
+     "rank_key": "f247347c39c6e6acefe8c7b8cf9add4c209876f0d4e03fb249154aea9603a2f9"
+    },
+    {
+     "group": "g-corman-s_inbox_archives351",
+     "id": "corman-s_inbox_archives351",
+     "quarantined": null,
+     "rank_key": "f3cfdc09e66974072ea4ce4ff2c778a74fe3d43ce943853b35da1241a68f3e90"
+    },
+    {
+     "group": "g-smith-m_inbox446",
+     "id": "smith-m_inbox446",
+     "quarantined": null,
+     "rank_key": "f46b46c6ad1987b268b705e81d2746bb1bda42ef211eff7a14bc57c178ea26cc"
+    },
+    {
+     "group": "g-schoolcraft-d_inbox_37",
+     "id": "schoolcraft-d_inbox_37",
+     "quarantined": null,
+     "rank_key": "f63a0530068caf941c9fddb07220e2a197622bc95c11763ef1a5071c0fcf020f"
+    },
+    {
+     "group": "g-watson-k_inbox252",
+     "id": "watson-k_inbox252",
+     "quarantined": null,
+     "rank_key": "fbd9ba15e9e44dc3d3b66a07fe664b0577e2152010092ce2e41ed55e38e8ebba"
+    },
+    {
+     "group": "g-ybarbo-p_inbox596",
+     "id": "ybarbo-p_inbox596",
+     "quarantined": null,
+     "rank_key": "fcb2c288ad777d8df01428a61cab08602fdb6b987581af63310aaaf7e49d9a8d"
+    },
+    {
+     "group": "g-corman-s_inbox_archives235",
+     "id": "corman-s_inbox_archives235",
+     "quarantined": null,
+     "rank_key": "fd8ce375d3900a04951ac566f40de8d63369b87c2ecfe3d6f4bed85113ff305c"
+    },
+    {
+     "group": "g-heard-m_inbox_16",
+     "id": "heard-m_inbox_16",
+     "quarantined": null,
+     "rank_key": "ff3dede73be4d72033c70b2c81ad513a5be44f457feea0cadcad6fd719d9b2b5"
+    },
+    {
+     "group": "g-keiser-k_inbox178",
+     "id": "keiser-k_inbox178",
+     "quarantined": null,
+     "rank_key": "ffe11feae00f77dcde36c98126ef6b6c8e09efb5b9df1a3cb23a65aaa990c8e1"
+    }
+   ]
+  }
+ },
+ "rules": "RULES.md section 3",
+ "split": "dev",
+ "threads_in_split": 150
+}

@@ -1,0 +1,15 @@
+{
+ "combined": "6a662181d68c222f6bbc3e500c6bc1dc9be43f16f0f5d07fc95708dd838e0208",
+ "files": {
+  "dataset/validation/val-a/expected.json": "c8df3c413a008d92dff3be7b7c0a9927cf5e534b9e99e4279877e84d2b71cf4f",
+  "dataset/validation/val-a/week.json": "5aaaed1a00cf258fbc978f813543b0805975cecf1cfe0ad69842e3912d2444a0",
+  "dataset/validation/val-b/expected.json": "de9b23b3234e6cbbbd1030285a33f97c824d6d7cca385d0090fea1d2ab0b42fd",
+  "dataset/validation/val-b/week.json": "f026e71c13c74a188151e7b281d7b314d7b2931334d92773bbb84e0318d6b028",
+  "manifests/ami-validation.json": "605ea457b4f41a2400cca01bf517f07193589eea9b8a9f383f3cf2b7320bffbe",
+  "manifests/facts-validation.json": "ff9e9f50afa881c7c06e3a37b24ecc5380adadac955f91677b8bbf9debb0bde3",
+  "manifests/mailex-candidates-dev.json": "c28ccc32d71bb4969c3b7af19cc1e36903c770984b2f6a78b5be0d2f7eb4ce3c",
+  "manifests/selection-validation.json": "b35ae7dbd257a21ec54ee4d0399b595f68e0c807bf82c93ed5182a16d775d6c6"
+ },
+ "split": "validation",
+ "version": "kclaw-week-v1"
+}

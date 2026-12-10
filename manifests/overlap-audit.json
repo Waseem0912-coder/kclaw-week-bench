@@ -1,0 +1,68 @@
+{
+ "checked": {
+  "accounts": [
+   26,
+   24
+  ],
+  "derived_story_ids": [
+   16,
+   16
+  ],
+  "donor_ids": [
+   2,
+   2
+  ],
+  "households": [
+   2,
+   2
+  ],
+  "persona_names": [
+   26,
+   24
+  ],
+  "source_rows": [
+   568,
+   588
+  ],
+  "story_groups": [
+   8,
+   8
+  ],
+  "templates": [
+   2,
+   2
+  ],
+  "threads": [
+   8,
+   8
+  ]
+ },
+ "pass": true,
+ "registry_violations": 0,
+ "self_test": {
+  "clean_pass": true,
+  "inserted_duplicate": {
+   "accounts": "caught",
+   "derived_story_ids": "caught",
+   "donor_ids": "caught",
+   "households": "caught",
+   "persona_names": "caught",
+   "source_rows": "caught",
+   "story_groups": "caught",
+   "templates": "caught",
+   "threads": "caught"
+  },
+  "ok": true
+ },
+ "shared_counts": {
+  "accounts": 0,
+  "derived_story_ids": 0,
+  "donor_ids": 0,
+  "households": 0,
+  "persona_names": 0,
+  "source_rows": 0,
+  "story_groups": 0,
+  "templates": 0,
+  "threads": 0
+ }
+}

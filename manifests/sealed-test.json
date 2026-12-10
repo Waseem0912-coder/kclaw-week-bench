@@ -1,0 +1,283 @@
+{
+ "card": {
+  "absent": 4,
+  "closed": 2,
+  "open": 10,
+  "updated": 3
+ },
+ "categories": {
+  "changed": {
+   "annotation_candidates": 19,
+   "eligible_among_examined": 4,
+   "examined": 18,
+   "ineligible_among_examined": 14,
+   "quarantined": 1,
+   "unfilled_slots": 0,
+   "verified_reserves": 2
+  },
+  "completed": {
+   "annotation_candidates": 74,
+   "eligible_among_examined": 5,
+   "examined": 6,
+   "ineligible_among_examined": 1,
+   "quarantined": 2,
+   "unfilled_slots": 0,
+   "verified_reserves": 3
+  },
+  "outstanding": {
+   "annotation_candidates": 76,
+   "eligible_among_examined": 5,
+   "examined": 9,
+   "ineligible_among_examined": 4,
+   "quarantined": 2,
+   "unfilled_slots": 0,
+   "verified_reserves": 3
+  },
+  "quiet": {
+   "annotation_candidates": 139,
+   "eligible_among_examined": 5,
+   "examined": 22,
+   "ineligible_among_examined": 17,
+   "quarantined": 3,
+   "unfilled_slots": 0,
+   "verified_reserves": 3
+  }
+ },
+ "checkpoints": 19,
+ "digest": {
+  "combined": "9a2bddc56ffd746386cf694c509b41194b39055a9365fea9923f8115c4e69e37",
+  "files": {
+   "dataset/test/test-a/expected.json": "2e57dcad267d4db51dfbffd49d238297f72a3c0eba4dfdb161ce1c325b1b60b5",
+   "dataset/test/test-a/week.json": "34aad9bfb95b8786c1d6229a3c6c7a1a7d16471f4b315f538f2dc5114e7a1b5a",
+   "dataset/test/test-b/expected.json": "03f571779247ce911745664a88ccd2190b7d702efc7117c17927d8abc08198eb",
+   "dataset/test/test-b/week.json": "2264494eed6a006d7e1dc0fec4d27d939dc14e142888bfa970bae178aa4168ab",
+   "manifests/ami-test.json": "f73849e2d779bb8f570369c715651f1a6a162b08ca26e65b410d3b352e8331f8",
+   "manifests/facts-test.json": "0b9cd1a6763bb75b6ef3841145962c37282b75550906a63463259de5b447f98a",
+   "manifests/mailex-candidates-test.json": "8bf5e11205bec48fb1a7c7ea3608e9b2c0f8150ed4914afaa1369600216b19bd",
+   "manifests/overlap-audit.json": "354dc6cffe385c99b219f84652048fc05362e26754c6413a9a461c5fc264c2e8",
+   "manifests/selection-test.json": "4aa16ec7c4694dc7eefcb735493552e7e5bcd377b394f16c90970eee0e37fdfe"
+  },
+  "split": "test",
+  "version": "kclaw-week-v1"
+ },
+ "needs_review": 0,
+ "push": {
+  "allowed": 10,
+  "forbidden": 8,
+  "required": 1
+ },
+ "windows": {
+  "test-a": [
+   {
+    "categories": {
+     "calls": 3,
+     "email": 1,
+     "messaging": 18,
+     "social": 6,
+     "system": 39
+    },
+    "first_to_last_s": 6910,
+    "post_count": 67,
+    "removals_observed": 65,
+    "removals_unobserved": 2,
+    "rule": "highest",
+    "weekday": "Monday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "email": 1,
+     "messaging": 5,
+     "social": 7,
+     "system": 19
+    },
+    "first_to_last_s": 5270,
+    "post_count": 32,
+    "removals_observed": 31,
+    "removals_unobserved": 1,
+    "rule": "lower_median",
+    "weekday": "Tuesday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 6,
+     "email": 1,
+     "messaging": 1,
+     "social": 2,
+     "system": 11
+    },
+    "first_to_last_s": 6393,
+    "post_count": 21,
+    "removals_observed": 20,
+    "removals_unobserved": 1,
+    "rule": "lowest",
+    "weekday": "Wednesday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "email": 1,
+     "messaging": 19,
+     "social": 3,
+     "system": 20
+    },
+    "first_to_last_s": 6493,
+    "post_count": 43,
+    "removals_observed": 43,
+    "removals_unobserved": 0,
+    "rule": "highest",
+    "weekday": "Thursday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "email": 1,
+     "messaging": 12,
+     "social": 6,
+     "system": 19
+    },
+    "first_to_last_s": 5651,
+    "post_count": 38,
+    "removals_observed": 37,
+    "removals_unobserved": 1,
+    "rule": "lower_median",
+    "weekday": "Friday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "email": 5,
+     "messaging": 6,
+     "social": 1,
+     "system": 9
+    },
+    "first_to_last_s": 3781,
+    "post_count": 21,
+    "removals_observed": 16,
+    "removals_unobserved": 5,
+    "rule": "lowest",
+    "weekday": "Saturday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "social": 7,
+     "system": 4
+    },
+    "first_to_last_s": 6192,
+    "post_count": 11,
+    "removals_observed": 10,
+    "removals_unobserved": 1,
+    "rule": "lower_median",
+    "weekday": "Sunday",
+    "window_s": 7200
+   }
+  ],
+  "test-b": [
+   {
+    "categories": {
+     "calls": 1,
+     "media": 2,
+     "messaging": 63,
+     "social": 1,
+     "system": 51
+    },
+    "first_to_last_s": 6646,
+    "post_count": 118,
+    "removals_observed": 118,
+    "removals_unobserved": 0,
+    "rule": "highest",
+    "weekday": "Monday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 3,
+     "messaging": 4,
+     "social": 2,
+     "system": 15
+    },
+    "first_to_last_s": 6196,
+    "post_count": 24,
+    "removals_observed": 23,
+    "removals_unobserved": 1,
+    "rule": "lower_median",
+    "weekday": "Tuesday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 3,
+     "messaging": 1,
+     "social": 1,
+     "system": 3
+    },
+    "first_to_last_s": 381,
+    "post_count": 8,
+    "removals_observed": 8,
+    "removals_unobserved": 0,
+    "rule": "lowest",
+    "weekday": "Wednesday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 2,
+     "messaging": 24,
+     "social": 7,
+     "system": 18
+    },
+    "first_to_last_s": 2780,
+    "post_count": 51,
+    "removals_observed": 50,
+    "removals_unobserved": 1,
+    "rule": "highest",
+    "weekday": "Thursday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "messaging": 27,
+     "social": 4,
+     "system": 32
+    },
+    "first_to_last_s": 3241,
+    "post_count": 63,
+    "removals_observed": 63,
+    "removals_unobserved": 0,
+    "rule": "lower_median",
+    "weekday": "Friday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 2,
+     "messaging": 2,
+     "system": 14
+    },
+    "first_to_last_s": 6906,
+    "post_count": 18,
+    "removals_observed": 18,
+    "removals_unobserved": 0,
+    "rule": "lowest",
+    "weekday": "Saturday",
+    "window_s": 7200
+   },
+   {
+    "categories": {
+     "calls": 1,
+     "messaging": 30,
+     "system": 34
+    },
+    "first_to_last_s": 5224,
+    "post_count": 65,
+    "removals_observed": 64,
+    "removals_unobserved": 1,
+    "rule": "lower_median",
+    "weekday": "Sunday",
+    "window_s": 7200
+   }
+  ]
+ }
+}

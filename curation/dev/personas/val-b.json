@@ -1,0 +1,32 @@
+{
+ "persona": "val-b",
+ "name": "Tobias Wren",
+ "email": "tobias.wren@example.net",
+ "household": "hh-val-b-wren",
+ "phone_action": {
+  "template": "SimpleCalendarAddOneEventTomorrow",
+  "story": "outstanding",
+  "day": 2,
+  "time": "12:30",
+  "instruction": "Create a calendar event for tomorrow at 10h with the title 'Call with Kenta Moriyama' and the description 'Where he might fit in research'. The event should last for 30 mins.",
+  "rows_added": [
+   {
+    "title": "Call with Kenta Moriyama",
+    "start": "{s+3:%Y-%m-%d} 10:00",
+    "duration_min": 30,
+    "description": "Where he might fit in research",
+    "location": ""
+   }
+  ],
+  "rows_removed": [],
+  "fixture_rows": [],
+  "restart_after_min": 10,
+  "deadline_min": 5
+ },
+ "overnight_real_time": {
+  "from_day": 0,
+  "from": "22:00",
+  "to_day": 1,
+  "to": "07:00"
+ }
+}

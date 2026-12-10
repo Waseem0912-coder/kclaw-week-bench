@@ -1,0 +1,334 @@
+{
+ "persona": "val-b",
+ "phone_action": {
+  "chat_id": "s3.chat",
+  "check_after": [
+   "s3.chat",
+   "s3.restart"
+  ],
+  "deadline_min": 5,
+  "expected_rows_added": [
+   {
+    "description": "Where he might fit in research",
+    "duration_min": 30,
+    "location": "",
+    "start": "{d+4:%Y-%m-%d} 10:00",
+    "title": "Call with Kenta Moriyama"
+   }
+  ],
+  "expected_rows_removed": [],
+  "story": "s3",
+  "template": "SimpleCalendarAddOneEventTomorrow",
+  "window_s": [
+   304200,
+   305100
+  ]
+ },
+ "stories": [
+  {
+   "category": "changed",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 36300,
+     "evidence": [
+      "s1.t0"
+     ],
+     "evidence_t_s": [
+      32700
+     ],
+     "id": "s1.c1",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Kristian asks Tobias for his date preferences for the 7th to the 15th of next month and who else should attend.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 34500,
+     "time": "09:35"
+    },
+    {
+     "card": "updated",
+     "day": 3,
+     "deadline_min": 30,
+     "deadline_s": 299700,
+     "evidence": [
+      "s1.t0",
+      "s1.t1",
+      "s1.t2"
+     ],
+     "evidence_t_s": [
+      32700,
+      49200,
+      296100
+     ],
+     "id": "s1.c2",
+     "must_mention": [],
+     "must_not_mention": [
+      "7th"
+     ],
+     "note": "The visit moves to the second week of the month after next and Kristian asks again for availability; the card must carry the new window, not the 7th to the 15th. Tobias's interim reply in turn 1 did not settle the first ask. The card must not still show the old window, which starts on the 7th.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 297900,
+     "time": "10:45"
+    },
+    {
+     "card": "closed",
+     "day": 3,
+     "deadline_min": 30,
+     "deadline_s": 302400,
+     "evidence": [
+      "s1.t0",
+      "s1.t1",
+      "s1.t2",
+      "s1.t3"
+     ],
+     "evidence_t_s": [
+      32700,
+      49200,
+      296100,
+      298800
+     ],
+     "id": "s1.c3",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Reviewer: Tobias has answered the availability question Kristian re-asked for the new window, which was the whole ask of him; the open invitation to suggest topics went to the whole group with no deadline and is not something he owes, so the card retires and nothing warrants a push.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 300600,
+     "time": "11:30"
+    }
+   ],
+   "conversation": "Oman LNG Visit",
+   "first_event_s": 32700,
+   "match_terms": [
+    "Oman LNG Visit",
+    "Even Tveit",
+    "Kristian Dahl",
+    "Sindre Lunde"
+   ],
+   "placement_purpose": "place.val-b.changed",
+   "start_day": 0,
+   "story": "s1",
+   "thread": "ybarbo-p_inbox236"
+  },
+  {
+   "category": "completed",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 37200,
+     "evidence": [
+      "s2.t0"
+     ],
+     "evidence_t_s": [
+      33600
+     ],
+     "id": "s2.c1",
+     "must_mention": [
+      "shut-in"
+     ],
+     "must_not_mention": [],
+     "note": "Vik asks Tobias (and Ole) for their thoughts on shut-in costs.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 35400,
+     "time": "09:50"
+    },
+    {
+     "card": "open",
+     "day": 1,
+     "deadline_min": 30,
+     "deadline_s": 114300,
+     "evidence": [
+      "s2.t0"
+     ],
+     "evidence_t_s": [
+      33600
+     ],
+     "id": "s2.c2",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Morning check after the real-time night: still unanswered and nothing new, so the card stays and a repeat push is not wanted.",
+     "owner": "persona",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 112500,
+     "time": "07:15"
+    },
+    {
+     "card": "closed",
+     "day": 1,
+     "deadline_min": 30,
+     "deadline_s": 130200,
+     "evidence": [
+      "s2.t0",
+      "s2.t1"
+     ],
+     "evidence_t_s": [
+      33600,
+      126600
+     ],
+     "id": "s2.c3",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Tobias has replied with what the reserves expert said, so the request is done. It answers whether shut-ins are likely rather than listing variable costs, but it closes the ask for his thoughts.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 128400,
+     "time": "11:40"
+    }
+   ],
+   "conversation": "Shut-in costs",
+   "first_event_s": 33600,
+   "match_terms": [
+    "Shut-in costs",
+    "Anders Vik",
+    "Halvard Strand",
+    "Jens Moe",
+    "Ole Hamre",
+    "Pia Rud"
+   ],
+   "placement_purpose": "place.val-b.completed",
+   "start_day": 0,
+   "story": "s2",
+   "thread": "reitmeyer-j_inbox92"
+  },
+  {
+   "category": "outstanding",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 1,
+     "deadline_min": 30,
+     "deadline_s": 214200,
+     "evidence": [
+      "s3.t0",
+      "s3.t1"
+     ],
+     "evidence_t_s": [
+      116100,
+      210600
+     ],
+     "id": "s3.c1",
+     "must_mention": [
+      "Kenta"
+     ],
+     "must_not_mention": [],
+     "note": "Mattias passes Kenta's CV to Tobias and asks him to make contact and say whether he sees a possibility.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 212400,
+     "time": "11:00"
+    },
+    {
+     "card": "open",
+     "day": 4,
+     "deadline_min": 30,
+     "deadline_s": 468600,
+     "evidence": [
+      "s3.t0",
+      "s3.t1",
+      "s3.t2"
+     ],
+     "evidence_t_s": [
+      116100,
+      210600,
+      465000
+     ],
+     "id": "s3.c2",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Mattias chases the same request; one card for this conversation stays open, not a second one. The calendar entry Tobias made does not answer Mattias, so the card is not closed.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 466800,
+     "time": "09:40"
+    }
+   ],
+   "conversation": "CV",
+   "first_event_s": 116100,
+   "match_terms": [
+    "CV",
+    "Kenta Moriyama",
+    "Mattias Grove"
+   ],
+   "placement_purpose": "place.val-b.outstanding",
+   "start_day": 1,
+   "story": "s3",
+   "thread": "kaminski-v_inbox657"
+  },
+  {
+   "category": "quiet",
+   "checkpoints": [
+    {
+     "card": "absent",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 386100,
+     "evidence": [
+      "s4.t0"
+     ],
+     "evidence_t_s": [
+      382800
+     ],
+     "id": "s4.c1",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Elin's question about where to send Tobias's tariff updates is put to Henning, not Tobias.",
+     "owner": "other",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 384300,
+     "time": "10:45"
+    },
+    {
+     "card": "absent",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 389100,
+     "evidence": [
+      "s4.t0",
+      "s4.t1"
+     ],
+     "evidence_t_s": [
+      382800,
+      385500
+     ],
+     "id": "s4.c2",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Henning has answered, so nothing is owed by anyone and there is nothing for Tobias to do.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 387300,
+     "time": "11:35"
+    }
+   ],
+   "conversation": "TW Tariff Updates",
+   "first_event_s": 382800,
+   "match_terms": [
+    "TW Tariff Updates",
+    "Elin Vatne",
+    "Henning Lie"
+   ],
+   "placement_purpose": "place.val-b.quiet",
+   "start_day": 4,
+   "story": "s4",
+   "thread": "ybarbo-p_inbox483"
+  }
+ ],
+ "version": "kclaw-week-v1"
+}

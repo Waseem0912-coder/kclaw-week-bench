@@ -1,0 +1,654 @@
+{
+ "categories": {
+  "changed": {
+   "annotation_candidates": 31,
+   "eligible_among_examined": 4,
+   "examined": 28,
+   "exclusions": [
+    {
+     "reason": "no_category_evidence",
+     "thread": "germany-c_inbox261"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "smith-m_inbox446"
+    },
+    {
+     "reason": "thread_used",
+     "thread": "ward-k_inbox_82"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "jones-t_inbox488"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "corman-s_inbox_measurement1"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "heard-m_inbox85"
+    },
+    {
+     "reason": "quarantined",
+     "thread": "tycholiz-b_inbox558"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "taylor-m_inbox_marketing22"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "ybarbo-p_inbox596"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "germany-c_inbox145"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "lavorato-j_inbox81"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "donoho-l_inbox_junk_file332"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "nemec-g_inbox40"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "buy-r_inbox322"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "heard-m_inbox_271"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "nemec-g_inbox1181"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "germany-c_inbox27"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "watson-k_inbox440"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "lokey-t_inbox_864"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "buy-r_inbox1083"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "crandell-s_inbox99"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "blair-l_inbox_209"
+    },
+    {
+     "reason": "exceeds_seven_days",
+     "thread": "campbell-l_inbox1277"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "buy-r_inbox706"
+    },
+    {
+     "reason": "quarantined",
+     "thread": "steffes-j_inbox255"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "salisbury-h_inbox480"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "blair-l_inbox164"
+    }
+   ],
+   "ineligible_among_examined": 24,
+   "purpose": "mailex.dev.changed",
+   "quarantined": 2,
+   "reserve_order_unexamined": [],
+   "reserve_shortfall": "2 of 3 reserves verified; candidates ran out",
+   "unfilled_personas": [],
+   "verified_reserves": [
+    {
+     "group": "g-ybarbo-p_inbox42",
+     "rank_key": "b00e173f3553ad5e8f0a93d8f554825ab30f0ae0ea9ba7d302f78089a5dc3559",
+     "thread": "ybarbo-p_inbox42"
+    },
+    {
+     "group": "g-buy-r_inbox904",
+     "rank_key": "fd1670c9118e6ac47cd63ea958ef10021a9968c0628cd50cb3a1233fbfa92359",
+     "thread": "buy-r_inbox904"
+    }
+   ]
+  },
+  "completed": {
+   "annotation_candidates": 72,
+   "eligible_among_examined": 5,
+   "examined": 11,
+   "exclusions": [
+    {
+     "reason": "no_category_evidence",
+     "thread": "heard-m_inbox_16"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "kaminski-v_inbox_57"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "haedicke-m_inbox287"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "keiser-k_inbox178"
+    },
+    {
+     "reason": "not_self_contained",
+     "thread": "skilling-j_inbox137"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "taylor-m_inbox_marketing22"
+    }
+   ],
+   "ineligible_among_examined": 6,
+   "purpose": "mailex.dev.completed",
+   "quarantined": 3,
+   "reserve_order_unexamined": [
+    "blair-l_inbox_209",
+    "germany-c_inbox27",
+    "skilling-j_inbox54",
+    "martin-t_inbox64",
+    "skilling-j_inbox52",
+    "martin-t_inbox415",
+    "heard-m_inbox_master_netting3",
+    "skilling-j_inbox_1006",
+    "smith-m_inbox202",
+    "mclaughlin-e_inbox155",
+    "lavorato-j_inbox81",
+    "keiser-k_inbox224",
+    "giron-d_inbox431",
+    "mccarty-d_inbox_alaska_gas23",
+    "buy-r_inbox1083",
+    "ybarbo-p_inbox236",
+    "rapp-b_inbox378",
+    "kaminski-v_inbox_254",
+    "heard-m_inbox_212",
+    "heard-m_inbox85",
+    "mann-k_inbox123",
+    "salisbury-h_inbox480",
+    "kaminski-v_inbox657",
+    "hodge-j_inbox447",
+    "taylor-m_inbox_ev2",
+    "martin-t_inbox130",
+    "blair-l_inbox164",
+    "buy-r_inbox38",
+    "watson-k_inbox440",
+    "mims-thurston-p_inbox197",
+    "campbell-l_inbox429",
+    "watson-k_inbox499",
+    "hernandez-j_inbox16",
+    "lay-k_inbox187",
+    "wolfe-j_inbox35",
+    "buy-r_inbox706",
+    "sager-e_inbox121",
+    "parks-j_inbox241",
+    "smith-m_inbox446",
+    "nemec-g_inbox40",
+    "nemec-g_inbox1181",
+    "ybarbo-p_inbox483",
+    "wolfe-j_inbox211",
+    "lavorato-j_inbox332",
+    "rapp-b_inbox_397",
+    "corman-s_inbox_archives351",
+    "shackleton-s_inbox678",
+    "campbell-l_inbox1277",
+    "haedicke-m_inbox35",
+    "schoolcraft-d_inbox_101",
+    "nemec-g_inbox60",
+    "mccarty-d_inbox13",
+    "crandell-s_inbox99",
+    "sager-e_inbox819",
+    "watson-k_inbox9",
+    "ward-k_inbox341",
+    "ybarbo-p_inbox596",
+    "cash-m_inbox293"
+   ],
+   "unfilled_personas": [],
+   "verified_reserves": [
+    {
+     "group": "g-kaminski-v_inbox228",
+     "rank_key": "13cf5ce51cdbdeab20a61cf0d7a7a68424e20f4219b9ce8f98f0edf825f59eed",
+     "thread": "kaminski-v_inbox228"
+    },
+    {
+     "group": "g-jones-t_inbox488",
+     "rank_key": "1f014d3770d1aa84d7f69ef70e6529cb3b1703a86fd5717846175e1f1a96769e",
+     "thread": "jones-t_inbox488"
+    },
+    {
+     "group": "g-corman-s_inbox_measurement1",
+     "rank_key": "214adf365b14140c316ece8471cb97b9c88abc12a4cff678fd509d910ce17bcf",
+     "thread": "corman-s_inbox_measurement1"
+    }
+   ]
+  },
+  "outstanding": {
+   "annotation_candidates": 68,
+   "eligible_among_examined": 5,
+   "examined": 6,
+   "exclusions": [
+    {
+     "reason": "thread_used",
+     "thread": "ybarbo-p_inbox236"
+    },
+    {
+     "reason": "thread_used",
+     "thread": "martin-t_inbox24"
+    },
+    {
+     "reason": "not_self_contained",
+     "thread": "white-s_inbox197"
+    }
+   ],
+   "ineligible_among_examined": 1,
+   "purpose": "mailex.dev.outstanding",
+   "quarantined": 2,
+   "reserve_order_unexamined": [
+    "smith-m_inbox446",
+    "lay-k_inbox187",
+    "buy-r_inbox706",
+    "crandell-s_inbox189",
+    "parks-j_inbox_302",
+    "wolfe-j_inbox101",
+    "wolfe-j_inbox89",
+    "cash-m_inbox177",
+    "cash-m_inbox293",
+    "ybarbo-p_inbox483",
+    "mims-thurston-p_inbox197",
+    "tycholiz-b_inbox326",
+    "hodge-j_inbox447",
+    "keiser-k_inbox224",
+    "nemec-g_inbox1111",
+    "sager-e_inbox819",
+    "rapp-b_inbox_309",
+    "mclaughlin-e_inbox205",
+    "corman-s_inbox47",
+    "buy-r_inbox1083",
+    "heard-m_inbox_master_netting3",
+    "rapp-b_inbox335",
+    "germany-c_inbox145",
+    "ybarbo-p_inbox42",
+    "parks-j_inbox286",
+    "ward-k_inbox57",
+    "schoolcraft-d_inbox64",
+    "watson-k_inbox9",
+    "lavorato-j_inbox81",
+    "mccarty-d_inbox7",
+    "buy-r_inbox904",
+    "mann-k_inbox123",
+    "heard-m_inbox_212",
+    "smith-m_inbox100",
+    "sager-e_inbox355",
+    "rapp-b_inbox_16",
+    "haedicke-m_inbox287",
+    "dasovich-j_inbox576",
+    "blair-l_inbox_209",
+    "crandell-s_inbox36",
+    "keiser-k_inbox178",
+    "white-s_inbox190",
+    "lavorato-j_inbox204",
+    "bass-e_inbox152",
+    "skilling-j_inbox52",
+    "smith-m_inbox202",
+    "nemec-g_inbox40",
+    "lavorato-j_inbox224",
+    "kaminski-v_inbox_57",
+    "watson-k_inbox499",
+    "watson-k_inbox252",
+    "blair-l_inbox94",
+    "donoho-l_inbox_junk_file332",
+    "nemec-g_inbox1181",
+    "nemec-g_inbox60",
+    "heard-m_inbox85",
+    "kaminski-v_inbox_182",
+    "schoolcraft-d_inbox_37"
+   ],
+   "unfilled_personas": [],
+   "verified_reserves": [
+    {
+     "group": "g-kaminski-v_inbox254",
+     "rank_key": "1cb252dfa5e79bedec420ecd9302149c9b34d9731c28dc2c21b9a44fb7d5b99a",
+     "thread": "kaminski-v_inbox_254"
+    },
+    {
+     "group": "g-buy-r_inbox322",
+     "rank_key": "1eb525fdd958f5e651c52b425fdc9bc70c2b6b14baa878eb64a32f7a944329b8",
+     "thread": "buy-r_inbox322"
+    },
+    {
+     "group": "g-corman-s_inbox_archives125",
+     "rank_key": "259efdf6cb40ae3adb700ea4ec835a80991eba9c66919421f74dbab1cd19c032",
+     "thread": "corman-s_inbox_archives125"
+    }
+   ]
+  },
+  "quiet": {
+   "annotation_candidates": 133,
+   "eligible_among_examined": 5,
+   "examined": 11,
+   "exclusions": [
+    {
+     "reason": "quarantined",
+     "thread": "mims-thurston-p_inbox_162"
+    },
+    {
+     "reason": "exceeds_seven_days",
+     "thread": "campbell-l_inbox1277"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "skilling-j_inbox_1006"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "heard-m_inbox_271"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "taylor-m_inbox_marketing22"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "wolfe-j_inbox101"
+    },
+    {
+     "reason": "no_category_evidence",
+     "thread": "haedicke-m_inbox287"
+    }
+   ],
+   "ineligible_among_examined": 6,
+   "purpose": "mailex.dev.quiet",
+   "quarantined": 4,
+   "reserve_order_unexamined": [
+    "skilling-j_inbox52",
+    "ybarbo-p_inbox236",
+    "germany-c_inbox27",
+    "watson-k_inbox447",
+    "hernandez-j_inbox16",
+    "crandell-s_inbox36",
+    "blair-l_inbox_209",
+    "ward-k_inbox341",
+    "schoolcraft-d_inbox_101",
+    "buy-r_inbox1083",
+    "lavorato-j_inbox332",
+    "mann-k_inbox22",
+    "smith-m_inbox202",
+    "donoho-l_inbox149",
+    "rapp-b_inbox_16",
+    "skilling-j_inbox54",
+    "salisbury-h_inbox181",
+    "hodge-j_inbox447",
+    "lavorato-j_inbox204",
+    "nemec-g_inbox60",
+    "blair-l_inbox164",
+    "tycholiz-b_inbox326",
+    "white-s_inbox190",
+    "haedicke-m_inbox35",
+    "nemec-g_inbox1181",
+    "nemec-g_inbox1111",
+    "heard-m_inbox_212",
+    "nemec-g_inbox40",
+    "lokey-t_inbox734",
+    "mccarty-d_inbox84",
+    "salisbury-h_inbox480",
+    "kaminski-v_inbox_182",
+    "buy-r_inbox706",
+    "sager-e_inbox355",
+    "ybarbo-p_inbox42",
+    "shackleton-s_inbox678",
+    "martin-t_inbox24",
+    "wolfe-j_inbox35",
+    "martin-t_inbox415",
+    "rapp-b_inbox_36",
+    "corman-s_inbox_measurement1",
+    "kaminski-v_inbox657",
+    "buy-r_inbox904",
+    "mims-thurston-p_inbox197",
+    "mclaughlin-e_inbox155",
+    "watson-k_inbox499",
+    "ward-k_inbox_82",
+    "lokey-t_inbox_864",
+    "crandell-s_inbox99",
+    "smith-m_inbox100",
+    "crandell-s_inbox_rto_west3",
+    "mann-k_inbox123",
+    "corman-s_inbox47",
+    "lay-k_inbox187",
+    "mccarty-d_inbox13",
+    "taylor-m_inbox_ev2",
+    "rapp-b_inbox378",
+    "white-s_inbox197",
+    "germany-c_inbox145",
+    "mclaughlin-e_inbox205",
+    "derrick-j_inbox84",
+    "kaminski-v_inbox_254",
+    "dasovich-j_inbox576",
+    "ward-k_inbox57",
+    "watson-k_inbox440",
+    "buy-r_inbox322",
+    "rapp-b_inbox_309",
+    "campbell-l_inbox429",
+    "sager-e_inbox819",
+    "parks-j_inbox286",
+    "cash-m_inbox293",
+    "skilling-j_inbox137",
+    "martin-t_inbox130",
+    "watson-k_inbox9",
+    "parks-j_inbox404",
+    "donoho-l_inbox221",
+    "parks-j_inbox_302",
+    "donoho-l_inbox_junk_file321",
+    "heard-m_inbox_master_netting3",
+    "wolfe-j_inbox89",
+    "rapp-b_inbox335",
+    "wolfe-j_inbox211",
+    "dasovich-j_inbox372",
+    "crandell-s_inbox189",
+    "kaminski-v_inbox_57",
+    "keiser-k_inbox224",
+    "corman-s_inbox_archives125",
+    "sager-e_inbox121",
+    "bass-e_inbox152",
+    "nemec-g_inbox1562",
+    "lavorato-j_inbox224",
+    "lavorato-j_inbox81",
+    "mccarty-d_inbox7",
+    "blair-l_inbox94",
+    "kaminski-v_inbox228",
+    "giron-d_inbox431",
+    "rapp-b_inbox_397",
+    "shackleton-s_inbox802",
+    "germany-c_inbox261",
+    "heard-m_inbox85",
+    "heard-m_inbox_master_netting296",
+    "martin-t_inbox64",
+    "donoho-l_inbox_junk_file332",
+    "schoolcraft-d_inbox_junk277",
+    "lay-k_inbox_40",
+    "reitmeyer-j_inbox92",
+    "parks-j_inbox241",
+    "cash-m_inbox177",
+    "buy-r_inbox38",
+    "jones-t_inbox488",
+    "corman-s_inbox_archives351",
+    "smith-m_inbox446",
+    "schoolcraft-d_inbox_37",
+    "watson-k_inbox252",
+    "ybarbo-p_inbox596",
+    "corman-s_inbox_archives235",
+    "heard-m_inbox_16",
+    "keiser-k_inbox178"
+   ],
+   "unfilled_personas": [],
+   "verified_reserves": [
+    {
+     "group": "g-schoolcraft-d_inbox64",
+     "rank_key": "0625b68299252491db86b6ee7f8e0b970fa2f26da01dc594e3250e61a78ade28",
+     "thread": "schoolcraft-d_inbox64"
+    },
+    {
+     "group": "g-mccarty-d_inbox_alaska_gas23",
+     "rank_key": "071806871690de8c209ae982c91697217f47b42a6c8333460bd3f326d960a09b",
+     "thread": "mccarty-d_inbox_alaska_gas23"
+    },
+    {
+     "group": "g-martin-t_inbox_118",
+     "rank_key": "1173b837a7f9fc510130f7f6f3e3927ae6500028322636f0038aa41676ab96ba",
+     "thread": "martin-t_inbox_118"
+    }
+   ]
+  }
+ },
+ "complete": true,
+ "rules": "RULES.md section 3",
+ "slots": [
+  {
+   "category": "completed",
+   "deadline": null,
+   "evidence_turns": [
+    2,
+    3,
+    4
+   ],
+   "group": "g-ward-k_inbox53",
+   "persona": "val-a",
+   "persona_role": "Kim Ward, the contract contact Darla asks for the September sheet",
+   "rank_key": "0077aa086707a3cae7d6bc261535e1dac63108ef03e98ae0493a71922014ddf7",
+   "rationale": "Darla asks Kim in turn 2 whether the Griffith sheet is ready so she can invoice Citizens for September, Kim passes it to Mara in turn 3, and Mara sends Darla the September Citizens sheet in turn 4.",
+   "synthetic": false,
+   "thread": "ward-k_inbox_82"
+  },
+  {
+   "category": "completed",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1
+   ],
+   "group": "g-reitmeyer-j_inbox92",
+   "persona": "val-b",
+   "persona_role": "Chris Dorland, asked by Grigsby for his thoughts on shut-in costs",
+   "rank_key": "113a351c0e70bed52f98cc3fc519b80b13665cfbebaa9b518939b992f5305ebd",
+   "rationale": "Grigsby asks Chris and Mike to let him know their thoughts on shut-in costs in turn 0, and Chris replies with what he learned from their reserves expert in turn 1.",
+   "synthetic": false,
+   "thread": "reitmeyer-j_inbox92"
+  },
+  {
+   "category": "changed",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1,
+    2
+   ],
+   "group": "g-martin-t_inbox24",
+   "persona": "val-a",
+   "persona_role": "Laura Vuittonet, an assistant asked to forward the presentation notice to her group",
+   "rank_key": "2f210e86e33f264e3c8d05ff5f0b277c537781d0eba483459816a187fc6f3e87",
+   "rationale": "Turn 0 sets the Fundamentals presentation for tomorrow from 2 to 4, turn 1 moves it to Thursday from 2 to 4 in the same room, and turn 2 is Laura forwarding it to her group.",
+   "synthetic": false,
+   "thread": "martin-t_inbox24"
+  },
+  {
+   "category": "changed",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "group": "g-ybarbo-p_inbox236",
+   "persona": "val-b",
+   "persona_role": "Jonathan Whitehead, asked for his availability for the Oman LNG visit",
+   "rank_key": "a9a53e75d9bbbb83262eb1ffcac8ff4451eb9962d0dd8fc396b904d8b3a91ebf",
+   "rationale": "Paul first asks about the window of the 7th to the 15th in turn 0, then in turn 2 says the visitors now prefer the second week of the following month, and Jonathan answers for the new window in turn 3.",
+   "synthetic": false,
+   "thread": "ybarbo-p_inbox236"
+  },
+  {
+   "category": "outstanding",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1
+   ],
+   "group": "g-dasovich-j_inbox372",
+   "persona": "val-a",
+   "persona_role": "Jeff Dasovich, whom Susan asks to forward the draft to the parties who agreed to sign on",
+   "rank_key": "0271dd9df0998bdf323e6c251e6c91da839e459d83c5db219d84dad185ba8db7",
+   "rationale": "Susan forwards Dan's draft to Jeff in turn 1 and asks him to forward it to those who agreed to sign on, and the thread ends with that still undone.",
+   "synthetic": false,
+   "thread": "dasovich-j_inbox372"
+  },
+  {
+   "category": "outstanding",
+   "deadline": null,
+   "evidence_turns": [
+    1,
+    2
+   ],
+   "group": "g-kaminski-v_inbox657",
+   "persona": "val-b",
+   "persona_role": "Vince Kaminski, whom Joe asks to contact the candidate and report back",
+   "rank_key": "1675bba221d1d0f7c61473a14a4592184a233e239a6783c1f60a312aa303a98c",
+   "rationale": "Joe passes Niki's CV to Vince in turn 1 and asks him to let him know if he can make contact, then nudges in turn 2, and Vince never answers.",
+   "synthetic": false,
+   "thread": "kaminski-v_inbox657"
+  },
+  {
+   "category": "quiet",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1
+   ],
+   "group": "g-salisbury-h_inbox_330",
+   "persona": "val-a",
+   "persona_role": "Holden Salisbury, a trader Heather sends the valuation method to",
+   "rank_key": "01d25c26c6837d8f06fc1ff2a7e2d06b1cc248d306637043db91b0dd0fc08eb7",
+   "rationale": "Heather forwards Research's valuation note with 'please let me know if you have any questions', which reads like something to review, but it only tells the traders how the deal will be valued and the one correction request goes to Alex and Zimin.",
+   "synthetic": false,
+   "thread": "salisbury-h_inbox_330"
+  },
+  {
+   "category": "quiet",
+   "deadline": null,
+   "evidence_turns": [
+    0,
+    1
+   ],
+   "group": "g-ybarbo-p_inbox483",
+   "persona": "val-b",
+   "persona_role": "Paul Y'Barbo, whose tariff updates Naomi asks about",
+   "rank_key": "04505ceeab8d95b8af0303426445dc7373df633cefb9dabe27a799edfe3de2b0",
+   "rationale": "Naomi asks whether to send Paul's tariff updates via Mark, which looks like a delivery question about Paul, but it is put to Mark and Mark settles it in turn 1.",
+   "synthetic": false,
+   "thread": "ybarbo-p_inbox483"
+  }
+ ],
+ "split": "dev"
+}

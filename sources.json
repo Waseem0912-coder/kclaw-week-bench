@@ -1,0 +1,33 @@
+{
+  "dataset_version": "kclaw-week-v1",
+  "seed": "kclaw-week-v1",
+  "sources": {
+    "mailex": {
+      "repo": "https://github.com/salokr/Email-Event-Extraction",
+      "commit": "57507a458ce157378300d982914d7528448a381d",
+      "archive_url": "https://drive.usercontent.google.com/download?id=1a336g4-wlEwsVbXLPB9wPQnBDRE933mb&export=download&confirm=t",
+      "archive_page": "https://drive.google.com/file/d/1a336g4-wlEwsVbXLPB9wPQnBDRE933mb/view",
+      "archive_file": "mailex_data.zip",
+      "archive_sha256": "dda3ce5da5ffc3452dd9e5a58cd69e19e68bd655eafe1deec48e87204f6c37b4",
+      "archive_bytes": 5476134,
+      "license": "CC BY-SA 4.0 (dataset, per the repository README). Derived text in this benchmark is shared under the same license.",
+      "citation": "Srivastava et al., MailEx: Email Event and Argument Extraction, EMNLP 2023"
+    },
+    "ami2019": {
+      "repo": "https://github.com/komis1/ami2019-notifications",
+      "commit": "ab416b31540353f2fd635a9a0c88544b4c90ec9f",
+      "file_url": "https://raw.githubusercontent.com/komis1/ami2019-notifications/ab416b31540353f2fd635a9a0c88544b4c90ec9f/notifications.csv.gz",
+      "file": "notifications.csv.gz",
+      "file_sha256": "3045559c5c4ea5cc5f7c0cf7a498aa2244401ae2a82499496169af3d4a0886ba",
+      "file_bytes": 4482820,
+      "license": "README: free to use for any purpose, cite the AmI'19 paper for academic use. The repository's LICENSE file is GPL-3.0. Only timing, package category and device-state fields are used; no row is redistributed verbatim.",
+      "citation": "Komninos et al., Discovering User Location Semantics using Mobile Notification Handling Behaviour, AmI 2019, DOI 10.1007/978-3-030-34255-5_15"
+    },
+    "androidworld": {
+      "repo": "https://github.com/google-research/android_world",
+      "commit": "55ddaf5edc6f6c25673aed343907d5b9dca66f84",
+      "used": "Task template names and phrasing in android_world/task_evals/single/calendar/calendar.py; the addition and removal integrity checks in task_evals/common_validators/sqlite_validators.py, reimplemented in score.py against the Android calendar provider.",
+      "license": "Apache-2.0"
+    }
+  }
+}

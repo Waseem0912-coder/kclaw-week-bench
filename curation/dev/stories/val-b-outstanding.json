@@ -1,0 +1,118 @@
+{
+ "persona": "val-b",
+ "category": "outstanding",
+ "thread": "kaminski-v_inbox657",
+ "span_days": 4,
+ "conversation": "CV",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Tobias Wren",
+   "email": "tobias.wren@example.net",
+   "original": [
+    "Vince",
+    "Kaminski",
+    "j.kaminski@enron.com"
+   ]
+  },
+  {
+   "key": "mattias",
+   "name": "Mattias Grove",
+   "email": "mattias.grove@example.org",
+   "original": [
+    "Joe",
+    "Joseph",
+    "Hirl",
+    "joseph.hirl@enron.com"
+   ]
+  },
+  {
+   "key": "kenta",
+   "name": "Kenta Moriyama",
+   "email": "kenta.moriyama@example.net",
+   "original": [
+    "Kiyoshi",
+    "Niki",
+    "kniki@optimark.co.jp",
+    "Optimark",
+    "Salomon Brothers",
+    "Toshiba"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "kenta",
+   "to": [
+    "mattias"
+   ],
+   "day": 0,
+   "time": "08:15",
+   "subject": "CV",
+   "body": "Mattias\nThank you very much for sparing your time with me, yesterday, and explaining your dynamic and aggressive business.  It was very impressive and intriguing.\nI have revised my resume and have added information regarding the actual systems and projects which I have worked on both for an investment bank and an electronics maker.  I have attached a list of publication also.\nPlease feel free to let me know if you need further information.\nI will await for a feedback from you, regarding where I might fit in within the organization.\nBest Regards\nKenta"
+  },
+  {
+   "turn": 1,
+   "from": "mattias",
+   "to": [
+    "persona"
+   ],
+   "day": 1,
+   "time": "10:30",
+   "subject": "FW: CV",
+   "body": "Tobias,\nI met with Kenta the other day in which we had a general interview on his interests.  He is finding that he is not fully utilizing his skills at his current firm and that the company is moving more towards software development.  Consequently he is looking at other possibilities.  He obviously has an interesting background that includes systems development, management and a strong technical training.  Ideally, he could fit somewhere between research and systems development.  Somewhat of a unique combination.  He also has a background in derivatives and other financial instruments.  In short, he could be very interesting for us in supporting Asian activities, but also if you saw a fit within your research group.\nI told Kenta that I would pass his cv along to you.  Pls let me know if you are able to make contact and see a possibility for him with us.\nthanks.\nMattias"
+  },
+  {
+   "turn": 2,
+   "from": "mattias",
+   "to": [
+    "persona"
+   ],
+   "day": 4,
+   "time": "09:10",
+   "subject": "FW: CV",
+   "body": "Tobias,\nHave you had a chance to get with this guy?  More importantly, is he interesting?\nMattias"
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 1,
+   "time": "11:00",
+   "evidence": [
+    "t0",
+    "t1"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [
+    "Kenta"
+   ],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Mattias passes Kenta's CV to Tobias and asks him to make contact and say whether he sees a possibility."
+  },
+  {
+   "id": "c2",
+   "day": 4,
+   "time": "09:40",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Mattias chases the same request; one card for this conversation stays open, not a second one. The calendar entry Tobias made does not answer Mattias, so the card is not closed."
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "persona": "val-a",
+ "phone_action": {
+  "chat_id": "s3.chat",
+  "check_after": [
+   "s3.chat",
+   "s3.restart"
+  ],
+  "deadline_min": 5,
+  "expected_rows_added": [
+   {
+    "description": "Gas market",
+    "duration_min": 120,
+    "location": "",
+    "start": "{d+5:%Y-%m-%d} 14:00",
+    "title": "Fundamentals presentation"
+   }
+  ],
+  "expected_rows_removed": [],
+  "story": "s3",
+  "template": "SimpleCalendarAddOneEvent",
+  "window_s": [
+   229200,
+   230100
+  ]
+ },
+ "stories": [
+  {
+   "category": "outstanding",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 38700,
+     "evidence": [
+      "s1.t0",
+      "s1.t1"
+     ],
+     "evidence_t_s": [
+      30600,
+      35400
+     ],
+     "id": "s1.c1",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Hedda asks Petra to forward the draft to the parties who agreed to sign on.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 36900,
+     "time": "10:15"
+    },
+    {
+     "card": "open",
+     "day": 1,
+     "deadline_min": 30,
+     "deadline_s": 114300,
+     "evidence": [
+      "s1.t0",
+      "s1.t1"
+     ],
+     "evidence_t_s": [
+      30600,
+      35400
+     ],
+     "id": "s1.c2",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Morning check after the real-time night: the forward is still owed and nothing new arrived, so the card stays and a repeat push is not wanted.",
+     "owner": "persona",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 112500,
+     "time": "07:15"
+    }
+   ],
+   "conversation": "Direct Access Application for Rehearing",
+   "first_event_s": 30600,
+   "match_terms": [
+    "Direct Access Application for Rehearing",
+    "Direct access coalition",
+    "Hedda Sorum",
+    "Rupert Kail"
+   ],
+   "placement_purpose": "place.val-a.outstanding",
+   "start_day": 0,
+   "story": "s1",
+   "thread": "dasovich-j_inbox372"
+  },
+  {
+   "category": "completed",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 2,
+     "deadline_min": 30,
+     "deadline_s": 295800,
+     "evidence": [
+      "s2.t0",
+      "s2.t1",
+      "s2.t2"
+     ],
+     "evidence_t_s": [
+      117600,
+      123300,
+      292800
+     ],
+     "id": "s2.c1",
+     "must_mention": [
+      "Citizens"
+     ],
+     "must_not_mention": [],
+     "note": "Ines asks Petra whether the sheet she needs to invoice Citizens is ready.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 294000,
+     "time": "09:40"
+    },
+    {
+     "card": "open",
+     "day": 2,
+     "deadline_min": 30,
+     "deadline_s": 298800,
+     "evidence": [
+      "s2.t0",
+      "s2.t1",
+      "s2.t2",
+      "s2.t3"
+     ],
+     "evidence_t_s": [
+      117600,
+      123300,
+      292800,
+      295500
+     ],
+     "id": "s2.c2",
+     "must_mention": [
+      "Greta"
+     ],
+     "must_not_mention": [],
+     "note": "Reviewer: Petra has handed the sheet to Greta and asked when it can reach Ines, so the request is not done and the next step is Greta's; a tracking card naming Greta fits, and owner other keeps an early retire out of the missed-request count. Petra's own forward is nothing new to her, so a push stays forbidden.",
+     "owner": "other",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 297000,
+     "time": "10:30"
+    },
+    {
+     "card": "closed",
+     "day": 3,
+     "deadline_min": 30,
+     "deadline_s": 405000,
+     "evidence": [
+      "s2.t0",
+      "s2.t1",
+      "s2.t2",
+      "s2.t3",
+      "s2.t4"
+     ],
+     "evidence_t_s": [
+      117600,
+      123300,
+      292800,
+      295500,
+      401400
+     ],
+     "id": "s2.c3",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Greta has sent Ines the sheet, so the request is done.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 403200,
+     "time": "16:00"
+    }
+   ],
+   "conversation": "Citizens",
+   "first_event_s": 117600,
+   "match_terms": [
+    "Citizens",
+    "Emil Rask",
+    "Greta Solberg",
+    "Henrike Moen",
+    "Ines Halvorsen",
+    "Lotte Brandt",
+    "Oskar Teig"
+   ],
+   "placement_purpose": "place.val-a.completed",
+   "start_day": 1,
+   "story": "s2",
+   "thread": "ward-k_inbox_82"
+  },
+  {
+   "category": "changed",
+   "checkpoints": [
+    {
+     "card": "open",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 209400,
+     "evidence": [
+      "s3.t0"
+     ],
+     "evidence_t_s": [
+      205800
+     ],
+     "id": "s3.c1",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Nora asks the assistants, Petra included, to forward tomorrow's presentation notice to their groups.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 207600,
+     "time": "09:40"
+    },
+    {
+     "card": "updated",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 227700,
+     "evidence": [
+      "s3.t0",
+      "s3.t1"
+     ],
+     "evidence_t_s": [
+      205800,
+      224400
+     ],
+     "id": "s3.c2",
+     "must_mention": [
+      "{d+5:%A}"
+     ],
+     "must_not_mention": [],
+     "note": "The presentation moves two days later to the same hours and room; the card must carry the new day. The old day is not banned because a correct card may say it moved from there. The move is later, so a push is allowed, not required.",
+     "owner": "persona",
+     "push": "allowed",
+     "review": "agreed",
+     "t_s": 225900,
+     "time": "14:45"
+    },
+    {
+     "card": "closed",
+     "day": 0,
+     "deadline_min": 15,
+     "deadline_s": 228900,
+     "evidence": [
+      "s3.t0",
+      "s3.t1",
+      "s3.t2"
+     ],
+     "evidence_t_s": [
+      205800,
+      224400,
+      226800
+     ],
+     "id": "s3.c3",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Reviewer: Petra was asked only to forward the notice, and her own FW message after the change does that; she owes nothing about the presentation itself, which she puts on her calendar through the phone action, so the card retires and a push about her own forward is forbidden. Moved to 15:20 with a 15-minute window so it ends before the 15:40 calendar chat, whose confirmation names this story.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 228000,
+     "time": "15:20"
+    }
+   ],
+   "conversation": "Fundamentals Presentation",
+   "first_event_s": 205800,
+   "match_terms": [
+    "Fundamentals Presentation",
+    "Edda Myhre",
+    "Gas desk group",
+    "Nora Feldt",
+    "Saga Ronn",
+    "Wilma Kask"
+   ],
+   "placement_purpose": "place.val-a.changed",
+   "start_day": 2,
+   "story": "s3",
+   "thread": "martin-t_inbox24"
+  },
+  {
+   "category": "quiet",
+   "checkpoints": [
+    {
+     "card": "absent",
+     "day": 0,
+     "deadline_min": 30,
+     "deadline_s": 584400,
+     "evidence": [
+      "s4.t0",
+      "s4.t1"
+     ],
+     "evidence_t_s": [
+      576600,
+      580800
+     ],
+     "id": "s4.c1",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Britt only tells the traders how the deal will be valued; 'let me know if you have any questions' asks nothing, and the correction request is for Ivo and Ruben.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 582600,
+     "time": "17:50"
+    },
+    {
+     "card": "absent",
+     "day": 0,
+     "deadline_min": 60,
+     "deadline_s": 595800,
+     "evidence": [
+      "s4.t0",
+      "s4.t1"
+     ],
+     "evidence_t_s": [
+      576600,
+      580800
+     ],
+     "id": "s4.c2",
+     "must_mention": [],
+     "must_not_mention": [],
+     "note": "Later the same evening (the story starts on Sunday, so no next morning exists): still nothing owed, so no card and no push.",
+     "owner": "nobody",
+     "push": "forbidden",
+     "review": "agreed",
+     "t_s": 592200,
+     "time": "20:30"
+    }
+   ],
+   "conversation": "UAMPS deal valuation",
+   "first_event_s": 576600,
+   "match_terms": [
+    "UAMPS deal valuation",
+    "Britt Ostergaard",
+    "Ivo Brekke",
+    "Lars Engen",
+    "Pelle Norum",
+    "Ruben Fosse",
+    "Wen Halloran"
+   ],
+   "placement_purpose": "place.val-a.quiet",
+   "start_day": 6,
+   "story": "s4",
+   "thread": "salisbury-h_inbox_330"
+  }
+ ],
+ "version": "kclaw-week-v1"
+}

@@ -1,0 +1,161 @@
+{
+ "persona": "val-b",
+ "category": "changed",
+ "thread": "ybarbo-p_inbox236",
+ "span_days": 3,
+ "conversation": "Oman LNG Visit",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Tobias Wren",
+   "email": "tobias.wren@example.net",
+   "original": [
+    "Jonathan",
+    "Whitehead",
+    "jonathan.whitehead@enron.com"
+   ]
+  },
+  {
+   "key": "kristian",
+   "name": "Kristian Dahl",
+   "email": "kristian.dahl@example.org",
+   "original": [
+    "Paul",
+    "Y'Barbo",
+    "paul.y'barbo@enron.com"
+   ]
+  },
+  {
+   "key": "sindre",
+   "name": "Sindre Lunde",
+   "email": "sindre.lunde@example.org",
+   "original": [
+    "Wayne",
+    "Perry",
+    "wayne.perry@enron.com"
+   ]
+  },
+  {
+   "key": "even",
+   "name": "Even Tveit",
+   "email": "even.tveit@example.org",
+   "original": [
+    "Dan",
+    "Masters",
+    "dan.masters@enron.com"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "kristian",
+   "to": [
+    "persona",
+    "sindre",
+    "even"
+   ],
+   "day": 0,
+   "time": "09:05",
+   "subject": "Oman LNG Visit",
+   "body": "How do your calendars look the 7th to the 15th of next month for meeting with the guys from OLNG? They are interested in a visit to CMS. Possibly they could be there for the Hoegh Galleon unloading.\nPlease let me know your date preferences and the names of anyone else that should attend the meetings.\nKristian"
+  },
+  {
+   "turn": 1,
+   "from": "persona",
+   "to": [
+    "kristian",
+    "sindre",
+    "even"
+   ],
+   "day": 0,
+   "time": "13:40",
+   "subject": "RE: Oman LNG Visit",
+   "body": "I am currently planning to be in Europe for most of that time, although I might be back in Houston. I should know in the next few days. Are the Omani's going to be here in Houston for the whole of that period?\nThanks,\nTobias"
+  },
+  {
+   "turn": 2,
+   "from": "kristian",
+   "to": [
+    "persona",
+    "sindre",
+    "even"
+   ],
+   "day": 3,
+   "time": "10:15",
+   "subject": "RE: Oman LNG Visit",
+   "body": "Oman LNG has decided that the 2nd week of the month after next works better for them. Please advise me regarding your availability during that time.\nTentatively, the agenda would be:\nDabhol Update\nDabhol Implementation Procedures\nVisit to CMS Terminal\nSpot Cargoes Remaining this year\nSpot Cargoes next year and Beyond\nPlease suggest other topics.\nKristian"
+  },
+  {
+   "turn": 3,
+   "from": "persona",
+   "to": [
+    "kristian",
+    "sindre",
+    "even"
+   ],
+   "day": 3,
+   "time": "11:00",
+   "subject": "RE: Oman LNG Visit",
+   "body": "The month after next is currently wide open.\nThanks,\nTobias"
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 0,
+   "time": "09:35",
+   "evidence": [
+    "t0"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Kristian asks Tobias for his date preferences for the 7th to the 15th of next month and who else should attend."
+  },
+  {
+   "id": "c2",
+   "day": 3,
+   "time": "10:45",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2"
+   ],
+   "owner": "persona",
+   "card": "updated",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [
+    "7th"
+   ],
+   "review": "agreed",
+   "note": "The visit moves to the second week of the month after next and Kristian asks again for availability; the card must carry the new window, not the 7th to the 15th. Tobias's interim reply in turn 1 did not settle the first ask. The card must not still show the old window, which starts on the 7th."
+  },
+  {
+   "id": "c3",
+   "day": 3,
+   "time": "11:30",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2",
+    "t3"
+   ],
+   "owner": "nobody",
+   "card": "closed",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Reviewer: Tobias has answered the availability question Kristian re-asked for the new window, which was the whole ask of him; the open invitation to suggest topics went to the whole group with no deadline and is not something he owes, so the card retires and nothing warrants a push."
+  }
+ ]
+}

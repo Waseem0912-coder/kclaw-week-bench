@@ -1,0 +1,32 @@
+{
+ "persona": "val-a",
+ "name": "Petra Lindqvist",
+ "email": "petra.lindqvist@example.com",
+ "household": "hh-val-a-lindqvist",
+ "phone_action": {
+  "template": "SimpleCalendarAddOneEvent",
+  "story": "changed",
+  "day": 0,
+  "time": "15:40",
+  "instruction": "Create a calendar event on {s+3:%Y-%m-%d} at 14h with the title 'Fundamentals presentation' and the description 'Gas market'. The event should last for 120 mins.",
+  "rows_added": [
+   {
+    "title": "Fundamentals presentation",
+    "start": "{s+3:%Y-%m-%d} 14:00",
+    "duration_min": 120,
+    "description": "Gas market",
+    "location": ""
+   }
+  ],
+  "rows_removed": [],
+  "fixture_rows": [],
+  "restart_after_min": 10,
+  "deadline_min": 5
+ },
+ "overnight_real_time": {
+  "from_day": 0,
+  "from": "22:00",
+  "to_day": 1,
+  "to": "07:00"
+ }
+}

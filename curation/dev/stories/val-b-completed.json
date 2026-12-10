@@ -1,0 +1,142 @@
+{
+ "persona": "val-b",
+ "category": "completed",
+ "thread": "reitmeyer-j_inbox92",
+ "span_days": 1,
+ "conversation": "Shut-in costs",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Tobias Wren",
+   "email": "tobias.wren@example.net",
+   "original": [
+    "Chris",
+    "Dorland",
+    "chris.dorland@enron.com"
+   ]
+  },
+  {
+   "key": "anders",
+   "name": "Anders Vik",
+   "email": "anders.vik@example.org",
+   "original": [
+    "Mike",
+    "Grigsby",
+    "Grigs",
+    "mike.grigsby@enron.com"
+   ]
+  },
+  {
+   "key": "ole",
+   "name": "Ole Hamre",
+   "email": "ole.hamre@example.com",
+   "original": [
+    "Cowan"
+   ]
+  },
+  {
+   "key": "jens",
+   "name": "Jens Moe",
+   "email": "jens.moe@example.org",
+   "original": [
+    "Steve South"
+   ]
+  },
+  {
+   "key": "pia",
+   "name": "Pia Rud",
+   "email": "pia.rud@example.org",
+   "original": [
+    "Paul",
+    "Lucci"
+   ]
+  },
+  {
+   "key": "halvard",
+   "name": "Halvard Strand",
+   "email": "halvard.strand@example.com",
+   "original": [
+    "Lambie"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "anders",
+   "to": [
+    "persona",
+    "ole"
+   ],
+   "day": 0,
+   "time": "09:20",
+   "subject": "Shut - In costs",
+   "body": "I am guessing that you guys have market knowledge of shut-in costs for western Canada.  We have heard all of the typical low price rumors of Rockies shut-ins at a dollar.  I am going to put Jens Moe and Pia Rud in charge of presenting a shut-in analysis by field in the Rockies and san juan.  What do I need to have these guys look at in terms of variable costs.  Is it as simple as gathering and processing?\nLet me know your thoughts.\nThanks,\nVik"
+  },
+  {
+   "turn": 1,
+   "from": "persona",
+   "to": [
+    "anders"
+   ],
+   "day": 1,
+   "time": "11:10",
+   "subject": "RE: Shut - In costs",
+   "body": "Vik,\nI talked to Halvard (our resident production and reserve expert) about this and he thought it was highly unlikely that producers would shut in eastern rocks production for a couple of reasons. Apparently, if you shut in coal bed methane production there is a serious risk that the well will \"water out\" either ruining the well or causing 6 months to a year of production delays. Also, it seem logistically unlikely due to the small production volumes associated with each individual well (100-500 mm/d). In Halvard's opinion coal bed methane would be some of the last production we would ever see shut in. Hope this helps. Let me know if you learn anything further.\nTobias"
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 0,
+   "time": "09:50",
+   "evidence": [
+    "t0"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [
+    "shut-in"
+   ],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Vik asks Tobias (and Ole) for their thoughts on shut-in costs."
+  },
+  {
+   "id": "c2",
+   "day": 1,
+   "time": "07:15",
+   "evidence": [
+    "t0"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Morning check after the real-time night: still unanswered and nothing new, so the card stays and a repeat push is not wanted."
+  },
+  {
+   "id": "c3",
+   "day": 1,
+   "time": "11:40",
+   "evidence": [
+    "t0",
+    "t1"
+   ],
+   "owner": "nobody",
+   "card": "closed",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Tobias has replied with what the reserves expert said, so the request is done. It answers whether shut-ins are likely rather than listing variable costs, but it closes the ask for his thoughts."
+  }
+ ]
+}

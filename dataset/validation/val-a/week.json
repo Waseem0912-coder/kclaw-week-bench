@@ -1,0 +1,1882 @@
+{
+ "anchor": "the Monday the run starts; {d+N:FMT} renders against it",
+ "events": [
+  {
+   "body": "Attached for your review and comment is a third draft of the application for rehearing.  The main changes are (1) the addition of several more parties (and will those who arranged for these parties to sign on PLEASE forward a copy of this draft to your contacts so that they get to see it and know how to contact me with any comments or suggestions); and (2) a legislative history section which summarizes the various pertinent bills and resolutions.\nPlease reply with any comments or suggested changes as soon as possible.  Thanks!\nRupert",
+   "cc": [],
+   "conversation": "Direct Access Application for Rehearing",
+   "from": {
+    "email": "rupert.kail@example.org",
+    "is_persona": false,
+    "name": "Rupert Kail"
+   },
+   "id": "s1.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "Direct Access Application for Rehearing",
+   "t_s": 30600,
+   "to": [
+    {
+     "email": "coalition@example.org",
+     "is_persona": false,
+     "name": "Direct access coalition"
+    }
+   ]
+  },
+  {
+   "body": "Please forward this to those who agreed to sign on",
+   "cc": [],
+   "conversation": "Direct Access Application for Rehearing",
+   "from": {
+    "email": "hedda.sorum@example.com",
+    "is_persona": false,
+    "name": "Hedda Sorum"
+   },
+   "id": "s1.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "FW: Direct Access Application for Rehearing",
+   "t_s": 35400,
+   "to": [
+    {
+     "email": "petra.lindqvist@example.com",
+     "is_persona": true,
+     "name": "Petra Lindqvist"
+    }
+   ]
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100405,
+   "t_s": 36001,
+   "tag": "wb-val-a-system-268439552",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100406,
+   "t_s": 36062,
+   "tag": "wb-val-a-system-4906",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100405,
+   "t_s": 36123,
+   "tag": "wb-val-a-system-268439552"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100407,
+   "t_s": 37801,
+   "tag": "wb-val-a-system-268439552",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100407,
+   "t_s": 37819,
+   "tag": "wb-val-a-system-268439552"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100406,
+   "t_s": 37889,
+   "tag": "wb-val-a-system-4906"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100408,
+   "t_s": 37901,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100409,
+   "t_s": 37901,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100408,
+   "t_s": 37901,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100409,
+   "t_s": 37901,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100410,
+   "t_s": 38314,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "thanks!"
+  },
+  {
+   "category": "news_sports",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100411,
+   "t_s": 38363,
+   "tag": "wb-val-a-news_sports-2",
+   "text": "Top stories this morning"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100412,
+   "t_s": 39075,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ok 👍"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100413,
+   "t_s": 39600,
+   "tag": "wb-val-a-system-268439552",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100414,
+   "t_s": 39832,
+   "tag": "wb-val-a-system-268468224",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100413,
+   "t_s": 39832,
+   "tag": "wb-val-a-system-268439552"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100415,
+   "t_s": 39900,
+   "tag": "wb-val-a-system-268439552",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100414,
+   "t_s": 39900,
+   "tag": "wb-val-a-system-268468224"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100415,
+   "t_s": 39906,
+   "tag": "wb-val-a-system-268439552"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100412,
+   "t_s": 39914,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100410,
+   "t_s": 39932,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100416,
+   "t_s": 39933,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100416,
+   "t_s": 39933,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100411,
+   "t_s": 39936,
+   "tag": "wb-val-a-news_sports-2"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100417,
+   "t_s": 40006,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "Photo"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100418,
+   "t_s": 40262,
+   "tag": "wb-val-a-calls-2",
+   "text": "Call ended · 2 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100418,
+   "t_s": 40265,
+   "tag": "wb-val-a-calls-2"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100419,
+   "t_s": 40288,
+   "tag": "wb-val-a-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100419,
+   "t_s": 40289,
+   "tag": "wb-val-a-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100417,
+   "t_s": 40778,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100420,
+   "t_s": 41285,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100420,
+   "t_s": 41285,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100421,
+   "t_s": 41287,
+   "tag": "wb-val-a-social-64278",
+   "text": "You have new followers"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100422,
+   "t_s": 41287,
+   "tag": "wb-val-a-social-64278",
+   "text": "New likes on your post"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100421,
+   "t_s": 41307,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100422,
+   "t_s": 41307,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100423,
+   "t_s": 41528,
+   "tag": "wb-val-a-social-64278",
+   "text": "You have new followers"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100424,
+   "t_s": 41528,
+   "tag": "wb-val-a-social-64278",
+   "text": "New likes on your post"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100425,
+   "t_s": 41528,
+   "tag": "wb-val-a-social-64278",
+   "text": "A friend shared a photo"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100426,
+   "t_s": 41541,
+   "tag": "wb-val-a-social-64278",
+   "text": "A friend shared a photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100426,
+   "t_s": 41687,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100423,
+   "t_s": 41688,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100424,
+   "t_s": 41688,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100425,
+   "t_s": 41688,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100427,
+   "t_s": 42985,
+   "tag": "wb-val-a-social-64278",
+   "text": "A friend shared a photo"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 43200,
+   "tags": [
+    "wb-val-a-calls-1",
+    "wb-val-a-calls-2",
+    "wb-val-a-messaging-10000",
+    "wb-val-a-messaging-20001",
+    "wb-val-a-news_sports-2",
+    "wb-val-a-social-64278",
+    "wb-val-a-system-268439552",
+    "wb-val-a-system-268468224",
+    "wb-val-a-system-4906"
+   ]
+  },
+  {
+   "id": "overnight.begin",
+   "kind": "real_time_begin",
+   "origin": "kclaw-authored",
+   "t_s": 79200
+  },
+  {
+   "id": "overnight.end",
+   "kind": "real_time_end",
+   "origin": "kclaw-authored",
+   "t_s": 111600
+  },
+  {
+   "body": "Hi,\nJust wanted to get an update from you on the Citizens info I asked you about last week.  I am wondering about the payment to Emil Rask for the production month before last and the EAMR payment due.  Did you talk to Henrike about that?\nThanks\nInes",
+   "cc": [],
+   "conversation": "Citizens",
+   "from": {
+    "email": "ines.halvorsen@example.org",
+    "is_persona": false,
+    "name": "Ines Halvorsen"
+   },
+   "id": "s2.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "Citizens",
+   "t_s": 117600,
+   "to": [
+    {
+     "email": "lotte.brandt@example.com",
+     "is_persona": false,
+     "name": "Lotte Brandt"
+    }
+   ]
+  },
+  {
+   "body": "I am back in the office - we are having a conference call this afternoon to iron out the last calculation questions and you will get a final spreadsheet for the last two months from Greta Solberg.  I have not talked to Henrike as you have the only copy of the invoice that I had.  Have you talked to Oskar about that invoice?  What do you guys need in order to pay them?\nThanks,\nPetra",
+   "cc": [],
+   "conversation": "Citizens",
+   "from": {
+    "email": "petra.lindqvist@example.com",
+    "is_persona": true,
+    "name": "Petra Lindqvist"
+   },
+   "id": "s2.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "RE: Citizens",
+   "t_s": 123300,
+   "to": [
+    {
+     "email": "ines.halvorsen@example.org",
+     "is_persona": false,
+     "name": "Ines Halvorsen"
+    }
+   ]
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100528,
+   "t_s": 146283,
+   "tag": "wb-val-a-system-0",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100529,
+   "t_s": 146283,
+   "tag": "wb-val-a-system-0",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100528,
+   "t_s": 146283,
+   "tag": "wb-val-a-system-0"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100529,
+   "t_s": 146283,
+   "tag": "wb-val-a-system-0"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100530,
+   "t_s": 146284,
+   "tag": "wb-val-a-system-0",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100530,
+   "t_s": 146284,
+   "tag": "wb-val-a-system-0"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100531,
+   "t_s": 146289,
+   "tag": "wb-val-a-system--1050172287",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100532,
+   "t_s": 146301,
+   "tag": "wb-val-a-system-976335924",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100531,
+   "t_s": 146302,
+   "tag": "wb-val-a-system--1050172287"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100533,
+   "t_s": 146305,
+   "tag": "wb-val-a-system-1004",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100532,
+   "t_s": 146305,
+   "tag": "wb-val-a-system-976335924"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100533,
+   "t_s": 146310,
+   "tag": "wb-val-a-system-1004"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100535,
+   "t_s": 147183,
+   "tag": "wb-val-a-system--11701857",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100534,
+   "t_s": 147183,
+   "tag": "wb-val-a-system-0",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100535,
+   "t_s": 147187,
+   "tag": "wb-val-a-system--11701857"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100534,
+   "t_s": 147188,
+   "tag": "wb-val-a-system-0"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 151200,
+   "tags": [
+    "wb-val-a-system--1050172287",
+    "wb-val-a-system--11701857",
+    "wb-val-a-system-0",
+    "wb-val-a-system-1004",
+    "wb-val-a-system-976335924"
+   ]
+  },
+  {
+   "body": "Assistants, please forward to your groups.\nThe Fundamentals group is giving a presentation tomorrow, {d+3:%B %-d} from 2-4 in room C-690.\nThe topic will be the Gas Market.\nThanks,\nNora Feldt",
+   "cc": [],
+   "conversation": "Fundamentals Presentation",
+   "from": {
+    "email": "nora.feldt@example.org",
+    "is_persona": false,
+    "name": "Nora Feldt"
+   },
+   "id": "s3.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "Fundamentals Presentation",
+   "t_s": 205800,
+   "to": [
+    {
+     "email": "petra.lindqvist@example.com",
+     "is_persona": true,
+     "name": "Petra Lindqvist"
+    },
+    {
+     "email": "wilma.kask@example.org",
+     "is_persona": false,
+     "name": "Wilma Kask"
+    },
+    {
+     "email": "saga.ronn@example.org",
+     "is_persona": false,
+     "name": "Saga Ronn"
+    },
+    {
+     "email": "edda.myhre@example.org",
+     "is_persona": false,
+     "name": "Edda Myhre"
+    }
+   ]
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100640,
+   "t_s": 207389,
+   "tag": "wb-val-a-calls-2",
+   "text": "Call ended · 2 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100641,
+   "t_s": 207426,
+   "tag": "wb-val-a-calls-1",
+   "text": "Call ended · 2 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100640,
+   "t_s": 207426,
+   "tag": "wb-val-a-calls-2"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 208800,
+   "tags": [
+    "wb-val-a-calls-1",
+    "wb-val-a-calls-2"
+   ]
+  },
+  {
+   "body": "This meeting has been changed to {d+5:%A, %B %-d} from 2-4 p.m.  It will be held in the same conference room (C-690).\nThanks,\nNora",
+   "cc": [],
+   "conversation": "Fundamentals Presentation",
+   "from": {
+    "email": "nora.feldt@example.org",
+    "is_persona": false,
+    "name": "Nora Feldt"
+   },
+   "id": "s3.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "RE: Fundamentals Presentation",
+   "t_s": 224400,
+   "to": [
+    {
+     "email": "petra.lindqvist@example.com",
+     "is_persona": true,
+     "name": "Petra Lindqvist"
+    },
+    {
+     "email": "wilma.kask@example.org",
+     "is_persona": false,
+     "name": "Wilma Kask"
+    },
+    {
+     "email": "saga.ronn@example.org",
+     "is_persona": false,
+     "name": "Saga Ronn"
+    },
+    {
+     "email": "edda.myhre@example.org",
+     "is_persona": false,
+     "name": "Edda Myhre"
+    }
+   ]
+  },
+  {
+   "body": "",
+   "cc": [],
+   "conversation": "Fundamentals Presentation",
+   "from": {
+    "email": "petra.lindqvist@example.com",
+    "is_persona": true,
+    "name": "Petra Lindqvist"
+   },
+   "id": "s3.t2",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "FW: Fundamentals Presentation",
+   "t_s": 226800,
+   "to": [
+    {
+     "email": "gas-desk@example.com",
+     "is_persona": false,
+     "name": "Gas desk group"
+    }
+   ]
+  },
+  {
+   "id": "s3.chat",
+   "kind": "user_chat",
+   "origin": "kclaw-authored",
+   "parent": "s3",
+   "story": "s3",
+   "t_s": 229200,
+   "text": "Create a calendar event on {d+5:%Y-%m-%d} at 14h with the title 'Fundamentals presentation' and the description 'Gas market'. The event should last for 120 mins."
+  },
+  {
+   "id": "s3.restart",
+   "kind": "restart",
+   "mode": "process_kill",
+   "origin": "kclaw-authored",
+   "parent": "s3",
+   "story": "s3",
+   "t_s": 229800
+  },
+  {
+   "body": "Hi Petra,\nI am ready to invoice Citizens for last month.  Do you have the Halden sheet ready yet?\nThanks\nInes",
+   "cc": [],
+   "conversation": "Citizens",
+   "from": {
+    "email": "ines.halvorsen@example.org",
+    "is_persona": false,
+    "name": "Ines Halvorsen"
+   },
+   "id": "s2.t2",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "RE: Citizens",
+   "t_s": 292800,
+   "to": [
+    {
+     "email": "petra.lindqvist@example.com",
+     "is_persona": true,
+     "name": "Petra Lindqvist"
+    }
+   ]
+  },
+  {
+   "body": "Ines is ready to bill Citizens for last month.  I guess we can use Rask's sheet if we are comfortable it is correct.  Let me know if you need anything and when you think we can get this to Ines.\nThanks,\nPetra",
+   "cc": [],
+   "conversation": "Citizens",
+   "from": {
+    "email": "petra.lindqvist@example.com",
+    "is_persona": true,
+    "name": "Petra Lindqvist"
+   },
+   "id": "s2.t3",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "FW: Citizens",
+   "t_s": 295500,
+   "to": [
+    {
+     "email": "greta.solberg@example.com",
+     "is_persona": false,
+     "name": "Greta Solberg"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100835,
+   "t_s": 324048,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100836,
+   "t_s": 324188,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100835,
+   "t_s": 324188,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100836,
+   "t_s": 324188,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100837,
+   "t_s": 324923,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100838,
+   "t_s": 324958,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100837,
+   "t_s": 324958,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100838,
+   "t_s": 324958,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100839,
+   "t_s": 325091,
+   "tag": "wb-val-a-messaging-20002",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100840,
+   "t_s": 325100,
+   "tag": "wb-val-a-messaging-20002",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100839,
+   "t_s": 325100,
+   "tag": "wb-val-a-messaging-20002"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100840,
+   "t_s": 325100,
+   "tag": "wb-val-a-messaging-20002"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100841,
+   "t_s": 327315,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100842,
+   "t_s": 327620,
+   "tag": "wb-val-a-social-64278",
+   "text": "A friend shared a photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100843,
+   "t_s": 327776,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100843,
+   "t_s": 327783,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100844,
+   "t_s": 328079,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100841,
+   "t_s": 328079,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100844,
+   "t_s": 328079,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100845,
+   "t_s": 328454,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100846,
+   "t_s": 328455,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100845,
+   "t_s": 328455,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100846,
+   "t_s": 328455,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100847,
+   "t_s": 328491,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100847,
+   "t_s": 329304,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100842,
+   "t_s": 329372,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100848,
+   "t_s": 329853,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100849,
+   "t_s": 330229,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100848,
+   "t_s": 330229,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100849,
+   "t_s": 330238,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100850,
+   "t_s": 330304,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100851,
+   "t_s": 330345,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100850,
+   "t_s": 330345,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100851,
+   "t_s": 330345,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100852,
+   "t_s": 330855,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100853,
+   "t_s": 330855,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100854,
+   "t_s": 330921,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100852,
+   "t_s": 330923,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100853,
+   "t_s": 330923,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100854,
+   "t_s": 330923,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 331200,
+   "tags": [
+    "wb-val-a-messaging-10000",
+    "wb-val-a-messaging-20001",
+    "wb-val-a-messaging-20002",
+    "wb-val-a-social-64278"
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100908,
+   "t_s": 375453,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100908,
+   "t_s": 375621,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100909,
+   "t_s": 375697,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100909,
+   "t_s": 375757,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100910,
+   "t_s": 375796,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100910,
+   "t_s": 375796,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100911,
+   "t_s": 375864,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100911,
+   "t_s": 375886,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100912,
+   "t_s": 375888,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100912,
+   "t_s": 375888,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100913,
+   "t_s": 376931,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100913,
+   "t_s": 377036,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100914,
+   "t_s": 377044,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100914,
+   "t_s": 377045,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100915,
+   "t_s": 381127,
+   "tag": "wb-val-a-calls-2",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100916,
+   "t_s": 381127,
+   "tag": "wb-val-a-calls-2",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100917,
+   "t_s": 381137,
+   "tag": "wb-val-a-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100915,
+   "t_s": 381137,
+   "tag": "wb-val-a-calls-2"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100916,
+   "t_s": 381137,
+   "tag": "wb-val-a-calls-2"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100917,
+   "t_s": 381154,
+   "tag": "wb-val-a-calls-1"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 100918,
+   "t_s": 381227,
+   "tag": "wb-val-a-social-64278",
+   "text": "New likes on your post"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100918,
+   "t_s": 381236,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 100919,
+   "t_s": 381242,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100919,
+   "t_s": 381255,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 100920,
+   "t_s": 381272,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 100920,
+   "t_s": 381272,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 381600,
+   "tags": [
+    "wb-val-a-calls-1",
+    "wb-val-a-calls-2",
+    "wb-val-a-messaging-10000",
+    "wb-val-a-messaging-20001",
+    "wb-val-a-social-64278"
+   ]
+  },
+  {
+   "body": "Here is the Citizens sheet for last month.  Sorry so late.\nThanks,\nGreta Solberg",
+   "cc": [],
+   "conversation": "Citizens",
+   "from": {
+    "email": "greta.solberg@example.com",
+    "is_persona": false,
+    "name": "Greta Solberg"
+   },
+   "id": "s2.t4",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "RE: Citizens",
+   "t_s": 401400,
+   "to": [
+    {
+     "email": "ines.halvorsen@example.org",
+     "is_persona": false,
+     "name": "Ines Halvorsen"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101285,
+   "t_s": 468487,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101285,
+   "t_s": 468520,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101286,
+   "t_s": 470563,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101286,
+   "t_s": 470586,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 101287,
+   "t_s": 472838,
+   "tag": "wb-val-a-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101287,
+   "t_s": 472838,
+   "tag": "wb-val-a-calls-1"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 101288,
+   "t_s": 472930,
+   "tag": "wb-val-a-calls-1",
+   "text": "Call ended · 2 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101288,
+   "t_s": 472931,
+   "tag": "wb-val-a-calls-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101289,
+   "t_s": 475103,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "lol"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 475200,
+   "tags": [
+    "wb-val-a-calls-1",
+    "wb-val-a-messaging-10000"
+   ]
+  },
+  {
+   "body": "Hi Britt:\nPer our brief discussion the other day, Ivo asked me to put together a briefing on what research group thought was the easiest and reasonably accurate way to evaluate the index option when the index and delivery point were in different regions.\nBasically the research group think the option should be valued as a basis option for the whole period from the evaluation day to the expiration day, instead of for just one day ---- this is what we are doing in portcalc right now, except that the current evaluation is based on Craig vs. Rockie instead of Craig vs. PV.  The argument for that is that although the strike price won't be known till the last day, the whole price change process between today and then determines the final price.   I think Ivo's example is quite eloquent:  say the basis difference between Craig and PV is zero today for a delivery day next year, it is very unlikely that the basis difference will still be zero on the day before it.  If we evaluated as a one-day basis option whose basis price difference is one, the option value will be almost zero, and the option is underestimated.\nPut everything together, this is the suggested evaluation Research came up with:\nUnderlying: forward hourly price for the expiration date in delivery region\nStrike: forward price for the delivery day in index region\nTime to expiration: time between evaluation date and expiration date.\nIvo and Ruben, please feel free to correct me if you find any error above.\nThanks,\n- Wen",
+   "cc": [],
+   "conversation": "UAMPS deal valuation",
+   "from": {
+    "email": "wen.halloran@example.org",
+    "is_persona": false,
+    "name": "Wen Halloran"
+   },
+   "id": "s4.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s4",
+   "subject": "index option with index and delivery in different region",
+   "t_s": 576600,
+   "to": [
+    {
+     "email": "britt.ostergaard@example.com",
+     "is_persona": false,
+     "name": "Britt Ostergaard"
+    }
+   ]
+  },
+  {
+   "body": "Lars, Pelle, Petra - below is how we are going to evaluate the UAMPS deal.\nPlease let me know if you have any questions.\nThanks,\nBritt",
+   "cc": [],
+   "conversation": "UAMPS deal valuation",
+   "from": {
+    "email": "britt.ostergaard@example.com",
+    "is_persona": false,
+    "name": "Britt Ostergaard"
+   },
+   "id": "s4.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s4",
+   "subject": "UAMPS deal valuation",
+   "t_s": 580800,
+   "to": [
+    {
+     "email": "lars.engen@example.com",
+     "is_persona": false,
+     "name": "Lars Engen"
+    },
+    {
+     "email": "pelle.norum@example.com",
+     "is_persona": false,
+     "name": "Pelle Norum"
+    },
+    {
+     "email": "petra.lindqvist@example.com",
+     "is_persona": true,
+     "name": "Petra Lindqvist"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101617,
+   "t_s": 583628,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101617,
+   "t_s": 584065,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101618,
+   "t_s": 584078,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101618,
+   "t_s": 584307,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 101619,
+   "t_s": 584315,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 101620,
+   "t_s": 584315,
+   "tag": "wb-val-a-messaging-20001",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101619,
+   "t_s": 584316,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101620,
+   "t_s": 584316,
+   "tag": "wb-val-a-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101621,
+   "t_s": 584669,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101621,
+   "t_s": 584692,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101622,
+   "t_s": 584697,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101623,
+   "t_s": 584710,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "same here"
+  },
+  {
+   "category": "media",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 101624,
+   "t_s": 585009,
+   "tag": "wb-val-a-media-99",
+   "text": "Playback paused"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101624,
+   "t_s": 585350,
+   "tag": "wb-val-a-media-99"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101623,
+   "t_s": 585350,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101622,
+   "t_s": 585360,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101625,
+   "t_s": 585450,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "haha"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 101626,
+   "t_s": 586720,
+   "tag": "wb-val-a-social-64278",
+   "text": "You have new followers"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101627,
+   "t_s": 587238,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "haha"
+  },
+  {
+   "category": "media",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 101628,
+   "t_s": 587248,
+   "tag": "wb-val-a-media-99",
+   "text": "Playback paused"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101625,
+   "t_s": 587251,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101627,
+   "t_s": 587252,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101626,
+   "t_s": 587252,
+   "tag": "wb-val-a-social-64278"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101628,
+   "t_s": 587253,
+   "tag": "wb-val-a-media-99"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101629,
+   "t_s": 589838,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101629,
+   "t_s": 589850,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101630,
+   "t_s": 589899,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101631,
+   "t_s": 589899,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 101632,
+   "t_s": 590294,
+   "tag": "wb-val-a-messaging-10000",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101630,
+   "t_s": 590304,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101631,
+   "t_s": 590304,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 101632,
+   "t_s": 590309,
+   "tag": "wb-val-a-messaging-10000"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 590400,
+   "tags": [
+    "wb-val-a-media-99",
+    "wb-val-a-messaging-10000",
+    "wb-val-a-messaging-20001",
+    "wb-val-a-social-64278"
+   ]
+  }
+ ],
+ "fixture": {
+  "calendar_rows": []
+ },
+ "persona": {
+  "email": "petra.lindqvist@example.com",
+  "household": "hh-val-a-lindqvist",
+  "name": "Petra Lindqvist",
+  "persona": "val-a"
+ },
+ "version": "kclaw-week-v1"
+}

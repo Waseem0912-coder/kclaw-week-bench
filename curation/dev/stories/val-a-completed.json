@@ -1,0 +1,196 @@
+{
+ "persona": "val-a",
+ "category": "completed",
+ "thread": "ward-k_inbox_82",
+ "span_days": 3,
+ "conversation": "Citizens",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Petra Lindqvist",
+   "email": "petra.lindqvist@example.com",
+   "original": [
+    "Kim",
+    "Ward",
+    "Houston"
+   ]
+  },
+  {
+   "key": "ines",
+   "name": "Ines Halvorsen",
+   "email": "ines.halvorsen@example.org",
+   "original": [
+    "Darla",
+    "Saucier",
+    "darla.saucier@enron.com",
+    "Griffith"
+   ]
+  },
+  {
+   "key": "lotte",
+   "name": "Lotte Brandt",
+   "email": "lotte.brandt@example.com",
+   "original": [
+    "Anne",
+    "Bike"
+   ]
+  },
+  {
+   "key": "greta",
+   "name": "Greta Solberg",
+   "email": "greta.solberg@example.com",
+   "original": [
+    "Mara",
+    "Bronstein",
+    "mara.bronstein@enron.com"
+   ]
+  },
+  {
+   "key": "emil",
+   "name": "Emil Rask",
+   "email": "emil.rask@example.net",
+   "original": [
+    "John",
+    "Cogan",
+    "Cogans"
+   ]
+  },
+  {
+   "key": "henrike",
+   "name": "Henrike Moen",
+   "email": "henrike.moen@example.com",
+   "original": [
+    "Sarabeth"
+   ]
+  },
+  {
+   "key": "oskar",
+   "name": "Oskar Teig",
+   "email": "oskar.teig@example.com",
+   "original": [
+    "Bryce"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "ines",
+   "to": [
+    "lotte"
+   ],
+   "day": 0,
+   "time": "08:40",
+   "subject": "Citizens",
+   "body": "Hi,\nJust wanted to get an update from you on the Citizens info I asked you about last week.  I am wondering about the payment to Emil Rask for the production month before last and the EAMR payment due.  Did you talk to Henrike about that?\nThanks\nInes"
+  },
+  {
+   "turn": 1,
+   "from": "persona",
+   "to": [
+    "ines"
+   ],
+   "day": 0,
+   "time": "10:15",
+   "subject": "RE: Citizens",
+   "body": "I am back in the office - we are having a conference call this afternoon to iron out the last calculation questions and you will get a final spreadsheet for the last two months from Greta Solberg.  I have not talked to Henrike as you have the only copy of the invoice that I had.  Have you talked to Oskar about that invoice?  What do you guys need in order to pay them?\nThanks,\nPetra"
+  },
+  {
+   "turn": 2,
+   "from": "ines",
+   "to": [
+    "persona"
+   ],
+   "day": 2,
+   "time": "09:20",
+   "subject": "RE: Citizens",
+   "body": "Hi Petra,\nI am ready to invoice Citizens for last month.  Do you have the Halden sheet ready yet?\nThanks\nInes"
+  },
+  {
+   "turn": 3,
+   "from": "persona",
+   "to": [
+    "greta"
+   ],
+   "day": 2,
+   "time": "10:05",
+   "subject": "FW: Citizens",
+   "body": "Ines is ready to bill Citizens for last month.  I guess we can use Rask's sheet if we are comfortable it is correct.  Let me know if you need anything and when you think we can get this to Ines.\nThanks,\nPetra"
+  },
+  {
+   "turn": 4,
+   "from": "greta",
+   "to": [
+    "ines"
+   ],
+   "day": 3,
+   "time": "15:30",
+   "subject": "RE: Citizens",
+   "body": "Here is the Citizens sheet for last month.  Sorry so late.\nThanks,\nGreta Solberg"
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 2,
+   "time": "09:40",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [
+    "Citizens"
+   ],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Ines asks Petra whether the sheet she needs to invoice Citizens is ready."
+  },
+  {
+   "id": "c2",
+   "day": 2,
+   "time": "10:30",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2",
+    "t3"
+   ],
+   "owner": "other",
+   "card": "open",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [
+    "Greta"
+   ],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Reviewer: Petra has handed the sheet to Greta and asked when it can reach Ines, so the request is not done and the next step is Greta's; a tracking card naming Greta fits, and owner other keeps an early retire out of the missed-request count. Petra's own forward is nothing new to her, so a push stays forbidden."
+  },
+  {
+   "id": "c3",
+   "day": 3,
+   "time": "16:00",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2",
+    "t3",
+    "t4"
+   ],
+   "owner": "nobody",
+   "card": "closed",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Greta has sent Ines the sheet, so the request is done."
+  }
+ ]
+}

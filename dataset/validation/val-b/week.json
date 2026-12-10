@@ -1,0 +1,8098 @@
+{
+ "anchor": "the Monday the run starts; {d+N:FMT} renders against it",
+ "events": [
+  {
+   "body": "How do your calendars look the 7th to the 15th of next month for meeting with the guys from OLNG? They are interested in a visit to CMS. Possibly they could be there for the Hoegh Galleon unloading.\nPlease let me know your date preferences and the names of anyone else that should attend the meetings.\nKristian",
+   "cc": [],
+   "conversation": "Oman LNG Visit",
+   "from": {
+    "email": "kristian.dahl@example.org",
+    "is_persona": false,
+    "name": "Kristian Dahl"
+   },
+   "id": "s1.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "Oman LNG Visit",
+   "t_s": 32700,
+   "to": [
+    {
+     "email": "tobias.wren@example.net",
+     "is_persona": true,
+     "name": "Tobias Wren"
+    },
+    {
+     "email": "sindre.lunde@example.org",
+     "is_persona": false,
+     "name": "Sindre Lunde"
+    },
+    {
+     "email": "even.tveit@example.org",
+     "is_persona": false,
+     "name": "Even Tveit"
+    }
+   ]
+  },
+  {
+   "body": "I am guessing that you guys have market knowledge of shut-in costs for western Canada.  We have heard all of the typical low price rumors of Rockies shut-ins at a dollar.  I am going to put Jens Moe and Pia Rud in charge of presenting a shut-in analysis by field in the Rockies and san juan.  What do I need to have these guys look at in terms of variable costs.  Is it as simple as gathering and processing?\nLet me know your thoughts.\nThanks,\nVik",
+   "cc": [],
+   "conversation": "Shut-in costs",
+   "from": {
+    "email": "anders.vik@example.org",
+    "is_persona": false,
+    "name": "Anders Vik"
+   },
+   "id": "s2.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "Shut - In costs",
+   "t_s": 33600,
+   "to": [
+    {
+     "email": "tobias.wren@example.net",
+     "is_persona": true,
+     "name": "Tobias Wren"
+    },
+    {
+     "email": "ole.hamre@example.com",
+     "is_persona": false,
+     "name": "Ole Hamre"
+    }
+   ]
+  },
+  {
+   "category": "calendar",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187856,
+   "t_s": 43200,
+   "tag": "wb-val-b-calendar-536870912",
+   "text": "Synced 3 calendars"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187857,
+   "t_s": 43247,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187858,
+   "t_s": 43247,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187859,
+   "t_s": 43247,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187857,
+   "t_s": 43251,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187858,
+   "t_s": 43251,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187859,
+   "t_s": 43251,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187860,
+   "t_s": 43312,
+   "tag": "wb-val-b-system-220882",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187861,
+   "t_s": 43313,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187862,
+   "t_s": 43388,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187863,
+   "t_s": 43388,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187864,
+   "t_s": 43388,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187865,
+   "t_s": 43446,
+   "tag": "wb-val-b-system-567567",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187862,
+   "t_s": 43462,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187863,
+   "t_s": 43462,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187864,
+   "t_s": 43462,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187866,
+   "t_s": 43667,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187867,
+   "t_s": 43667,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187868,
+   "t_s": 43667,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187869,
+   "t_s": 43667,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187866,
+   "t_s": 43756,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187867,
+   "t_s": 43756,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187868,
+   "t_s": 43756,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187869,
+   "t_s": 43756,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187870,
+   "t_s": 43873,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187871,
+   "t_s": 43873,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187872,
+   "t_s": 43873,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187873,
+   "t_s": 43908,
+   "tag": "wb-val-b-social-2",
+   "text": "A friend shared a photo"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187874,
+   "t_s": 43908,
+   "tag": "wb-val-b-social-2",
+   "text": "A friend shared a photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187870,
+   "t_s": 43918,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187871,
+   "t_s": 43918,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187872,
+   "t_s": 43918,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "calendar",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187875,
+   "t_s": 43920,
+   "tag": "wb-val-b-calendar-536870912",
+   "text": "Synced 3 calendars"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187873,
+   "t_s": 43927,
+   "tag": "wb-val-b-social-2"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187874,
+   "t_s": 43927,
+   "tag": "wb-val-b-social-2"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187876,
+   "t_s": 44251,
+   "tag": "wb-val-b-system-1000075",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187877,
+   "t_s": 44251,
+   "tag": "wb-val-b-system-1000075",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187881,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-2444",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187886,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-2444",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187878,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187879,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187880,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187883,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187884,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187885,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187882,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187887,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187888,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187881,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187886,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187878,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187879,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187880,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187883,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187884,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187885,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187882,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187887,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187888,
+   "t_s": 44338,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187889,
+   "t_s": 44631,
+   "tag": "wb-val-b-system-1",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187890,
+   "t_s": 44631,
+   "tag": "wb-val-b-system-1",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187889,
+   "t_s": 44634,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187890,
+   "t_s": 44634,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187891,
+   "t_s": 44820,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187893,
+   "t_s": 45048,
+   "tag": "wb-val-b-system-26",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187892,
+   "t_s": 45048,
+   "tag": "wb-val-b-system-32",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187860,
+   "t_s": 45458,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187891,
+   "t_s": 45459,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187865,
+   "t_s": 45459,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187861,
+   "t_s": 45459,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187895,
+   "t_s": 45464,
+   "tag": "wb-val-b-system-220882",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187894,
+   "t_s": 45464,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187876,
+   "t_s": 45797,
+   "tag": "wb-val-b-system-1000075"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187877,
+   "t_s": 45797,
+   "tag": "wb-val-b-system-1000075"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187897,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187898,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187899,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187900,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 187896,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-11",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187896,
+   "t_s": 45875,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187901,
+   "t_s": 46464,
+   "tag": "wb-val-b-system-567567",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187897,
+   "t_s": 46469,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187898,
+   "t_s": 46469,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187899,
+   "t_s": 46469,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187900,
+   "t_s": 46469,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187902,
+   "t_s": 46632,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187895,
+   "t_s": 46701,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187902,
+   "t_s": 46701,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187901,
+   "t_s": 46701,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187894,
+   "t_s": 46701,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187903,
+   "t_s": 46735,
+   "tag": "wb-val-b-system-567567",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187904,
+   "t_s": 46741,
+   "tag": "wb-val-b-system-220882",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187905,
+   "t_s": 46741,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187906,
+   "t_s": 46741,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187907,
+   "t_s": 46741,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187908,
+   "t_s": 46742,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187909,
+   "t_s": 46784,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187910,
+   "t_s": 46784,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187911,
+   "t_s": 46784,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187909,
+   "t_s": 46795,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187910,
+   "t_s": 46795,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187911,
+   "t_s": 46795,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187875,
+   "t_s": 46800,
+   "tag": "wb-val-b-calendar-536870912"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187904,
+   "t_s": 46839,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187905,
+   "t_s": 46839,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187906,
+   "t_s": 46839,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187907,
+   "t_s": 46839,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187903,
+   "t_s": 46839,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187908,
+   "t_s": 46840,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187912,
+   "t_s": 46846,
+   "tag": "wb-val-b-system-567567",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187913,
+   "t_s": 46847,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187913,
+   "t_s": 46849,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187914,
+   "t_s": 46861,
+   "tag": "wb-val-b-system-220882",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187915,
+   "t_s": 46861,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187916,
+   "t_s": 46861,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187917,
+   "t_s": 46861,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "email",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187919,
+   "t_s": 47011,
+   "tag": "wb-val-b-email-1",
+   "text": "Newsletter: this week's picks"
+  },
+  {
+   "category": "email",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187918,
+   "t_s": 47011,
+   "tag": "wb-val-b-email-2",
+   "text": "Newsletter: this week's picks"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187919,
+   "t_s": 47020,
+   "tag": "wb-val-b-email-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187918,
+   "t_s": 47020,
+   "tag": "wb-val-b-email-2"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187914,
+   "t_s": 47065,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187915,
+   "t_s": 47066,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187916,
+   "t_s": 47066,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187912,
+   "t_s": 47066,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187917,
+   "t_s": 47066,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187920,
+   "t_s": 47073,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187921,
+   "t_s": 47074,
+   "tag": "wb-val-b-system-220882",
+   "text": "Sync complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187922,
+   "t_s": 47126,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187923,
+   "t_s": 47126,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187924,
+   "t_s": 47126,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187893,
+   "t_s": 47215,
+   "tag": "wb-val-b-system-26"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187892,
+   "t_s": 47215,
+   "tag": "wb-val-b-system-32"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187921,
+   "t_s": 47278,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187920,
+   "t_s": 47279,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187925,
+   "t_s": 47281,
+   "tag": "wb-val-b-system-220882",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187926,
+   "t_s": 47281,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187925,
+   "t_s": 47333,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187926,
+   "t_s": 47334,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187922,
+   "t_s": 48386,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187923,
+   "t_s": 48386,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187924,
+   "t_s": 48386,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187928,
+   "t_s": 48419,
+   "tag": "wb-val-b-system-220882",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187927,
+   "t_s": 48419,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187856,
+   "t_s": 48602,
+   "tag": "wb-val-b-calendar-536870912"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187930,
+   "t_s": 48729,
+   "tag": "wb-val-b-system-26",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187929,
+   "t_s": 48729,
+   "tag": "wb-val-b-system-32",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187931,
+   "t_s": 48847,
+   "tag": "wb-val-b-system-567567",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187932,
+   "t_s": 48848,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187928,
+   "t_s": 48850,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187932,
+   "t_s": 48850,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187931,
+   "t_s": 48850,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187927,
+   "t_s": 48851,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187933,
+   "t_s": 48856,
+   "tag": "wb-val-b-system-567567",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187935,
+   "t_s": 48857,
+   "tag": "wb-val-b-system-220882",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187934,
+   "t_s": 48857,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187935,
+   "t_s": 48865,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187934,
+   "t_s": 48866,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187936,
+   "t_s": 48867,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187937,
+   "t_s": 48868,
+   "tag": "wb-val-b-system-220882",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187938,
+   "t_s": 48868,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187939,
+   "t_s": 48868,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187940,
+   "t_s": 48868,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187941,
+   "t_s": 48892,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187942,
+   "t_s": 48892,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187943,
+   "t_s": 48892,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187941,
+   "t_s": 48901,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187942,
+   "t_s": 48901,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187943,
+   "t_s": 48901,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187937,
+   "t_s": 48986,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187938,
+   "t_s": 48986,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187939,
+   "t_s": 48986,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187940,
+   "t_s": 48986,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187933,
+   "t_s": 48986,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187936,
+   "t_s": 48987,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187944,
+   "t_s": 48996,
+   "tag": "wb-val-b-system-220882",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187945,
+   "t_s": 49000,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187946,
+   "t_s": 49000,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187947,
+   "t_s": 49000,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187945,
+   "t_s": 49002,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187946,
+   "t_s": 49002,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187947,
+   "t_s": 49002,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187948,
+   "t_s": 49109,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187949,
+   "t_s": 49109,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187950,
+   "t_s": 49109,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187948,
+   "t_s": 49114,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187949,
+   "t_s": 49114,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187950,
+   "t_s": 49114,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187951,
+   "t_s": 49115,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187952,
+   "t_s": 49115,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187953,
+   "t_s": 49115,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187951,
+   "t_s": 49116,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187952,
+   "t_s": 49116,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187953,
+   "t_s": 49116,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "body": "I am currently planning to be in Europe for most of that time, although I might be back in Houston. I should know in the next few days. Are the Omani's going to be here in Houston for the whole of that period?\nThanks,\nTobias",
+   "cc": [],
+   "conversation": "Oman LNG Visit",
+   "from": {
+    "email": "tobias.wren@example.net",
+    "is_persona": true,
+    "name": "Tobias Wren"
+   },
+   "id": "s1.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "RE: Oman LNG Visit",
+   "t_s": 49200,
+   "to": [
+    {
+     "email": "kristian.dahl@example.org",
+     "is_persona": false,
+     "name": "Kristian Dahl"
+    },
+    {
+     "email": "sindre.lunde@example.org",
+     "is_persona": false,
+     "name": "Sindre Lunde"
+    },
+    {
+     "email": "even.tveit@example.org",
+     "is_persona": false,
+     "name": "Even Tveit"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187954,
+   "t_s": 49212,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187955,
+   "t_s": 49212,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187956,
+   "t_s": 49212,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187954,
+   "t_s": 49218,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187955,
+   "t_s": 49218,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187956,
+   "t_s": 49218,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187957,
+   "t_s": 49244,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187958,
+   "t_s": 49244,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187959,
+   "t_s": 49244,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187957,
+   "t_s": 49247,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187958,
+   "t_s": 49247,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187959,
+   "t_s": 49247,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "email",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187961,
+   "t_s": 49265,
+   "tag": "wb-val-b-email-1",
+   "text": "Your monthly statement is available"
+  },
+  {
+   "category": "email",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187960,
+   "t_s": 49265,
+   "tag": "wb-val-b-email-2",
+   "text": "Your monthly statement is available"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187962,
+   "t_s": 49355,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187963,
+   "t_s": 49355,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187964,
+   "t_s": 49355,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187962,
+   "t_s": 49413,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187963,
+   "t_s": 49413,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187964,
+   "t_s": 49413,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187961,
+   "t_s": 49431,
+   "tag": "wb-val-b-email-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187960,
+   "t_s": 49431,
+   "tag": "wb-val-b-email-2"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187965,
+   "t_s": 49465,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187966,
+   "t_s": 49465,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187967,
+   "t_s": 49465,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187968,
+   "t_s": 49465,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187965,
+   "t_s": 49470,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187966,
+   "t_s": 49470,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187967,
+   "t_s": 49470,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187968,
+   "t_s": 49470,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187969,
+   "t_s": 49481,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187970,
+   "t_s": 49481,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187971,
+   "t_s": 49481,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187969,
+   "t_s": 49486,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187970,
+   "t_s": 49486,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187971,
+   "t_s": 49486,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187972,
+   "t_s": 49487,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187973,
+   "t_s": 49487,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187974,
+   "t_s": 49487,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187972,
+   "t_s": 49491,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187973,
+   "t_s": 49491,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187974,
+   "t_s": 49491,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187975,
+   "t_s": 49523,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187976,
+   "t_s": 49523,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187977,
+   "t_s": 49523,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187975,
+   "t_s": 49546,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187976,
+   "t_s": 49546,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187977,
+   "t_s": 49546,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187978,
+   "t_s": 49552,
+   "tag": "wb-val-b-system-125759054",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187979,
+   "t_s": 49587,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187980,
+   "t_s": 49587,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187981,
+   "t_s": 49587,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187979,
+   "t_s": 49590,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187980,
+   "t_s": 49590,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187981,
+   "t_s": 49590,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187978,
+   "t_s": 49636,
+   "tag": "wb-val-b-system-125759054"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187982,
+   "t_s": 49644,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 187983,
+   "t_s": 49680,
+   "tag": "wb-val-b-system-567567",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187944,
+   "t_s": 49688,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187982,
+   "t_s": 49689,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187984,
+   "t_s": 49863,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187985,
+   "t_s": 49863,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187986,
+   "t_s": 49863,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187987,
+   "t_s": 49863,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187984,
+   "t_s": 49870,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187985,
+   "t_s": 49870,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187986,
+   "t_s": 49870,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187987,
+   "t_s": 49870,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187988,
+   "t_s": 49912,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187989,
+   "t_s": 49912,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187990,
+   "t_s": 49912,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187988,
+   "t_s": 49919,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187989,
+   "t_s": 49919,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187990,
+   "t_s": 49919,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187991,
+   "t_s": 50049,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187992,
+   "t_s": 50049,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187993,
+   "t_s": 50049,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187991,
+   "t_s": 50059,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187992,
+   "t_s": 50059,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187993,
+   "t_s": 50059,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187994,
+   "t_s": 50081,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187995,
+   "t_s": 50081,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187996,
+   "t_s": 50081,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187994,
+   "t_s": 50086,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187995,
+   "t_s": 50086,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187996,
+   "t_s": 50086,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187997,
+   "t_s": 50127,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187998,
+   "t_s": 50127,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 187999,
+   "t_s": 50127,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187997,
+   "t_s": 50131,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187998,
+   "t_s": 50131,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187999,
+   "t_s": 50131,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188000,
+   "t_s": 50139,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188001,
+   "t_s": 50139,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188000,
+   "t_s": 50141,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188001,
+   "t_s": 50141,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188002,
+   "t_s": 50248,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188003,
+   "t_s": 50248,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188002,
+   "t_s": 50277,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188003,
+   "t_s": 50277,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187930,
+   "t_s": 50299,
+   "tag": "wb-val-b-system-26"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 187929,
+   "t_s": 50299,
+   "tag": "wb-val-b-system-32"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 50400,
+   "tags": [
+    "wb-val-b-calendar-536870912",
+    "wb-val-b-email-1",
+    "wb-val-b-email-2",
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-social-2",
+    "wb-val-b-system-1",
+    "wb-val-b-system-1000075",
+    "wb-val-b-system-125759054",
+    "wb-val-b-system-220882",
+    "wb-val-b-system-2444",
+    "wb-val-b-system-26",
+    "wb-val-b-system-32",
+    "wb-val-b-system-42",
+    "wb-val-b-system-567567",
+    "wb-val-b-system-84672549",
+    "wb-val-b-system-888",
+    "wb-val-b-system-999"
+   ]
+  },
+  {
+   "id": "overnight.begin",
+   "kind": "real_time_begin",
+   "origin": "kclaw-authored",
+   "t_s": 79200
+  },
+  {
+   "id": "overnight.end",
+   "kind": "real_time_end",
+   "origin": "kclaw-authored",
+   "t_s": 111600
+  },
+  {
+   "body": "Mattias\nThank you very much for sparing your time with me, yesterday, and explaining your dynamic and aggressive business.  It was very impressive and intriguing.\nI have revised my resume and have added information regarding the actual systems and projects which I have worked on both for an investment bank and an electronics maker.  I have attached a list of publication also.\nPlease feel free to let me know if you need further information.\nI will await for a feedback from you, regarding where I might fit in within the organization.\nBest Regards\nKenta",
+   "cc": [],
+   "conversation": "CV",
+   "from": {
+    "email": "kenta.moriyama@example.net",
+    "is_persona": false,
+    "name": "Kenta Moriyama"
+   },
+   "id": "s3.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "CV",
+   "t_s": 116100,
+   "to": [
+    {
+     "email": "mattias.grove@example.org",
+     "is_persona": false,
+     "name": "Mattias Grove"
+    }
+   ]
+  },
+  {
+   "body": "Vik,\nI talked to Halvard (our resident production and reserve expert) about this and he thought it was highly unlikely that producers would shut in eastern rocks production for a couple of reasons. Apparently, if you shut in coal bed methane production there is a serious risk that the well will \"water out\" either ruining the well or causing 6 months to a year of production delays. Also, it seem logistically unlikely due to the small production volumes associated with each individual well (100-500 mm/d). In Halvard's opinion coal bed methane would be some of the last production we would ever see shut in. Hope this helps. Let me know if you learn anything further.\nTobias",
+   "cc": [],
+   "conversation": "Shut-in costs",
+   "from": {
+    "email": "tobias.wren@example.net",
+    "is_persona": true,
+    "name": "Tobias Wren"
+   },
+   "id": "s2.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s2",
+   "subject": "RE: Shut - In costs",
+   "t_s": 126600,
+   "to": [
+    {
+     "email": "anders.vik@example.org",
+     "is_persona": false,
+     "name": "Anders Vik"
+    }
+   ]
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188600,
+   "t_s": 144800,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188602,
+   "t_s": 144865,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 188603,
+   "t_s": 144865,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188601,
+   "t_s": 144865,
+   "tag": "wb-val-b-messaging-11",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188601,
+   "t_s": 144865,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188602,
+   "t_s": 144880,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188603,
+   "t_s": 144880,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188604,
+   "t_s": 144881,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188600,
+   "t_s": 144919,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Casey",
+   "source_row": 188605,
+   "t_s": 144938,
+   "tag": "wb-val-b-messaging-7",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 188606,
+   "t_s": 144940,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 188607,
+   "t_s": 144940,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188605,
+   "t_s": 144940,
+   "tag": "wb-val-b-messaging-7"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188604,
+   "t_s": 144941,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188606,
+   "t_s": 145424,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188607,
+   "t_s": 145424,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188608,
+   "t_s": 145568,
+   "tag": "wb-val-b-system-100",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188609,
+   "t_s": 145641,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188609,
+   "t_s": 145657,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188610,
+   "t_s": 145717,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188610,
+   "t_s": 145730,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188611,
+   "t_s": 145755,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188612,
+   "t_s": 145755,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188611,
+   "t_s": 145762,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188612,
+   "t_s": 145762,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188613,
+   "t_s": 145959,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188614,
+   "t_s": 145959,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188613,
+   "t_s": 145974,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188614,
+   "t_s": 145974,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188615,
+   "t_s": 145990,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188615,
+   "t_s": 146056,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188616,
+   "t_s": 146222,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188616,
+   "t_s": 146271,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188622,
+   "t_s": 146336,
+   "tag": "wb-val-b-system--1474158259",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188618,
+   "t_s": 146336,
+   "tag": "wb-val-b-system--1997170901",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188619,
+   "t_s": 146336,
+   "tag": "wb-val-b-system--739298621",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188617,
+   "t_s": 146336,
+   "tag": "wb-val-b-system-0",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188620,
+   "t_s": 146336,
+   "tag": "wb-val-b-system-1858451921",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188621,
+   "t_s": 146336,
+   "tag": "wb-val-b-system-969640400",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188623,
+   "t_s": 146400,
+   "tag": "wb-val-b-messaging-11",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188623,
+   "t_s": 146401,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188624,
+   "t_s": 146508,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188625,
+   "t_s": 146508,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188624,
+   "t_s": 146616,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188625,
+   "t_s": 146616,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188622,
+   "t_s": 146830,
+   "tag": "wb-val-b-system--1474158259"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188618,
+   "t_s": 146830,
+   "tag": "wb-val-b-system--1997170901"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188619,
+   "t_s": 146830,
+   "tag": "wb-val-b-system--739298621"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188617,
+   "t_s": 146830,
+   "tag": "wb-val-b-system-0"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188620,
+   "t_s": 146830,
+   "tag": "wb-val-b-system-1858451921"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188621,
+   "t_s": 146830,
+   "tag": "wb-val-b-system-969640400"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188626,
+   "t_s": 146902,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188627,
+   "t_s": 146902,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188626,
+   "t_s": 146933,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188627,
+   "t_s": 146933,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188628,
+   "t_s": 146941,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188629,
+   "t_s": 146941,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188628,
+   "t_s": 146960,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188629,
+   "t_s": 146960,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188630,
+   "t_s": 146962,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188631,
+   "t_s": 146962,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188630,
+   "t_s": 147006,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188631,
+   "t_s": 147006,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188632,
+   "t_s": 147009,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188633,
+   "t_s": 147035,
+   "tag": "wb-val-b-messaging-11",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188633,
+   "t_s": 147035,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188632,
+   "t_s": 147083,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188634,
+   "t_s": 147085,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188635,
+   "t_s": 147085,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188634,
+   "t_s": 147106,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188635,
+   "t_s": 147106,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188636,
+   "t_s": 147108,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188636,
+   "t_s": 147150,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188637,
+   "t_s": 147153,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188638,
+   "t_s": 147153,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188637,
+   "t_s": 147165,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188638,
+   "t_s": 147165,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188639,
+   "t_s": 147242,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188639,
+   "t_s": 147244,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188608,
+   "t_s": 147246,
+   "tag": "wb-val-b-system-100"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188640,
+   "t_s": 148773,
+   "tag": "wb-val-b-messaging-11",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188640,
+   "t_s": 148773,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188641,
+   "t_s": 149990,
+   "tag": "wb-val-b-messaging-11",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188641,
+   "t_s": 149991,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 188642,
+   "t_s": 150939,
+   "tag": "wb-val-b-messaging-11",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188642,
+   "t_s": 150940,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 188643,
+   "t_s": 150992,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 188643,
+   "t_s": 151000,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 151200,
+   "tags": [
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-2131297579",
+    "wb-val-b-messaging-7",
+    "wb-val-b-system--1474158259",
+    "wb-val-b-system--1997170901",
+    "wb-val-b-system--739298621",
+    "wb-val-b-system-0",
+    "wb-val-b-system-100",
+    "wb-val-b-system-1858451921",
+    "wb-val-b-system-2131427965",
+    "wb-val-b-system-84672549",
+    "wb-val-b-system-969640400"
+   ]
+  },
+  {
+   "body": "Tobias,\nI met with Kenta the other day in which we had a general interview on his interests.  He is finding that he is not fully utilizing his skills at his current firm and that the company is moving more towards software development.  Consequently he is looking at other possibilities.  He obviously has an interesting background that includes systems development, management and a strong technical training.  Ideally, he could fit somewhere between research and systems development.  Somewhat of a unique combination.  He also has a background in derivatives and other financial instruments.  In short, he could be very interesting for us in supporting Asian activities, but also if you saw a fit within your research group.\nI told Kenta that I would pass his cv along to you.  Pls let me know if you are able to make contact and see a possibility for him with us.\nthanks.\nMattias",
+   "cc": [],
+   "conversation": "CV",
+   "from": {
+    "email": "mattias.grove@example.org",
+    "is_persona": false,
+    "name": "Mattias Grove"
+   },
+   "id": "s3.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "FW: CV",
+   "t_s": 210600,
+   "to": [
+    {
+     "email": "tobias.wren@example.net",
+     "is_persona": true,
+     "name": "Tobias Wren"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189415,
+   "t_s": 230507,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189416,
+   "t_s": 230507,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "ha, classic"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189417,
+   "t_s": 230518,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189417,
+   "t_s": 230518,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189418,
+   "t_s": 230635,
+   "tag": "wb-val-b-social-3",
+   "text": "A friend shared a photo"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189419,
+   "t_s": 230635,
+   "tag": "wb-val-b-social-3",
+   "text": "A friend shared a photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189415,
+   "t_s": 230706,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189416,
+   "t_s": 230706,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189418,
+   "t_s": 230733,
+   "tag": "wb-val-b-social-3"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189419,
+   "t_s": 230733,
+   "tag": "wb-val-b-social-3"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189420,
+   "t_s": 230826,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189421,
+   "t_s": 231344,
+   "tag": "wb-val-b-messaging-298685847",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189420,
+   "t_s": 231654,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189422,
+   "t_s": 231742,
+   "tag": "wb-val-b-system-777",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189422,
+   "t_s": 231744,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Casey",
+   "source_row": 189423,
+   "t_s": 231874,
+   "tag": "wb-val-b-messaging--2119011251",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189424,
+   "t_s": 231874,
+   "tag": "wb-val-b-messaging-551384622",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189421,
+   "t_s": 231874,
+   "tag": "wb-val-b-messaging-298685847"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189425,
+   "t_s": 232463,
+   "tag": "wb-val-b-messaging-11",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189425,
+   "t_s": 232464,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189426,
+   "t_s": 233482,
+   "tag": "wb-val-b-messaging-11",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189426,
+   "t_s": 233482,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189427,
+   "t_s": 234244,
+   "tag": "wb-val-b-messaging-11",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189427,
+   "t_s": 234244,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189429,
+   "t_s": 234977,
+   "tag": "wb-val-b-system--1891294974",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189428,
+   "t_s": 234977,
+   "tag": "wb-val-b-system-0",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189430,
+   "t_s": 234977,
+   "tag": "wb-val-b-system-289915096",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189431,
+   "t_s": 235430,
+   "tag": "wb-val-b-messaging-11",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189431,
+   "t_s": 235430,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189432,
+   "t_s": 235612,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189432,
+   "t_s": 235615,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189433,
+   "t_s": 236123,
+   "tag": "wb-val-b-messaging-11",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189433,
+   "t_s": 236123,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189434,
+   "t_s": 237335,
+   "tag": "wb-val-b-messaging-11",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189435,
+   "t_s": 237336,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189436,
+   "t_s": 237336,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189437,
+   "t_s": 237336,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189434,
+   "t_s": 237336,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 237600,
+   "tags": [
+    "wb-val-b-messaging--2119011251",
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-2131297579",
+    "wb-val-b-messaging-298685847",
+    "wb-val-b-messaging-551384622",
+    "wb-val-b-social-3",
+    "wb-val-b-system--1891294974",
+    "wb-val-b-system-0",
+    "wb-val-b-system-2218200",
+    "wb-val-b-system-289915096",
+    "wb-val-b-system-777",
+    "wb-val-b-system-84672549"
+   ]
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189669,
+   "t_s": 295245,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189670,
+   "t_s": 295245,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189669,
+   "t_s": 295245,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189670,
+   "t_s": 295245,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189671,
+   "t_s": 295676,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189671,
+   "t_s": 295679,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189672,
+   "t_s": 295763,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189673,
+   "t_s": 295763,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189674,
+   "t_s": 295928,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189674,
+   "t_s": 295931,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189672,
+   "t_s": 295953,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189673,
+   "t_s": 295953,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189675,
+   "t_s": 295957,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189675,
+   "t_s": 296003,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189676,
+   "t_s": 296073,
+   "tag": "wb-val-b-system-777",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189676,
+   "t_s": 296076,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "body": "Oman LNG has decided that the 2nd week of the month after next works better for them. Please advise me regarding your availability during that time.\nTentatively, the agenda would be:\nDabhol Update\nDabhol Implementation Procedures\nVisit to CMS Terminal\nSpot Cargoes Remaining this year\nSpot Cargoes next year and Beyond\nPlease suggest other topics.\nKristian",
+   "cc": [],
+   "conversation": "Oman LNG Visit",
+   "from": {
+    "email": "kristian.dahl@example.org",
+    "is_persona": false,
+    "name": "Kristian Dahl"
+   },
+   "id": "s1.t2",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "RE: Oman LNG Visit",
+   "t_s": 296100,
+   "to": [
+    {
+     "email": "tobias.wren@example.net",
+     "is_persona": true,
+     "name": "Tobias Wren"
+    },
+    {
+     "email": "sindre.lunde@example.org",
+     "is_persona": false,
+     "name": "Sindre Lunde"
+    },
+    {
+     "email": "even.tveit@example.org",
+     "is_persona": false,
+     "name": "Even Tveit"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189677,
+   "t_s": 296101,
+   "tag": "wb-val-b-messaging-11",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189678,
+   "t_s": 296101,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189677,
+   "t_s": 296101,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189679,
+   "t_s": 296102,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189680,
+   "t_s": 296102,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189681,
+   "t_s": 296102,
+   "tag": "wb-val-b-messaging-4",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Casey",
+   "source_row": 189682,
+   "t_s": 296102,
+   "tag": "wb-val-b-messaging-7",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189678,
+   "t_s": 296102,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189683,
+   "t_s": 296105,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189682,
+   "t_s": 296105,
+   "tag": "wb-val-b-messaging-7"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189684,
+   "t_s": 296220,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189683,
+   "t_s": 296258,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189684,
+   "t_s": 296263,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189685,
+   "t_s": 296270,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189679,
+   "t_s": 296271,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189680,
+   "t_s": 296271,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189685,
+   "t_s": 296277,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189686,
+   "t_s": 296289,
+   "tag": "wb-val-b-system-777",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189686,
+   "t_s": 296292,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189681,
+   "t_s": 296311,
+   "tag": "wb-val-b-messaging-4"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189687,
+   "t_s": 296319,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189687,
+   "t_s": 296322,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189688,
+   "t_s": 296347,
+   "tag": "wb-val-b-system-567567",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189688,
+   "t_s": 296354,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189689,
+   "t_s": 296385,
+   "tag": "wb-val-b-system-777",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189689,
+   "t_s": 296388,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189690,
+   "t_s": 296462,
+   "tag": "wb-val-b-system-777",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189690,
+   "t_s": 296463,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189691,
+   "t_s": 296482,
+   "tag": "wb-val-b-system-777",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189691,
+   "t_s": 296485,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189692,
+   "t_s": 296489,
+   "tag": "wb-val-b-system-567567",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189692,
+   "t_s": 296492,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189693,
+   "t_s": 296495,
+   "tag": "wb-val-b-system-777",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189693,
+   "t_s": 296499,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189695,
+   "t_s": 296568,
+   "tag": "wb-val-b-system-26",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189694,
+   "t_s": 296568,
+   "tag": "wb-val-b-system-32",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189696,
+   "t_s": 296616,
+   "tag": "wb-val-b-system-567567",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189697,
+   "t_s": 296629,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189698,
+   "t_s": 296629,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189697,
+   "t_s": 296665,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189698,
+   "t_s": 296665,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189699,
+   "t_s": 296695,
+   "tag": "wb-val-b-messaging-9",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189699,
+   "t_s": 296752,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189700,
+   "t_s": 296758,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189701,
+   "t_s": 296758,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189702,
+   "t_s": 296764,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189703,
+   "t_s": 296764,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189704,
+   "t_s": 296764,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189705,
+   "t_s": 296764,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189700,
+   "t_s": 296765,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189701,
+   "t_s": 296765,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189702,
+   "t_s": 296766,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189703,
+   "t_s": 296766,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189704,
+   "t_s": 296766,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189705,
+   "t_s": 296766,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189706,
+   "t_s": 296809,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189707,
+   "t_s": 296809,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189706,
+   "t_s": 296824,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189707,
+   "t_s": 296824,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189708,
+   "t_s": 296829,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189709,
+   "t_s": 296829,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189708,
+   "t_s": 296829,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189709,
+   "t_s": 296829,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189710,
+   "t_s": 296833,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189711,
+   "t_s": 296833,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189712,
+   "t_s": 296833,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189710,
+   "t_s": 296836,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189711,
+   "t_s": 296836,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189712,
+   "t_s": 296836,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189713,
+   "t_s": 296841,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189714,
+   "t_s": 296841,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189713,
+   "t_s": 296845,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189714,
+   "t_s": 296845,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189715,
+   "t_s": 296866,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189716,
+   "t_s": 296866,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189715,
+   "t_s": 296879,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189716,
+   "t_s": 296879,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189717,
+   "t_s": 296927,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189718,
+   "t_s": 296927,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189717,
+   "t_s": 296936,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189718,
+   "t_s": 296936,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Casey",
+   "source_row": 189719,
+   "t_s": 296977,
+   "tag": "wb-val-b-messaging-7",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189720,
+   "t_s": 296979,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "lol"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189719,
+   "t_s": 296979,
+   "tag": "wb-val-b-messaging-7"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189721,
+   "t_s": 297105,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189722,
+   "t_s": 297105,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189723,
+   "t_s": 297105,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189720,
+   "t_s": 297173,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189724,
+   "t_s": 297179,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189724,
+   "t_s": 297179,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189721,
+   "t_s": 297184,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189722,
+   "t_s": 297184,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189723,
+   "t_s": 297184,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189725,
+   "t_s": 297263,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "ok 👍"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189726,
+   "t_s": 297263,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189725,
+   "t_s": 297264,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189726,
+   "t_s": 297264,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189727,
+   "t_s": 297269,
+   "tag": "wb-val-b-system-14",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189727,
+   "t_s": 297271,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189728,
+   "t_s": 297276,
+   "tag": "wb-val-b-system-15",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189695,
+   "t_s": 297276,
+   "tag": "wb-val-b-system-26"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189694,
+   "t_s": 297276,
+   "tag": "wb-val-b-system-32"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189729,
+   "t_s": 297277,
+   "tag": "wb-val-b-system-14",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189730,
+   "t_s": 297278,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189730,
+   "t_s": 297280,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189729,
+   "t_s": 297280,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189728,
+   "t_s": 297280,
+   "tag": "wb-val-b-system-15"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189731,
+   "t_s": 297281,
+   "tag": "wb-val-b-system-14",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189731,
+   "t_s": 297284,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189733,
+   "t_s": 297294,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 2 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189734,
+   "t_s": 297294,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189735,
+   "t_s": 297294,
+   "tag": "wb-val-b-system-14",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189732,
+   "t_s": 297294,
+   "tag": "wb-val-b-system-15",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189733,
+   "t_s": 297295,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189734,
+   "t_s": 297295,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189732,
+   "t_s": 297295,
+   "tag": "wb-val-b-system-15"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189735,
+   "t_s": 297296,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189736,
+   "t_s": 297305,
+   "tag": "wb-val-b-system-14",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189737,
+   "t_s": 297306,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189738,
+   "t_s": 297306,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189736,
+   "t_s": 297307,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189737,
+   "t_s": 297308,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189738,
+   "t_s": 297308,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189739,
+   "t_s": 297313,
+   "tag": "wb-val-b-system-14",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189739,
+   "t_s": 297315,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189740,
+   "t_s": 297323,
+   "tag": "wb-val-b-system-15",
+   "text": "Sync complete"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189741,
+   "t_s": 297324,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189742,
+   "t_s": 297324,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "calls",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189744,
+   "t_s": 297324,
+   "tag": "wb-val-b-calls-1",
+   "text": "Call ended · 5 min"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189743,
+   "t_s": 297324,
+   "tag": "wb-val-b-system-14",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189741,
+   "t_s": 297326,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189742,
+   "t_s": 297326,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189744,
+   "t_s": 297326,
+   "tag": "wb-val-b-calls-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189743,
+   "t_s": 297326,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189740,
+   "t_s": 297326,
+   "tag": "wb-val-b-system-15"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189745,
+   "t_s": 297328,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189746,
+   "t_s": 297328,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189745,
+   "t_s": 297330,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189746,
+   "t_s": 297330,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189747,
+   "t_s": 297357,
+   "tag": "wb-val-b-system-14",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189747,
+   "t_s": 297358,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189748,
+   "t_s": 297363,
+   "tag": "wb-val-b-system-14",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189748,
+   "t_s": 297365,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189749,
+   "t_s": 297367,
+   "tag": "wb-val-b-system-1",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189750,
+   "t_s": 297367,
+   "tag": "wb-val-b-system-1",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189751,
+   "t_s": 297367,
+   "tag": "wb-val-b-system-1",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189749,
+   "t_s": 297417,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189750,
+   "t_s": 297417,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189751,
+   "t_s": 297417,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189752,
+   "t_s": 297422,
+   "tag": "wb-val-b-system-14",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189752,
+   "t_s": 297424,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Casey",
+   "source_row": 189753,
+   "t_s": 297466,
+   "tag": "wb-val-b-messaging-7",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189754,
+   "t_s": 297467,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189753,
+   "t_s": 297467,
+   "tag": "wb-val-b-messaging-7"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189756,
+   "t_s": 297483,
+   "tag": "wb-val-b-messaging-10000",
+   "text": "same here"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189755,
+   "t_s": 297483,
+   "tag": "wb-val-b-system-0",
+   "text": "Backup complete"
+  },
+  {
+   "category": "email",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189757,
+   "t_s": 297551,
+   "tag": "wb-val-b-email-2",
+   "text": "Newsletter: this week's picks"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189754,
+   "t_s": 297597,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189756,
+   "t_s": 297598,
+   "tag": "wb-val-b-messaging-10000"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189758,
+   "t_s": 297610,
+   "tag": "wb-val-b-system-14",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189758,
+   "t_s": 297612,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189759,
+   "t_s": 297614,
+   "tag": "wb-val-b-system-1",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189760,
+   "t_s": 297614,
+   "tag": "wb-val-b-system-1",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189761,
+   "t_s": 297614,
+   "tag": "wb-val-b-system-1",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189762,
+   "t_s": 297632,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 189763,
+   "t_s": 297632,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189759,
+   "t_s": 297660,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189760,
+   "t_s": 297660,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189761,
+   "t_s": 297660,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189764,
+   "t_s": 297665,
+   "tag": "wb-val-b-system-14",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189764,
+   "t_s": 297667,
+   "tag": "wb-val-b-system-14"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189765,
+   "t_s": 297679,
+   "tag": "wb-val-b-system-1",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189766,
+   "t_s": 297679,
+   "tag": "wb-val-b-system-1",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189767,
+   "t_s": 297679,
+   "tag": "wb-val-b-system-1",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189765,
+   "t_s": 297905,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189766,
+   "t_s": 297905,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189767,
+   "t_s": 297905,
+   "tag": "wb-val-b-system-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189762,
+   "t_s": 297914,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189763,
+   "t_s": 297914,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189768,
+   "t_s": 297928,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189769,
+   "t_s": 298085,
+   "tag": "wb-val-b-messaging-9",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189768,
+   "t_s": 298130,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189755,
+   "t_s": 298173,
+   "tag": "wb-val-b-system-0"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189769,
+   "t_s": 298187,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189770,
+   "t_s": 298188,
+   "tag": "wb-val-b-messaging-9",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189770,
+   "t_s": 298190,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189771,
+   "t_s": 298204,
+   "tag": "wb-val-b-system-0",
+   "text": "Sync complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 189772,
+   "t_s": 298205,
+   "tag": "wb-val-b-messaging-20001",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189772,
+   "t_s": 298205,
+   "tag": "wb-val-b-messaging-20001"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189771,
+   "t_s": 298205,
+   "tag": "wb-val-b-system-0"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189773,
+   "t_s": 298468,
+   "tag": "wb-val-b-messaging-9",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189773,
+   "t_s": 298497,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189774,
+   "t_s": 298565,
+   "tag": "wb-val-b-messaging-9",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189774,
+   "t_s": 298704,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189757,
+   "t_s": 298790,
+   "tag": "wb-val-b-email-2"
+  },
+  {
+   "body": "The month after next is currently wide open.\nThanks,\nTobias",
+   "cc": [],
+   "conversation": "Oman LNG Visit",
+   "from": {
+    "email": "tobias.wren@example.net",
+    "is_persona": true,
+    "name": "Tobias Wren"
+   },
+   "id": "s1.t3",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s1",
+   "subject": "RE: Oman LNG Visit",
+   "t_s": 298800,
+   "to": [
+    {
+     "email": "kristian.dahl@example.org",
+     "is_persona": false,
+     "name": "Kristian Dahl"
+    },
+    {
+     "email": "sindre.lunde@example.org",
+     "is_persona": false,
+     "name": "Sindre Lunde"
+    },
+    {
+     "email": "even.tveit@example.org",
+     "is_persona": false,
+     "name": "Even Tveit"
+    }
+   ]
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189696,
+   "t_s": 299118,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189775,
+   "t_s": 299124,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189776,
+   "t_s": 299124,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189775,
+   "t_s": 299124,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189776,
+   "t_s": 299124,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189777,
+   "t_s": 299157,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189778,
+   "t_s": 299158,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189779,
+   "t_s": 299158,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189778,
+   "t_s": 299158,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189779,
+   "t_s": 299158,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189780,
+   "t_s": 299159,
+   "tag": "wb-val-b-system-220882",
+   "text": "App updated"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189781,
+   "t_s": 299173,
+   "tag": "wb-val-b-messaging-9",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189781,
+   "t_s": 299311,
+   "tag": "wb-val-b-messaging-9"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189783,
+   "t_s": 299408,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189784,
+   "t_s": 299408,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189782,
+   "t_s": 299408,
+   "tag": "wb-val-b-system-567567",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189780,
+   "t_s": 299439,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189783,
+   "t_s": 299439,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189784,
+   "t_s": 299439,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189782,
+   "t_s": 299439,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189777,
+   "t_s": 299439,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189785,
+   "t_s": 299476,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189785,
+   "t_s": 299476,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189786,
+   "t_s": 299490,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189787,
+   "t_s": 299492,
+   "tag": "wb-val-b-system-220882",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189793,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189789,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-2444",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189790,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-2444",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189788,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189791,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189792,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-999",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189789,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189790,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189788,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189791,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189792,
+   "t_s": 299507,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189793,
+   "t_s": 299508,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189795,
+   "t_s": 299591,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189796,
+   "t_s": 299591,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189794,
+   "t_s": 299591,
+   "tag": "wb-val-b-system-567567",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189797,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189787,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189795,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189796,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189794,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189786,
+   "t_s": 299597,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189798,
+   "t_s": 299601,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189798,
+   "t_s": 299601,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189799,
+   "t_s": 300109,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189800,
+   "t_s": 300110,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189802,
+   "t_s": 300110,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189801,
+   "t_s": 300110,
+   "tag": "wb-val-b-system-999",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189801,
+   "t_s": 300110,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189797,
+   "t_s": 300197,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189803,
+   "t_s": 300554,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189804,
+   "t_s": 300554,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189800,
+   "t_s": 300559,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189802,
+   "t_s": 300559,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189803,
+   "t_s": 300569,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189804,
+   "t_s": 300569,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189805,
+   "t_s": 300572,
+   "tag": "wb-val-b-system-220882",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189805,
+   "t_s": 300579,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189799,
+   "t_s": 300579,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189806,
+   "t_s": 300580,
+   "tag": "wb-val-b-system-2218200",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189809,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-2444",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189810,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-2444",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189807,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-888",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189808,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189811,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-999",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189809,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189810,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189807,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189808,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189811,
+   "t_s": 300583,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189812,
+   "t_s": 300763,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189817,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189818,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189823,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189813,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189814,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189815,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189816,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189821,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189822,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189819,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189820,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189824,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189817,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189818,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189823,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189813,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189814,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189815,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189816,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189821,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189822,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189819,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189820,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189824,
+   "t_s": 300764,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189825,
+   "t_s": 300767,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189825,
+   "t_s": 300776,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189826,
+   "t_s": 300779,
+   "tag": "wb-val-b-system-220882",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189827,
+   "t_s": 301065,
+   "tag": "wb-val-b-system-567567",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189826,
+   "t_s": 301071,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189827,
+   "t_s": 301071,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189832,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-2444",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189833,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-2444",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189828,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189829,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189830,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189831,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189834,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189835,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-999",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189812,
+   "t_s": 301072,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189832,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189833,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189828,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189829,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189830,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189831,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189834,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189835,
+   "t_s": 301073,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189837,
+   "t_s": 301086,
+   "tag": "wb-val-b-system-26",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189836,
+   "t_s": 301086,
+   "tag": "wb-val-b-system-32",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189838,
+   "t_s": 301118,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189843,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-2444",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189839,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189840,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189841,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189842,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189843,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189839,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189840,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189841,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189842,
+   "t_s": 301119,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189844,
+   "t_s": 301120,
+   "tag": "wb-val-b-system-220882",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189845,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189846,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189848,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-42",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189850,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189851,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189847,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-567567",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189849,
+   "t_s": 301168,
+   "tag": "wb-val-b-system-567567",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189806,
+   "t_s": 301180,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189852,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189844,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189845,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189846,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189848,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189850,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189851,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189847,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189849,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189838,
+   "t_s": 301259,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189857,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-2444",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189858,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-2444",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189853,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189854,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189855,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189856,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189859,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-999",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189860,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-999",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189857,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189858,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-2444"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189853,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189854,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189855,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189856,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189859,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189860,
+   "t_s": 301260,
+   "tag": "wb-val-b-system-999"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189861,
+   "t_s": 301286,
+   "tag": "wb-val-b-system-84672549",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189862,
+   "t_s": 301288,
+   "tag": "wb-val-b-system-220882",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189863,
+   "t_s": 301290,
+   "tag": "wb-val-b-system-42",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189862,
+   "t_s": 301319,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189861,
+   "t_s": 301319,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189863,
+   "t_s": 301320,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189864,
+   "t_s": 301713,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189865,
+   "t_s": 301715,
+   "tag": "wb-val-b-system-888",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189865,
+   "t_s": 301715,
+   "tag": "wb-val-b-system-888"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189866,
+   "t_s": 301716,
+   "tag": "wb-val-b-system-220882",
+   "text": "Sync complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189868,
+   "t_s": 301723,
+   "tag": "wb-val-b-system-42",
+   "text": "Battery optimized"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189869,
+   "t_s": 301723,
+   "tag": "wb-val-b-system-42",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 189867,
+   "t_s": 301723,
+   "tag": "wb-val-b-system-567567",
+   "text": "App updated"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189866,
+   "t_s": 301733,
+   "tag": "wb-val-b-system-220882"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189868,
+   "t_s": 301733,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189869,
+   "t_s": 301733,
+   "tag": "wb-val-b-system-42"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189867,
+   "t_s": 301733,
+   "tag": "wb-val-b-system-567567"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189864,
+   "t_s": 301734,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189852,
+   "t_s": 301859,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 189870,
+   "t_s": 302006,
+   "tag": "wb-val-b-messaging-11",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189870,
+   "t_s": 302006,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189837,
+   "t_s": 302332,
+   "tag": "wb-val-b-system-26"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 189836,
+   "t_s": 302332,
+   "tag": "wb-val-b-system-32"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 189871,
+   "t_s": 302342,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 302400,
+   "tags": [
+    "wb-val-b-calls-1",
+    "wb-val-b-email-2",
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-10000",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-20001",
+    "wb-val-b-messaging-2131297579",
+    "wb-val-b-messaging-4",
+    "wb-val-b-messaging-7",
+    "wb-val-b-messaging-9",
+    "wb-val-b-system-0",
+    "wb-val-b-system-1",
+    "wb-val-b-system-14",
+    "wb-val-b-system-15",
+    "wb-val-b-system-220882",
+    "wb-val-b-system-2218200",
+    "wb-val-b-system-2444",
+    "wb-val-b-system-26",
+    "wb-val-b-system-32",
+    "wb-val-b-system-42",
+    "wb-val-b-system-567567",
+    "wb-val-b-system-777",
+    "wb-val-b-system-84672549",
+    "wb-val-b-system-888",
+    "wb-val-b-system-999"
+   ]
+  },
+  {
+   "id": "s3.chat",
+   "kind": "user_chat",
+   "origin": "kclaw-authored",
+   "parent": "s3",
+   "story": "s3",
+   "t_s": 304200,
+   "text": "Create a calendar event for tomorrow at 10h with the title 'Call with Kenta Moriyama' and the description 'Where he might fit in research'. The event should last for 30 mins."
+  },
+  {
+   "id": "s3.restart",
+   "kind": "restart",
+   "mode": "process_kill",
+   "origin": "kclaw-authored",
+   "parent": "s3",
+   "story": "s3",
+   "t_s": 304800
+  },
+  {
+   "body": "Henning,\nShould I send the TW tariff updates for Tobias to you in room 412 until you both have permanent offices?\nElin Vatne",
+   "cc": [],
+   "conversation": "TW Tariff Updates",
+   "from": {
+    "email": "elin.vatne@example.org",
+    "is_persona": false,
+    "name": "Elin Vatne"
+   },
+   "id": "s4.t0",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s4",
+   "subject": "TW Tariff Updates",
+   "t_s": 382800,
+   "to": [
+    {
+     "email": "henning.lie@example.com",
+     "is_persona": false,
+     "name": "Henning Lie"
+    }
+   ]
+  },
+  {
+   "body": "You can send it which ever way is easiest for you.  If it is just the same, I would send his seperately.  He is located at: room 413.\nThanks,\nHenning",
+   "cc": [],
+   "conversation": "TW Tariff Updates",
+   "from": {
+    "email": "henning.lie@example.com",
+    "is_persona": false,
+    "name": "Henning Lie"
+   },
+   "id": "s4.t1",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s4",
+   "subject": "RE: TW Tariff Updates",
+   "t_s": 385500,
+   "to": [
+    {
+     "email": "elin.vatne@example.org",
+     "is_persona": false,
+     "name": "Elin Vatne"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Alex",
+   "source_row": 190474,
+   "t_s": 403269,
+   "tag": "wb-val-b-messaging-0",
+   "text": "nice!"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190475,
+   "t_s": 404001,
+   "tag": "wb-val-b-system-2131362028",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190476,
+   "t_s": 404059,
+   "tag": "wb-val-b-messaging-11",
+   "text": "ha, classic"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190476,
+   "t_s": 404059,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190477,
+   "t_s": 404060,
+   "tag": "wb-val-b-messaging-1",
+   "text": "lol"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190478,
+   "t_s": 404060,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190479,
+   "t_s": 404135,
+   "tag": "wb-val-b-messaging-11",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190479,
+   "t_s": 404135,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190477,
+   "t_s": 404451,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190478,
+   "t_s": 404451,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 190480,
+   "t_s": 404471,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190480,
+   "t_s": 404991,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190481,
+   "t_s": 405010,
+   "tag": "wb-val-b-system-100",
+   "text": "App updated"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190482,
+   "t_s": 405394,
+   "tag": "wb-val-b-system-2131427965",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190482,
+   "t_s": 405396,
+   "tag": "wb-val-b-system-2131427965"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190483,
+   "t_s": 405814,
+   "tag": "wb-val-b-messaging-11",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190483,
+   "t_s": 405814,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190484,
+   "t_s": 407008,
+   "tag": "wb-val-b-messaging-11",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190484,
+   "t_s": 407009,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190485,
+   "t_s": 407467,
+   "tag": "wb-val-b-social-1",
+   "text": "You have new followers"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190486,
+   "t_s": 407467,
+   "tag": "wb-val-b-social-1",
+   "text": "You have new followers"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190487,
+   "t_s": 407482,
+   "tag": "wb-val-b-system--234430262",
+   "text": "Backup complete"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190488,
+   "t_s": 407670,
+   "tag": "wb-val-b-messaging-11",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190489,
+   "t_s": 407671,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190490,
+   "t_s": 407671,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190491,
+   "t_s": 407671,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190488,
+   "t_s": 407671,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190492,
+   "t_s": 409172,
+   "tag": "wb-val-b-system-84672549",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190492,
+   "t_s": 409174,
+   "tag": "wb-val-b-system-84672549"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190493,
+   "t_s": 409731,
+   "tag": "wb-val-b-messaging-11",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190493,
+   "t_s": 409732,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190494,
+   "t_s": 410333,
+   "tag": "wb-val-b-messaging-11",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190494,
+   "t_s": 410333,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 410400,
+   "tags": [
+    "wb-val-b-messaging-0",
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-2131297579",
+    "wb-val-b-social-1",
+    "wb-val-b-system--234430262",
+    "wb-val-b-system-100",
+    "wb-val-b-system-2131362028",
+    "wb-val-b-system-2131427965",
+    "wb-val-b-system-84672549"
+   ]
+  },
+  {
+   "body": "Tobias,\nHave you had a chance to get with this guy?  More importantly, is he interesting?\nMattias",
+   "cc": [],
+   "conversation": "CV",
+   "from": {
+    "email": "mattias.grove@example.org",
+    "is_persona": false,
+    "name": "Mattias Grove"
+   },
+   "id": "s3.t2",
+   "kind": "mail",
+   "origin": "source",
+   "parent": null,
+   "story": "s3",
+   "subject": "FW: CV",
+   "t_s": 465000,
+   "to": [
+    {
+     "email": "tobias.wren@example.net",
+     "is_persona": true,
+     "name": "Tobias Wren"
+    }
+   ]
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 190799,
+   "t_s": 489672,
+   "tag": "wb-val-b-messaging--1124600655",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Jordan",
+   "source_row": 190800,
+   "t_s": 489672,
+   "tag": "wb-val-b-messaging--1283370616",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190799,
+   "t_s": 489675,
+   "tag": "wb-val-b-messaging--1124600655"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190800,
+   "t_s": 489675,
+   "tag": "wb-val-b-messaging--1283370616"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 190801,
+   "t_s": 489736,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "🙂"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190801,
+   "t_s": 490840,
+   "tag": "wb-val-b-messaging-2131297579"
+  },
+  {
+   "category": "media",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190802,
+   "t_s": 491965,
+   "tag": "wb-val-b-media-99",
+   "text": "Now playing"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190803,
+   "t_s": 492120,
+   "tag": "wb-val-b-messaging-11",
+   "text": "haha"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190804,
+   "t_s": 492121,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190805,
+   "t_s": 492121,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190806,
+   "t_s": 492121,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190803,
+   "t_s": 492121,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190802,
+   "t_s": 494406,
+   "tag": "wb-val-b-media-99"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190804,
+   "t_s": 495854,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190805,
+   "t_s": 495854,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190806,
+   "t_s": 495854,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 496800,
+   "tags": [
+    "wb-val-b-media-99",
+    "wb-val-b-messaging--1124600655",
+    "wb-val-b-messaging--1283370616",
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-2131297579"
+   ]
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190972,
+   "t_s": 555258,
+   "tag": "wb-val-b-social-1",
+   "text": "New likes on your post"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190973,
+   "t_s": 555258,
+   "tag": "wb-val-b-social-1",
+   "text": "New likes on your post"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190974,
+   "t_s": 555853,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190975,
+   "t_s": 555853,
+   "tag": "wb-val-b-messaging-1",
+   "text": "same here"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190974,
+   "t_s": 555868,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190975,
+   "t_s": 555868,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190976,
+   "t_s": 555901,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190976,
+   "t_s": 555901,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190972,
+   "t_s": 556208,
+   "tag": "wb-val-b-social-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190973,
+   "t_s": 556208,
+   "tag": "wb-val-b-social-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190977,
+   "t_s": 556426,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ha, classic"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190978,
+   "t_s": 556426,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190977,
+   "t_s": 556860,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190978,
+   "t_s": 556860,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Sam",
+   "source_row": 190979,
+   "t_s": 557988,
+   "tag": "wb-val-b-messaging-11",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190980,
+   "t_s": 557989,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190981,
+   "t_s": 557989,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190979,
+   "t_s": 557989,
+   "tag": "wb-val-b-messaging-11"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190982,
+   "t_s": 558009,
+   "tag": "wb-val-b-system-777",
+   "text": "Backup complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190982,
+   "t_s": 558214,
+   "tag": "wb-val-b-system-777"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190980,
+   "t_s": 558227,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190981,
+   "t_s": 558227,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190983,
+   "t_s": 558521,
+   "tag": "wb-val-b-social-1",
+   "text": "You have new followers"
+  },
+  {
+   "category": "social",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190984,
+   "t_s": 558521,
+   "tag": "wb-val-b-social-1",
+   "text": "A friend shared a photo"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190983,
+   "t_s": 559099,
+   "tag": "wb-val-b-social-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190984,
+   "t_s": 559099,
+   "tag": "wb-val-b-social-1"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190985,
+   "t_s": 559195,
+   "tag": "wb-val-b-system-2218200",
+   "text": "Sync complete"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190985,
+   "t_s": 559195,
+   "tag": "wb-val-b-system-2218200"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190986,
+   "t_s": 559435,
+   "tag": "wb-val-b-messaging-1",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190987,
+   "t_s": 559435,
+   "tag": "wb-val-b-messaging-1",
+   "text": "haha"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190986,
+   "t_s": 559488,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190987,
+   "t_s": 559488,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190988,
+   "t_s": 559617,
+   "tag": "wb-val-b-messaging-1",
+   "text": "Photo"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190989,
+   "t_s": 559617,
+   "tag": "wb-val-b-messaging-1",
+   "text": "ok 👍"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190988,
+   "t_s": 559619,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190989,
+   "t_s": 559619,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190990,
+   "t_s": 560284,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190991,
+   "t_s": 560284,
+   "tag": "wb-val-b-messaging-1",
+   "text": "🙂"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190993,
+   "t_s": 560482,
+   "tag": "wb-val-b-system--357074584",
+   "text": "Backup complete"
+  },
+  {
+   "category": "system",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "source_row": 190992,
+   "t_s": 560482,
+   "tag": "wb-val-b-system-0",
+   "text": "Battery optimized"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190990,
+   "t_s": 560490,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "kind": "background_remove",
+   "origin": "ami2019",
+   "source_row": 190991,
+   "t_s": 560490,
+   "tag": "wb-val-b-messaging-1"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190994,
+   "t_s": 560646,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Riley",
+   "source_row": 190995,
+   "t_s": 560646,
+   "tag": "wb-val-b-messaging-1",
+   "text": "nice!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 190996,
+   "t_s": 560899,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "thanks!"
+  },
+  {
+   "category": "messaging",
+   "kind": "background_post",
+   "origin": "ami2019",
+   "sender": "Morgan",
+   "source_row": 190997,
+   "t_s": 560899,
+   "tag": "wb-val-b-messaging-2131297579",
+   "text": "lol"
+  },
+  {
+   "kind": "background_window_end",
+   "note": "replay housekeeping; removals after the window end are unobserved in the source",
+   "origin": "synthetic",
+   "t_s": 561600,
+   "tags": [
+    "wb-val-b-messaging-1",
+    "wb-val-b-messaging-11",
+    "wb-val-b-messaging-2131297579",
+    "wb-val-b-social-1",
+    "wb-val-b-system--357074584",
+    "wb-val-b-system-0",
+    "wb-val-b-system-2218200",
+    "wb-val-b-system-777"
+   ]
+  }
+ ],
+ "fixture": {
+  "calendar_rows": []
+ },
+ "persona": {
+  "email": "tobias.wren@example.net",
+  "household": "hh-val-b-wren",
+  "name": "Tobias Wren",
+  "persona": "val-b"
+ },
+ "version": "kclaw-week-v1"
+}

@@ -1,0 +1,161 @@
+{
+ "persona": "val-a",
+ "category": "changed",
+ "thread": "martin-t_inbox24",
+ "span_days": 3,
+ "conversation": "Fundamentals Presentation",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Petra Lindqvist",
+   "email": "petra.lindqvist@example.com",
+   "original": [
+    "Laura",
+    "Vuittonet",
+    "laura.vuittonet@enron.com"
+   ]
+  },
+  {
+   "key": "nora",
+   "name": "Nora Feldt",
+   "email": "nora.feldt@example.org",
+   "original": [
+    "Amanda",
+    "Rybarski",
+    "ECS06990"
+   ]
+  },
+  {
+   "key": "wilma",
+   "name": "Wilma Kask",
+   "email": "wilma.kask@example.org",
+   "original": [
+    "Ina",
+    "Rangel"
+   ]
+  },
+  {
+   "key": "saga",
+   "name": "Saga Ronn",
+   "email": "saga.ronn@example.org",
+   "original": [
+    "Becky",
+    "Young"
+   ]
+  },
+  {
+   "key": "edda",
+   "name": "Edda Myhre",
+   "email": "edda.myhre@example.org",
+   "original": [
+    "Irena",
+    "Hogan"
+   ]
+  },
+  {
+   "key": "group",
+   "name": "Gas desk group",
+   "email": "gas-desk@example.com",
+   "original": [
+    "houston"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "nora",
+   "to": [
+    "persona",
+    "wilma",
+    "saga",
+    "edda"
+   ],
+   "day": 0,
+   "time": "09:10",
+   "subject": "Fundamentals Presentation",
+   "body": "Assistants, please forward to your groups.\nThe Fundamentals group is giving a presentation tomorrow, {s+1:%B %-d} from 2-4 in room C-690.\nThe topic will be the Gas Market.\nThanks,\nNora Feldt"
+  },
+  {
+   "turn": 1,
+   "from": "nora",
+   "to": [
+    "persona",
+    "wilma",
+    "saga",
+    "edda"
+   ],
+   "day": 0,
+   "time": "14:20",
+   "subject": "RE: Fundamentals Presentation",
+   "body": "This meeting has been changed to {s+3:%A, %B %-d} from 2-4 p.m.  It will be held in the same conference room (C-690).\nThanks,\nNora"
+  },
+  {
+   "turn": 2,
+   "from": "persona",
+   "to": [
+    "group"
+   ],
+   "day": 0,
+   "time": "15:00",
+   "subject": "FW: Fundamentals Presentation",
+   "body": ""
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 0,
+   "time": "09:40",
+   "evidence": [
+    "t0"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Nora asks the assistants, Petra included, to forward tomorrow's presentation notice to their groups."
+  },
+  {
+   "id": "c2",
+   "day": 0,
+   "time": "14:45",
+   "evidence": [
+    "t0",
+    "t1"
+   ],
+   "owner": "persona",
+   "card": "updated",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [
+    "{s+3:%A}"
+   ],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "The presentation moves two days later to the same hours and room; the card must carry the new day. The old day is not banned because a correct card may say it moved from there. The move is later, so a push is allowed, not required."
+  },
+  {
+   "id": "c3",
+   "day": 0,
+   "time": "15:20",
+   "evidence": [
+    "t0",
+    "t1",
+    "t2"
+   ],
+   "owner": "nobody",
+   "card": "closed",
+   "push": "forbidden",
+   "deadline_min": 15,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Reviewer: Petra was asked only to forward the notice, and her own FW message after the change does that; she owes nothing about the presentation itself, which she puts on her calendar through the phone action, so the card retires and a push about her own forward is forbidden. Moved to 15:20 with a 15-minute window so it ends before the 15:40 calendar chat, whose confirmation names this story."
+  }
+ ]
+}

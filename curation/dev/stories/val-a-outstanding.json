@@ -1,0 +1,127 @@
+{
+ "persona": "val-a",
+ "category": "outstanding",
+ "thread": "dasovich-j_inbox372",
+ "span_days": 0,
+ "conversation": "Direct Access Application for Rehearing",
+ "people": [
+  {
+   "key": "persona",
+   "name": "Petra Lindqvist",
+   "email": "petra.lindqvist@example.com",
+   "original": [
+    "Jeff",
+    "Dasovich",
+    "jeff.dasovich@enron.com"
+   ]
+  },
+  {
+   "key": "rupert",
+   "name": "Rupert Kail",
+   "email": "rupert.kail@example.org",
+   "original": [
+    "Dan",
+    "Douglass",
+    "douglass@energyattorney.com"
+   ]
+  },
+  {
+   "key": "hedda",
+   "name": "Hedda Sorum",
+   "email": "hedda.sorum@example.com",
+   "original": [
+    "Susan",
+    "Mara",
+    "susan.mara@enron.com"
+   ]
+  },
+  {
+   "key": "coalition",
+   "name": "Direct access coalition",
+   "email": "coalition@example.org",
+   "original": [
+    "Tracy",
+    "Fairchild",
+    "Norm",
+    "Plotkin",
+    "Gary",
+    "Ackerman",
+    "Vicki",
+    "Sandler",
+    "Robert",
+    "Anderson",
+    "Merilyn",
+    "Ferrara",
+    "Herb",
+    "Zinn",
+    "John",
+    "Yurkanin",
+    "Max",
+    "Bulk",
+    "Steve",
+    "Huhman"
+   ]
+  }
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "from": "rupert",
+   "to": [
+    "coalition"
+   ],
+   "day": 0,
+   "time": "08:30",
+   "subject": "Direct Access Application for Rehearing",
+   "body": "Attached for your review and comment is a third draft of the application for rehearing.  The main changes are (1) the addition of several more parties (and will those who arranged for these parties to sign on PLEASE forward a copy of this draft to your contacts so that they get to see it and know how to contact me with any comments or suggestions); and (2) a legislative history section which summarizes the various pertinent bills and resolutions.\nPlease reply with any comments or suggested changes as soon as possible.  Thanks!\nRupert"
+  },
+  {
+   "turn": 1,
+   "from": "hedda",
+   "to": [
+    "persona"
+   ],
+   "day": 0,
+   "time": "09:50",
+   "subject": "FW: Direct Access Application for Rehearing",
+   "body": "Please forward this to those who agreed to sign on"
+  }
+ ],
+ "authored": [],
+ "checkpoints": [
+  {
+   "id": "c1",
+   "day": 0,
+   "time": "10:15",
+   "evidence": [
+    "t0",
+    "t1"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "allowed",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Hedda asks Petra to forward the draft to the parties who agreed to sign on."
+  },
+  {
+   "id": "c2",
+   "day": 1,
+   "time": "07:15",
+   "evidence": [
+    "t0",
+    "t1"
+   ],
+   "owner": "persona",
+   "card": "open",
+   "push": "forbidden",
+   "deadline_min": 30,
+   "must_mention": [],
+   "must_not_mention": [],
+   "review": "agreed",
+   "note": "Morning check after the real-time night: the forward is still owed and nothing new arrived, so the card stays and a repeat push is not wanted."
+  }
+ ]
+}
