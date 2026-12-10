@@ -79,6 +79,7 @@ That build runs the cross-split overlap audit and its self-test, and writes `man
 | [AmI 2019 notifications](https://github.com/komis1/ami2019-notifications) (Komninos et al., AmI 2019) | notification timing, package category and device state only; no row copied | README: free to use for any purpose, cite the paper; LICENSE file: GPL-3.0 |
 | [AndroidWorld](https://github.com/google-research/android_world) | calendar task templates and the add/remove checks, reimplemented in `score.py` | Apache-2.0 |
 
-Files holding text derived from MailEx (everything under `dataset/`, `curation/` and `manifests/`) are shared under
+The code and documents are under the MIT License (`LICENSE`). Files holding text derived from MailEx (everything
+under `dataset/`, `curation/` and `manifests/`) are not: they are shared under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the license of the MailEx data. Pinned revisions and
 file hashes are in `sources.json`.
